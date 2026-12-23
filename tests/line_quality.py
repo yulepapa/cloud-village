@@ -85,10 +85,11 @@ with sync_playwright() as w:
            if(proj.lookup(x,y)!==donors[k])throw Error('Projection mismatch '+pos);
            if(a[(y|0)*384+(x|0)]!==a[donors[k]]){
              displaced++;
-             if(!a.inEye?.(x,y)){
-               if(areaAt(v,a,x,y,true,false)!==(a[donors[k]]&127))throw Error('Hit mismatch '+v.i);
-               hit++
-             }
+             const fixed=a.inEye?.(x,y)||a.inMark?.(x,y);
+             const expected=fixed?0:(a[donors[k]]&127);
+             if(areaAt(v,a,x,y,true,false)!==expected)throw Error('Hit mismatch '+v.i);
+             if(fixed&&areaAt(v,a,x,y,false,true))throw Error('Assisted touch on fixed mark '+v.i);
+             if(!fixed)hit++
            }
         }
         const saved=await srcImage(source.toDataURL());

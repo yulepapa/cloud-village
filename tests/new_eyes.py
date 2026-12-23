@@ -11,7 +11,7 @@ from expressions import gaze
 
 def exercise(temp):
     web=temp/'docs/play'
-    for p in playable()+list((WEB/'stories').glob('*.json'))+[WEB/'routes.json',root/'source/plan.json',root/'source/line_studies.json']:
+    for p in playable()+list((WEB/'stories').glob('*.json'))+[WEB/'routes.json',root/'source/plan.json',root/'source/line_studies.json',root/'source/finishes.json']:
         if p.parent.name=='stories' and int(p.stem.split('-')[0])>32:
             continue
         dest=temp/p.relative_to(root)
@@ -50,6 +50,8 @@ def exercise(temp):
         raw=json.loads((web/'stories'/f"{v['story']:02}.json").read_text())['shape']
         assert v['strokeMap'] and v['shape']['outline']!=raw['outline']
         assert 'C' in v['shape']['outline']
+        assert v['shape']['inkStyle']=='warm' and v['shape']['art']
+        assert any(fill=='#ff7883' for fill,_,_ in v['shape']['art']),v['story']
     for i,n in enumerate(order):
         v=items[32+i]
         assert len(v['gaze'])==len(gaze(n))
@@ -88,6 +90,11 @@ def exercise(temp):
             result=js("""async i=>{
               const v=items[i],expected=v.gaze.length;
               const labels=unpackGeometry(v.large,1152**2),map=new Uint8Array(await readMap(v));
+              const visible=regionMap(v,map);
+              storyProjection(v,visible);
+              for(const [k,[x,y]] of v.centers.entries()){
+                if(areaAt(v,visible,x+.5,y+.5)!==k+1)throw Error('covered target '+i+'/'+k)
+              }
               if(v.gaze.some(([x,y])=>map[Math.floor(y*384/672)*384+Math.floor(x*384/672)]))throw Error('tap target on eye');
               const flat=async()=>{const f=await studyFrames(v,'other',1152);
                 return f.map(c=>c.getContext('2d').getImageData(0,0,1152,1152).data)};

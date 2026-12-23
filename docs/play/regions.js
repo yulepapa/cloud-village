@@ -1,7 +1,7 @@
 'use strict';
 // Keep the source IDs and the PNG coordinate system stable. Both the
 // brush and the album use the same reviewed ownership on a fresh map.
-function regionMap(v,bytes){
+function regionMap(v,bytes,protectMarks=true){
  const labels=new Uint8Array(bytes);
  if(labels.length!==384*384)throw Error('map');
  const owner=Uint8Array.from({length:v.count+1},(_,i)=>i);
@@ -25,8 +25,30 @@ function regionMap(v,bytes){
   const path=new Path2D(v.shape.eyes),test=canvas(1).getContext('2d');
   labels.inEye=(x,y)=>test.isPointInPath(path,x*672/384,y*672/384,'evenodd')
  }
+ if(protectMarks&&v.shape?.inkStyle==='warm')protectExpression(v.shape,labels);
  backInk(v,labels);
  return labels
+}
+
+// Reviewed features cover parts of otherwise valid face and foot cells.
+// Leave the low bits (region membership and saved pigments) alone. Like
+// support ink under the outline, these samples must never block completion.
+function protectExpression(shape,labels){
+ const marks=shape.art ? shape.art.filter(([color])=>color).map(([, ,d])=>new Path2D(d))
+  : [new Path2D(shape.nose+shape.mouth+shape.light+shape.cheeks+(shape.brooch||''))];
+ const paper=canvas(384),g=paper.getContext('2d',{willReadFrequently:true});
+ g.scale(384/672,384/672);
+ // Include the antialiased edge of a quarter-pixel brush sample.
+ g.lineJoin='round';g.lineWidth=672/768;
+ for(const path of marks){g.fill(path);g.stroke(path)}
+ const alpha=g.getImageData(0,0,384,384).data;
+ const marked=new Uint8Array(labels.length);
+ for(let i=0;i<labels.length;i++){
+  if(alpha[4*i+3]){marked[i]=1;if(labels[i])labels[i]|=128}
+ }
+ paper.width=paper.height=1;
+ labels.inMark=(x,y)=>!!marked[Math.floor(y)*384+Math.floor(x)]&&
+  marks.some(path=>g.isPointInPath(path,x*672/384,y*672/384))
 }
 
 function clearHoles(pixels,excluded){

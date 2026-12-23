@@ -133,6 +133,7 @@ function finishVolume(canvasOut,v,mask,paint,model,untouched=null){
    let pos=y*384+x;
    const id=ids?ids[iy*1152+Math.floor((i+.5)*1152/w)]:mask[pos]&127;
    if(!id)continue;
+   if(mask[pos]>=128&&mask.inMark?.((i+.5)*384/w,(j+.5)*384/h))continue;
    const paper=base[id];
    // A committed page can deliberately retain an eraser cutout. Reveal
    // paper at that texel without borrowing the colour of another stroke.
@@ -142,7 +143,9 @@ function finishVolume(canvasOut,v,mask,paint,model,untouched=null){
     for(let c=0;c<3;c++)pixels[a+c]=255+(paint[pos*4+c]-255)*alpha;
     continue
    }
-   if((mask[pos]&127)!==id)pos=localPaint(id,x,y);
+   // No pigment is required under a pre-coloured mark. If the child
+   // brushed around it, do not read transparent black as their colour.
+   if((mask[pos]&127)!==id||(mask.inMark&&mask[pos]>=128&&paint[pos*4+3]<paintCompleteAlpha))pos=localPaint(id,x,y);
    if(pos<0)continue;
    const p=pos*4;
    if(paint[p]===paper[0]&&paint[p+1]===paper[1]&&paint[p+2]===paper[2])continue;

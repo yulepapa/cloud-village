@@ -4,6 +4,7 @@ from PIL import Image
 from expressions import gaze
 from story_pen import prepare
 from story_coverage import coverage
+from story_details import decorate
 WEB=Path(__file__).resolve().parents[1]/'docs/play'
 ROOT=WEB.parent.parent
 def unpack(v):
@@ -21,6 +22,7 @@ def catalog(check=False, *, root=ROOT):
     base=[dict(number=i,actor=row[0],category=row[1],title=row[2],mode=int(i>16))
           for i,row in enumerate(plan,1)]
     reviews=json.loads((root/'source/line_studies.json').read_text())
+    finishes=json.loads((root/'source/finishes.json').read_text())
     names=[c['name'] for c in json.loads((web/'cast.js').read_text().split('=',1)[1].strip().rstrip(';'))]
     routes=json.loads((web/'routes.json').read_text())
     assert sum(len(routes[r['title']]) for r in base[:16])==158
@@ -60,7 +62,12 @@ def catalog(check=False, *, root=ROOT):
         # Shared cubic geometry and display-only colour correction. The save
         # lattice, action IDs and original relief texels are not recomputed.
         data['shape']=prepare(data['shape'],reviews.get(str(no)))
-        data['strokeMap']=coverage(data['shape'],small)
+        notes=finishes.get(str(no))
+        if not data['shape'].get('tongue'):
+            if no<=len(base) and not notes:
+                raise ValueError(f'Story {no} is missing its reviewed facial details')
+            decorate(data,web/(key+'.png'),entry,eyes,notes,small)
+        data['strokeMap']=coverage(data['shape'],small,(notes or {}).get('insets',()))
         pigments=data.pop('colors')
         for path in (key+'.png',key+'-thumb.webp'):
             with Image.open(web/path) as f:

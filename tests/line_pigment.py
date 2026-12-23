@@ -1,5 +1,5 @@
 """Check the final ink compositor with one saturated pigment across the entire sheet.
-A face and its antialiased edge are allowed to carry their own colours.
+Fixed expression marks and the brooch retain their own colours.
 Use both the transformed silhouette and the transformed face.
 """
 from pathlib import Path
@@ -20,8 +20,12 @@ with sync_playwright() as w:
     const region=canvas(1152),g=region.getContext('2d',{willReadFrequently:true});
     g.scale(1152/672,1152/672);g.fillStyle='black';g.fill(line.outline,'evenodd');
     g.globalCompositeOperation='destination-out';
-    for(const part of ['eyes','nose','light','dark','cheeks','mouth']){
+    for(const part of ['eyes','nose','light','dark','cheeks','mouth','brooch']){
+      if(part==='brooch'&&!line.panels.brooch)continue;
       const path=line.panels[part];g.fill(path,'evenodd');g.lineWidth=2;g.stroke(path)
+    }
+    for(const [fill,width,path] of line.art){
+      if(fill){g.fill(path);g.lineWidth=2;g.stroke(path)}
     }
     const m=g.getImageData(0,0,1152,1152).data;
     let white=0,light=0,first=[],sample=0;

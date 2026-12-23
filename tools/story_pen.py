@@ -175,6 +175,11 @@ def prepare(shape,review=None):
             raise ValueError('Source changed. Check the reviewed lines before fitting.')
         for layer,edits in review.items():
             if layer in ('source','accent'):continue
+            if layer=='inkStyle':
+                if edits!='warm' or not all(review.get(k) for k in ('mouth','tongue','light','nose')):
+                    raise ValueError('Warm ink requires separate mouth, tongue, teeth and nose paths')
+                result[layer]=edits
+                continue
             if isinstance(edits,list):result[layer]=''.join(edits)
             else:
                 runs=parts(result[layer])

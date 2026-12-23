@@ -33,14 +33,30 @@ python3 tests/play_all.py
 | 바꾼 부분 | 추가 검사 |
 | --- | --- |
 | 선과 물감 | `tests/line_quality.py`, `tests/line_pigment.py`, `tests/pixel_audit.py` |
+| 딸기 도안과 소개 그림 | `tests/berry.py`로 붓질과 표정, 저장을 확인하세요. `--export`를 붙이면 실제 색칠 화면과 비교용 평면 그림 5장을 갱신합니다. |
 | 펜과 진행률 | `tests/controls.py`, `tests/completion_audit.py`, `tests/finish.py` |
 | 눈동자와 등록 | `tests/eye_touch.py`, `tests/new_eyes.py` |
 | 따라쓰기와 완성 | `tests/handwriting.py`, `tests/relief.py`, `tests/story_flow.py` |
 
 스크립트는 각각 `python3`로 실행하세요. 브라우저 모의 입력과 실제 기기 측정을 구별해 주세요.
 
+v2.0.0 소스의 `docs/play`를 별도 폴더에 준비하면 `python3 tests/flow.py --upgrade-from <이전_폴더>`와 `python3 tests/upgrade_art.py <이전_폴더>`로 업데이트를 재현할 수 있습니다. 두 검사 모두 임시 프로필과 사본만 사용합니다. 이전 완성작은 저장 당시의 색을 사용합니다. 새 완성작의 `fixedDetails`는 표정과 장식을 보호합니다. 진행 중인 그림은 물감을 그대로 읽고 새로 보호하는 부분을 빼고 진행률을 계산합니다.
+
 - **소개 페이지** 문구는 `tools/site.py`, 도안 영어 제목은 `docs/assets/titles.json`에 있습니다. `python3 tools/site.py` 실행 후 `docs/index.html`과 `docs/en/index.html`을 함께 확인하세요. 사이트는 `docs/`에서 배포합니다.
-- **인쇄본**은 한 터미널에서 `python3 tools/project.py preview`를 띄우고 다른 터미널에서 `python3 tools/paper.py`로 만듭니다.
+- **인쇄본**과 한영 소개 페이지를 함께 갱신하려면 `python3 tools/project.py edition`을 실행하세요. 서버 없이 벡터 PDF를 만들고 `tests/print_book.py`로 검사합니다.
 - **Android**는 JDK 17과 Android SDK 플랫폼 36, 빌드 도구 36.0.0이 필요합니다. `ANDROID_HOME`을 지정하고 JDK의 bin 경로를 PATH에 추가한 뒤 `python3 tools/project.py build --native`를 실행합니다. 결과는 서명 전 APK입니다. 서명 키와 설치본은 저장소에 넣지 마세요.
 
 기여할 때는 수정 이유, 테스트 결과, 직접 확인하지 못한 환경을 간단히 기록해 주세요. 번역은 문장 길이가 달라져도 화면을 벗어나지 않는지 확인해 주세요.
+
+## 새 도안 등록하기
+
+1. `source/additions.json` 끝에 다음 번호를 붙입니다. 첫 예는 `{"number":33,"mode":1,"actor":1,"category":"숲속","title":"달팽이와 산책","titleEn":"Snail on a walk"}`입니다. 캐릭터 번호는 1부터 시작합니다. 해당 책에 있는 주제를 고르세요. 쓱쓱(`mode: 0`)에는 `docs/play/routes.json`에 같은 낱말의 획순도 추가합니다.
+2. `docs/play/stories/`에 원화 `33.png`(672 × 672), 미리보기 `33-thumb.webp`(224 × 224), 같은 좌표계로 만든 `33.json`을 둡니다. 같은 책의 JSON을 참고해 색, 구역 중심, 384·1152 크기의 구역 지도와 눈·입 위치가 있는 `shape` 선을 준비하세요. 사진 한 장을 앱에서 바로 가져오는 기능은 없습니다.
+3. `python3 tools/project.py edition`이 등록 자료로 눈과 표정, 곡선, 색 경계를 정리하고 화면과 인쇄본을 함께 만듭니다. 입 위치가 불명확해 중단되면 원화와 선을 확인하세요. 고유한 표정이나 소품은 `source/finishes.json`에 원화 SHA-256, 캐릭터 번호, 제목과 함께 기록합니다. `trim`은 닫힌 선이고 `insets`는 선의 순번(0부터)과 안에 칠할 기존 구역 번호 목록을 연결합니다. 안쪽 선은 바깥 선 다음에 둡니다.
+4. `python3 tools/project.py build`와 `python3 tools/standalone.py`로 테스트용 파일을 다시 만드세요. `python3 tests/new_eyes.py`와 `python3 tests/play_all.py`를 실행한 뒤 원화, 빈 도안, 다른 색으로 칠한 모습, 완성작과 인쇄본을 확대해 비교하세요. 특히 표정과 겹친 소품을 확인하세요. 4번이나 19번이 바뀌면 Poppler로 해당 미리보기도 갱신합니다.
+
+```sh
+for n in 4 19; do
+  pdftoppm -f "$n" -l "$n" -scale-to 740 -png -singlefile docs/assets/cloud-village.pdf "docs/assets/paper-$n"
+done
+```

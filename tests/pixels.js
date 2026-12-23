@@ -30,15 +30,22 @@ async n=>{
  }
  if(seen.size!==v.count||changed<subject*.96||blue<subject*.96||tones.size<24)throw Error([n,seen.size,v.count,changed,subject,blue,tones.size].join('/'));
  const tests=new Map(v.studio.links.map(([a,b,c])=>[a*128+b,[a,b,c,[]]]));
+ const visible=regionMap(v,mask);
  for(let i=0;i<mask.length;i++){
   if(!mask[i])continue;
   for(let j of [i+1,i+384]){
    const a=Math.min(mask[i],mask[j]),b=Math.max(mask[i],mask[j]),t=tests.get(a*128+b);
-   if(t&&!t[3].length)t[3].push(mask[i]===a?[i,j]:[j,i])
+   if(t&&visible[i]<128&&visible[j]<128)t[3].push(mask[i]===a?[i,j]:[j,i])
   }
  }
- for(const t of tests.values())if(!t[3].length)throw Error('no contact '+n);
+ // Sample the beginning, middle and end of each visible shared boundary.
+ // A fixed facial mark cannot be the start of a pen gesture.
+ for(const t of tests.values()){
+  const pts=t[3];
+  if(pts.length<3)throw Error('blocked seam '+[n,t[0],t[1]]);
+  t[3]=[pts[0],pts[pts.length>>1],pts.at(-1)]
+ }
  const crossings=await checkBorders(n,[...tests.values()]);
- if(crossings!==2*tests.size)throw Error('crossings '+n);
+ if(crossings!==6*tests.size)throw Error('crossings '+n);
  return {areas:v.count,pixels:area,protectedCount,changed,crossings}
 }

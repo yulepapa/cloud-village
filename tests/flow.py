@@ -1,12 +1,16 @@
 """Exercise real controls, strokes, repeat visits and saved canvas readback."""
-import os
 from pathlib import Path
+import argparse
+import shutil
+import sys
 import tempfile
 import zipfile
 from harness import sync_playwright,start
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'tools'))
+from project import WEB,playable
 
-def trial(w,base=None):
-    browser,p,errors=start(w,clean=True,base=base)
+def trial(w,base=None,upgrade=None):
+    browser,p,errors=start(w,clean=True,base=base,web=upgrade)
     js=p.evaluate
     assert js('tintedGaze===true')
     def hit(key):
@@ -63,6 +67,7 @@ def trial(w,base=None):
     assert js("getComputedStyle($('.namebar')).visibility==='hidden'")
     digest=js("$('.sculpture').toDataURL()")
     hashkey=js('current.pics[258].finished')
+    assert js('current.pics[258].fixedDetails===true')==(upgrade is None)
     assert js('urlFor(current.pics[258].finished)')!=digest
     state('library')
     assert p.locator('[data-do=pic-258] .medal').count()==1
@@ -72,15 +77,45 @@ def trial(w,base=None):
     hit('mode-2');p.wait_for_timeout(450);hit('see-0');state('viewer')
     p.wait_for_selector('.present canvas[data-rendered=volume]')
     assert js("$('.present .mount canvas').toDataURL()")==digest
+    if upgrade:
+        hit('cover')
+        hit('back');state('library')
+        hit('mode-1');p.wait_for_timeout(440);hit('category-0')
+        p.wait_for_timeout(440);hit('pic-274');state('paint')
+        p.mouse.click(*point(0));p.wait_for_timeout(430)
+        draft=js('painting.buf.toDataURL()')
+        covered=js('painting.covered')
+        assert covered>0
+        hit('back');state('library')
+        draft_key=js('current.pics[274].ink')
+        assert draft_key
+        # Replace the server's files without changing the origin or profile.
+        copy_playable(WEB,upgrade)
+        p.route("**/*",lambda route:route.continue_())
     p.reload()
     hit('start');state('profiles');hit('open-0');state('library')
     assert js('current.pics[258].finished')==hashkey
+    if upgrade:
+        assert js('current.cover.hash')==hashkey
+        assert js('current.pics[274].ink')==draft_key
+        assert js('''async ()=>{const v=getItem(258),h=current.pics[258].finished;
+          return (await studyFrames(v,'mine',1152,h))[2].toDataURL()}''')==digest
     hit('mode-2');p.wait_for_timeout(440);hit('see-0');state('viewer')
     p.wait_for_selector('.present canvas[data-rendered=volume]')
     assert js("$('.present .mount canvas').toDataURL()")==digest
     hit('back');state('library')
-    hit('mode-1');p.wait_for_timeout(440);hit('category-0')
+    hit('mode-1');p.wait_for_timeout(440)
+    if p.locator('[data-do=category-0]:visible').count():hit('category-0')
     p.wait_for_timeout(440);hit('pic-274');state('paint')
+    if upgrade:
+        assert js('painting.buf.toDataURL()')==draft
+        # Progress in the new sheet excludes newly protected facial details.
+        # Recount the saved pigments on the old mask as a separate check.
+        assert js('''async ()=>{const {v,frame}=painting;
+          return countZones(v,regionMap(v,await readMap(v),false),frame.data).covered}''')==covered
+        assert js('painting.covered>0 && painting.covered<=painting.total')
+        print('PASS upgrade, unchanged finished picture, cover, draft pixels and original coverage',
+              covered,'current coverage',js('painting.covered'),flush=True)
     assert js("painting.v.mode===1&&$('.leftRef img').naturalWidth>=672")
     p.mouse.click(*point(0));p.wait_for_timeout(400)
     hit('back');state('library')
@@ -90,10 +125,25 @@ def trial(w,base=None):
     print('PASS','offline' if base else 'web','profile, stroke resume, controls, archive, reload, detailed draft',flush=True)
     browser.close()
 
+def copy_playable(source,dest):
+    for file in playable():
+        rel=file.relative_to(WEB)
+        if source!=WEB and not (source/rel).exists():continue
+        (dest/rel).parent.mkdir(parents=True,exist_ok=True)
+        shutil.copyfile(source/rel,dest/rel)
+
 if __name__=='__main__':
+    parser=argparse.ArgumentParser()
+    parser.add_argument('--upgrade-from',type=Path,help='Path to a trusted v2.0.0 docs/play directory')
+    args=parser.parse_args()
     with sync_playwright() as w:
+        if args.upgrade_from:
+            with tempfile.TemporaryDirectory() as tmp:
+                copy_playable(args.upgrade_from,Path(tmp))
+                trial(w,upgrade=Path(tmp))
+            sys.exit(0)
         trial(w)
-        archive=Path(__file__).resolve().parents[1]/'build'/'CloudVillage-2.0.0-offline.zip'
+        archive=Path(__file__).resolve().parents[1]/'build'/'CloudVillage-2.0.1-offline.zip'
         if archive.exists():
             with tempfile.TemporaryDirectory() as tmp:
                 with zipfile.ZipFile(archive) as f:f.extractall(tmp)

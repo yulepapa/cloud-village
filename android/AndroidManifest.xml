@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="io.github.yulepapa.cloudvillage2"
-    android:versionCode="20000" android:versionName="2.0.0">
+    android:versionCode="20001" android:versionName="2.0.1">
     <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="36"/>
     <queries><intent><action android:name="android.intent.action.TTS_SERVICE"/></intent></queries>
     <application android:label="구름마을 2" android:icon="@drawable/flower"

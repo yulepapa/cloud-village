@@ -15,7 +15,7 @@ import zipfile
 WEB=Path(__file__).resolve().parents[1]/"docs"/"play"
 ROOT=WEB.parent.parent
 BUILD=ROOT/'build'
-VERSION='2.0.0'
+VERSION='2.0.1'
 
 def run(*args):
     subprocess.run(list(map(str,args)),check=True,cwd=ROOT)
@@ -116,7 +116,7 @@ def android(files):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser()
-    parser.add_argument('action',choices=['check','build','preview'])
+    parser.add_argument('action',choices=['check','build','preview','edition'])
     parser.add_argument('--native',action='store_true')
     parser.add_argument('--port',type=int,default=8080)
     args=parser.parse_args()
@@ -148,5 +148,13 @@ if __name__=='__main__':
             print('http://127.0.0.1:%d/'%server.server_port,flush=True)
             try:server.serve_forever()
             except KeyboardInterrupt:pass
+    elif args.action=='edition':
+        # Regenerate from one catalog before validating the book and both sites.
+        from story_catalog import catalog
+        catalog()
+        run(sys.executable,'tools/paper.py')
+        run(sys.executable,'tests/print_book.py')
+        run(sys.executable,'tools/site.py')
+        check()
     elif args.action=='check':check()
     else:build(args.native)

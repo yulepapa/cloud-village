@@ -9,7 +9,36 @@ from story_pen import parts,sample
 
 SIZE=768
 
-def coverage(shape,raw):
+def fit_insets(shape,assignments,labels,solid,dst,src,ref):
+    """Bring a reviewed inset's fill to its actual pen line. Nested insets
+    override their parent. Only borrow nearby samples from the named material.
+    """
+    from scipy.spatial import cKDTree
+    patch=np.zeros_like(solid)
+    for k,identifiers in assignments:
+        path=shape['art'][k][2]
+        if k not in shape['cut'] or not path.endswith('Z') or not identifiers:
+            raise ValueError('Insets require a closed, paintable contour')
+        poly=[np.rint((sample(p,.4)*SIZE/672-.5)*16).astype('int32') for p in parts(path)]
+        cv.fillPoly(patch,poly,int(k)+1,shift=4)
+    lookup=np.full(SIZE*SIZE,-1,dtype='int32')
+    lookup[dst]=src
+    for k,identifiers in assignments:
+        y,x=np.nonzero((patch==k+1)&(solid!=0))
+        ay,ax=np.nonzero(np.isin(labels,identifiers))
+        if not len(ay) or 0 in identifiers:raise ValueError('Missing inset material')
+        distances,nearest=cKDTree(np.c_[ay,ax]).query(np.c_[y//2,x//2])
+        if not len(y) or distances.max()>48:
+            raise ValueError('Check inset and material alignment before registering')
+        idx=y*SIZE+x
+        donor=ay[nearest]*384+ax[nearest]
+        lookup[idx]=donor
+        ref.ravel()[idx]=labels.ravel()[donor]
+    where=np.flatnonzero(lookup>=0)
+    return where,lookup[where]
+
+
+def coverage(shape,raw,insets=()):
     # Compare on a double-resolution display grid. A narrow barrier through
     # the shared stroke centre separates cells even at acute T junctions.
     def projected(layer):
@@ -52,7 +81,24 @@ def coverage(shape,raw):
         if shape[name]:cv.fillPoly(fixed,projected(name),1,shift=4)
     hidden=cv.erode(fixed,np.ones((3,3),'uint8'))>0
     want=valid & (ref!=original) & ~hidden
-    if not want.any():return ''
+    # Removing old solid expressions can uncover empty samples deep in the
+    # face, including on the wall between two materials. Extend only the
+    # nearest pigment into those interior voids. Never replace active texels.
+    if shape.get('art'):
+        void=(solid!=0)&(original==0)&~hidden
+        yy,xx=np.nonzero(void)
+        if len(yy):
+            # Nearest points are needed only at uncovered positions.
+            from scipy.spatial import cKDTree
+            rim=(labels!=0)&(cv.erode(labels,np.ones((3,3),'uint8'))==0)
+            ay,ax=np.nonzero(rim)
+            dist,indices=cKDTree(np.c_[ay,ax]).query(np.c_[yy//2,xx//2])
+            ok=dist<15.8
+            extra=yy[ok]*SIZE+xx[ok]
+            sources=ay[indices[ok]]*384+ax[indices[ok]]
+        else:extra=sources=np.empty(0,dtype=int)
+    else:extra=sources=np.empty(0,dtype=int)
+    if not want.any() and not len(extra):return ''
     donor=valid & (ref==original)
     # One ring of unchanged donors prevents bilinear colour seams in the album.
     halo=(cv.dilate(want.astype('uint8'),np.ones((3,3),np.uint8))>0)&donor
@@ -76,16 +122,30 @@ def coverage(shape,raw):
             keep=dist<=17
             src[k[keep]]=dy[nearest[keep]]//2*384+dx[nearest[keep]]//2
     keep=src>=0
+    if len(extra):
+        # The same-component mapping, when available, always wins.
+        more=~np.isin(extra,dst[keep])
+        extra=extra[more];sources=sources[more]
+        ref.ravel()[extra]=labels.ravel()[sources]
+        dst=np.r_[dst[keep],extra];src=np.r_[src[keep],sources]
+        order=np.argsort(dst)
+        dst=dst[order];src=src[order]
+        keep=src>=0
     if not keep.any():return ''
     dst,src=dst[keep],src[keep]
+    if insets:dst,src=fit_insets(shape,insets,labels,solid,dst,src,ref)
     dx=src%384-(dst%SIZE)//2
     dy=src//384-(dst//SIZE)//2
-    assert max(abs(dx).max(),abs(dy).max())<16
+    assert max(abs(dx).max(),abs(dy).max())<=48
     assert np.all(labels.ravel()[src]==ref.ravel()[dst])
     # Consecutive relative offsets are identical along long projected edges.
     # Run length and address gap are unsigned varints. Only store a displacement
     # when a border sample is borrowed from a different texel.
     delta=dx+32*dy
+    # The compact representation occupies -495..495. Reserve a separate
+    # range for reviewed details such as an ear extending past an old face.
+    wide=(abs(dx)>=16)|(abs(dy)>=16)
+    delta[wide]=512+(dx[wide]+64)+128*(dy[wide]+64)
     cuts=np.flatnonzero((np.diff(dst)!=1)|(np.diff(delta)!=0))+1
     begin=np.r_[0,cuts]
     end=np.r_[cuts,len(dst)]

@@ -1,10 +1,13 @@
 'use strict';
 const at=(x,y)=>y*384+x;
+function fixedInkAt(labels,x,y){
+ return labels.inEye?.(x,y)||labels.inMark?.(x,y)
+}
 function areaAt(v,labels,x,y,pen=false,assist=true,scale=1){
  const u=x,w=y;
  x=Math.floor(x);y=Math.floor(y);if(x<0||y<0||x>=384||y>=384)return 0;
  const index=at(x,y),k=labels[index];
- if(labels.inEye?.(u,w)||(!k&&labels.excluded?.has(index)))return 0;
+ if(fixedInkAt(labels,u,w)||(!k&&labels.excluded?.has(index)))return 0;
  const fitted=labels.projection?.lookup(u,w)??-1;
  if(fitted>=0)return labels[fitted]&127;
  const direct=labels.hit?labels.hit(index,u-x,w-y):k&127;
@@ -269,7 +272,7 @@ async function paint(v,p,stamp=linkStamp,resume=false){
  };
  function finishPicture(){
   if(!s.ready||!resting()||s.dirty||s.fresh||!p.ink)return;
-  const {ink,done,finished,eraser}=p;
+  const {ink,done,finished,eraser,fixedDetails}=p;
   let hash=ink,repair=null;
   if(s.covered<s.required){
    // Stage the repaired PNG separately. Keep the child's draft and visible
@@ -289,8 +292,8 @@ async function paint(v,p,stamp=linkStamp,resume=false){
     repair={frame,patches}
    }
   }
-  p.done=true;p.ink=p.finished=hash;delete p.eraser;
-  if(!save()){Object.assign(p,{ink,done,finished,eraser});return}
+  p.done=true;p.ink=p.finished=hash;p.fixedDetails=true;delete p.eraser;
+  if(!save()){Object.assign(p,{ink,done,finished,eraser,fixedDetails});return}
   if(repair){
    const {frame,patches}=repair,active=new Uint8Array(v.count+1);
    for(let i=0;i<patches.length;i+=2)active[labels[patches[i]/4]]=1;
@@ -497,7 +500,7 @@ async function paint(v,p,stamp=linkStamp,resume=false){
   if(drag)return;
   const r=el.getBoundingClientRect(),unit=384/s.scale/r.width;
   const x=s.ox+unit*(e.clientX-r.left),y=s.oy+unit*(e.clientY-r.top),pen=e.pointerType==='pen',c=s.colors[s.choice];
-  const seed=c&&hint&&!hint.outside&&current.help&&!labels.inEye?.(x,y)&&
+  const seed=c&&hint&&!hint.outside&&current.help&&!fixedInkAt(labels,x,y)&&
    Math.hypot(e.clientX-r.left-hint.x*r.width,e.clientY-r.top-hint.y*r.height)<=32?hint.index:null;
   el.setPointerCapture(e.pointerId);
   drag={id:e.pointerId,pen,touch:e.pointerType==='touch',seed,x:e.clientX,y:e.clientY,

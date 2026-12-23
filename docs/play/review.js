@@ -22,7 +22,8 @@ function alternatePaint(v){
  return v.studio.preview.map((c,k)=>c===pigment&&(!regions||regions.includes(k+1))?brights[index]:c)
 }
 async function studyFrames(v,mode='example',size=768,hash=''){
- const [labels,line,original,saved]=await Promise.all([readMap(v).then(x=>regionMap(v,x)),loadLine(v),srcImage(v.im),hash?srcImage(urlFor(hash)):null]);
+ const protect=!hash||finishEdition(current,v.i,hash)!==1;
+ const [labels,line,original,saved]=await Promise.all([readMap(v).then(x=>regionMap(v,x,protect)),loadLine(v),srcImage(v.im),hash?srcImage(urlFor(hash)):null]);
  const ink=canvas(384),ctx=ink.getContext('2d',{willReadFrequently:true});
  const paints=mode==='other'?alternatePaint(v):v.studio.preview;
  if(saved)ctx.drawImage(saved,0,0,384,384);

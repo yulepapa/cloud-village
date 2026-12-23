@@ -4,7 +4,7 @@ import mimetypes,base64,zipfile,hashlib,json,re,html
 root=Path(__file__).resolve().parents[1]
 dest=root/'output'
 dest.mkdir(exist_ok=True)
-bundle=root/'build/CloudVillage-2.0.0-offline.zip'
+bundle=root/'build/CloudVillage-2.0.1-offline.zip'
 f=dest/'CloudVillage-v2-Story32.html'
 with zipfile.ZipFile(bundle) as z:
     def read(name):return z.read(name).decode('utf-8').replace('\r\n','\n')

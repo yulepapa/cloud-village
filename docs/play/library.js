@@ -2,7 +2,7 @@
 const emptyPic=()=>({stroke:0,level:0,traced:false,ink:'',done:false,finished:''});
 let pageSave=0,bookItems=[],maxPage=0,stacks=[],linkStamp=0;
 function album(p){
- return [...Object.entries(p.pics).filter(([n,x])=>x.finished).map(([n,x])=>({n:+n,hash:x.finished,old:false,prior:!!x.prior})),...p.older].sort((a,b)=>a.n-b.n)
+ return [...Object.entries(p.pics).filter(([n,x])=>x.finished).map(([n,x])=>({n:+n,hash:x.finished,old:false,prior:!!x.prior,completed:true,fixedDetails:x.fixedDetails===true})),...p.older].sort((a,b)=>a.n-b.n)
 }
 function refs(p){return Object.values(p.pics).filter(x=>x.done).length}
 // References with paint outside the map use the same compositor as the album.
@@ -59,7 +59,16 @@ function compose(c,ink,line,currentEdition,v,labels){
   g.drawImage(line,0,0,c.width,c.height)
  }
 }
-async function miniature(el,n,h,old=false,legacyFile='',prior=false,meter=null){
+// Saved PNGs contain the child's pigments. A 2.0.0 finish also used those
+// pigments under the facial accents. Preserve this when viewing it again.
+function finishEdition(profile,n,h,work){
+ if(!h)return 0;
+ const pic=profile?.pics[n];
+ const saved=work?.completed===true?work:pic?.finished===h?pic:
+  profile?.older.find(t=>t.n===n&&t.hash===h&&t.completed===true);
+ return saved?(saved.fixedDetails===true?2:1):0
+}
+async function miniature(el,n,h,old=false,legacyFile='',prior=false,meter=null,edition=finishEdition(current,n,h)){
  const v=getItem(n);if(!v)return;
  try{
   const latest=!old&&!prior&&!legacyFile;
@@ -70,7 +79,7 @@ async function miniature(el,n,h,old=false,legacyFile='',prior=false,meter=null){
    load?readMap(v):null
   ]);
   if(el.isConnected){
-   const labels=map&&regionMap(v,map);
+   const labels=map&&regionMap(v,map,edition!==1);
    // Derive the card meter from the saved drawing, including pre-upgrade files.
    if(meter&&labels&&ink){
     const g=canvas(384).getContext('2d');
@@ -78,8 +87,7 @@ async function miniature(el,n,h,old=false,legacyFile='',prior=false,meter=null){
     const {amount,total}=countZones(v,labels,g.getImageData(0,0,384,384).data);
     meter.style.width=Math.min(99,100*amount/(255*total))+'%'
    }
-   const earned=latest&&v.relief&&!!h&&data.list.some(profile=>
-    profile.pics[n]?.finished===h||profile.older.some(t=>t.n===n&&t.hash===h&&t.completed===true));
+   const earned=latest&&v.relief&&!!h&&edition>0;
    if(earned&&labels&&ink&&await finishedView(el,ink,v,labels,true)){
     el.dataset.rendered='volume';return
    }
@@ -91,7 +99,7 @@ function paintCovers(group,leaf){
  leaf.querySelectorAll('.door .photo').forEach((el,i)=>{
   let p=group[i],c=p.cover;if(!c)return;
   el.classList.add('hasCover');el.insertAdjacentHTML('afterbegin','<canvas width="320" height="320"></canvas>');
-  miniature(el.querySelector('canvas'),c.n,c.hash,c.old,'',c.prior)
+  miniature(el.querySelector('canvas'),c.n,c.hash,c.old,'',c.prior,null,finishEdition(p,c.n,c.hash,c))
  })
 }
 function pool(m,ch){
@@ -182,7 +190,10 @@ function library(enter=true){
   if(!group.length)content=btn('mode-'+current.mode,'그림 고르기',bust(current.face)+'완성한 그림이 여기에 모여요.<span class="ticket green">그림 고르기</span>','blank');
   leaf.innerHTML='<div class="drawings '+(group.length<=4?'few':'')+'">'+content+'</div>';
   leaf.querySelectorAll('img[data-art]').forEach(im=>showSample(im,+im.dataset.art));
-  leaf.querySelectorAll('.sample canvas').forEach(el=>miniature(el,+el.dataset.num,el.dataset.h,el.dataset.old==='1','',el.dataset.prior==='1',el.closest('button').querySelector('.tileMeter i')))
+  leaf.querySelectorAll('.sample canvas').forEach((el,i)=>{
+   const {num,h,old,prior}=el.dataset;
+   miniature(el,+num,h,old==='1','',prior==='1',el.closest('button').querySelector('.tileMeter i'),finishEdition(current,+num,h,own?group[i]:null))
+  })
  }
  function update(pos,init){
   const {n,ch,all,end}=pages[pos];
@@ -263,7 +274,7 @@ function selectPicture(n,start=0){
   if(cmd==='continue')openPicture(n,true)
  },closeDialog,true);
  $$('.historyCard canvas').forEach((el,k)=>{
-  const t=works[start+k];miniature(el,n,t.hash,t.old,'',t.prior)
+  const t=works[start+k];miniature(el,n,t.hash,t.old,'',t.prior,null,finishEdition(current,n,t.hash,t))
  })
 }
 let chosen=null,historyReturn=null;
@@ -273,7 +284,7 @@ function viewer(i,scoped=false){
  view('viewer',toolbar()+'<h1 class="heading"></h1><div class="showcase stage"></div><div class="bar">'+btn('cover','표지로 쓰기',icon('heart')+'표지로 쓰기','ticket green')+btn('export','그림 저장',icon('file')+'그림 저장','ticket')+btn('again','새로 그리기',icon('add')+'새로 그리기','ticket')+'</div>',true,tints(current.hue));
  pager($('.showcase'),stacks.length,i,(leaf,k)=>{
   const t=stacks[k];leaf.innerHTML='<div class="paper mount"><canvas width="1152" height="1152"></canvas></div>';
-  miniature(leaf.querySelector('canvas'),t.n,t.hash,t.old,'',t.prior)
+  miniature(leaf.querySelector('canvas'),t.n,t.hash,t.old,'',t.prior,null,finishEdition(current,t.n,t.hash,t))
  },k=>{
   chosen=stacks[k];
   if(scoped)historyReturn={n:chosen.n,start:Math.floor(k/3)*3};
@@ -284,7 +295,7 @@ function viewer(i,scoped=false){
 function keepPrevious(n,p){
  const add=[];
  for(const hash of new Set([p?.finished,p?.ink])){
-  if(hash&&!current.older.some(q=>q.hash===hash&&q.n===n))add.push({n,hash,old:false,prior:!!p.prior,completed:hash===p.finished})
+  if(hash&&!current.older.some(q=>q.hash===hash&&q.n===n))add.push({n,hash,old:false,prior:!!p.prior,completed:hash===p.finished,fixedDetails:p.fixedDetails===true})
  }
  if(current.older.length+add.length>3000){toast('그림책이 가득 찼어요. 보호자와 함께 확인해 주세요.');return false}
  current.older.unshift(...add);return true
