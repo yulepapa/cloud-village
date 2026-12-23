@@ -1,0 +1,64 @@
+.screen.reviewRoot{background:#f8f5ec;display:block;position:fixed;inset:0;width:100%;height:100%;padding:0;overflow:auto;overscroll-behavior:contain;touch-action:pan-y;letter-spacing:-.03em;color:#332640;font:400 clamp(16px,1.38vw,25px)/1.2 Story,"Apple SD Gothic Neo",sans-serif}
+.reviewPage{width:min(96%,1540px);margin:auto;padding:.7em 0 1.4em}
+.reviewRoot button{font:inherit;color:inherit;touch-action:manipulation}
+.reviewRoot button:focus-visible{outline:3px solid #5d51cf;outline-offset:3px}
+.reviewRoot header,.studyTitle,.subRow,.studyHeading,.controlPane,.reviewRoot nav,.reviewLogo{display:flex;align-items:center;gap:.65em}
+.reviewRoot header,.studyHeading,.subRow{justify-content:space-between}
+.reviewRoot header{padding:0 .3em .75em}
+.reviewLogo{font-size:1.42em;gap:.27em;letter-spacing:-.05em}
+.reviewLogo i{width:1em;height:1em;background:url(media/flower.svg) center/contain no-repeat}
+.reviewRoot nav{background:#ece6dc;border-radius:2em;padding:.24em;gap:.2em}
+.reviewRoot nav button,.reviewRoot .archiveBtn,.controlPane button{padding:.58em 1.2em .48em;border-radius:1.8em}
+.reviewRoot nav button[aria-pressed=true]{background:white;color:#604497;box-shadow:0 2px 5px #57371412}
+.reviewRoot .archiveBtn,.controlPane .traceBtn{background:#fff;color:#583788;border:1px solid #e3d6ed}
+.reviewRoot .tryBtn{background:#604397;color:white;box-shadow:0 .18em 0 #422877;font-size:1.12em}
+.studyMain{padding:1.2em 1.35em .85em;border-radius:1.6em;background:#ebe6f8}
+.studyHeading{padding:0 .24em .92em}
+.studyTitle small{display:block;font-size:.87em;color:#695186}
+.studyTitle h1{font-size:1.76em;line-height:1.15;margin:.08em 0 0;font-weight:400;letter-spacing:-.035em}
+.studyTitle .arr{width:2.25em;height:2.25em;background:white;border-radius:50%;color:#644397}
+.studyTitle .prev svg{transform:rotate(180deg)}
+.comparePane{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.7em}
+.reviewRoot .stageArt{display:flex;flex-flow:column;align-items:center;background:white;border-radius:1.1em;padding:.7em .5em .35em;min-width:0}
+.stageArt b{font-weight:400;font-size:1.1em;color:#4c4164}
+.stageArt:nth-child(3) b{color:#047c70}
+.stageArt .drawing{display:grid;width:100%;aspect-ratio:1;place-items:center}
+.stageArt canvas{max-width:100%;width:100%;display:block}
+.subRow{margin-top:.7em;color:#6b5c83;font-size:.94em}
+.subRow nav{background:#dad1ee}
+.reviewRoot .picker{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));margin:1.05em 0 0;gap:.6em}
+.reviewRoot .pickArt{display:flex;flex-flow:column;align-items:center;background:white;border-radius:.9em;box-shadow:0 2px 0 #5c3b2612;padding:.32em .2em .45em;min-width:0}
+.pickArt img{display:block;width:min(85%,12vh);aspect-ratio:1;object-fit:contain}
+.pickArt span{max-width:100%;font-size:.86em;white-space:normal;word-break:keep-all}
+.pickArt[aria-pressed=true]{outline:3px solid #7755ad}
+.pickArt i{position:absolute;top:.3em;right:.45em;font-style:normal;color:#ffab15}
+#closer{border:0;border-radius:1.1em;background:white;color:var(--ink);padding:1em;text-align:center;overflow:visible}
+#closer::backdrop{background:#211634a8}
+#closer strong{font-size:1.3em;font-weight:400}
+#closer button{position:absolute;top:.2em;right:.4em;width:1.3em;height:1.3em;font-size:1.9em;line-height:1}
+#closer canvas{display:block;width:min(87vw,81dvh);touch-action:pinch-zoom}
+@media(max-width:850px){.reviewRoot .picker{grid-template-columns:repeat(4,minmax(0,1fr))}.reviewRoot .reviewPage{font-size:15px}.studyMain{padding:.8em}.reviewRoot header button,.reviewRoot nav button,.controlPane button{padding:.65em .7em .54em}}
+@media(max-width:650px) and (orientation:portrait){.reviewRoot .reviewPage{font-size:14px}.reviewRoot header{flex-wrap:wrap}.reviewRoot header nav{order:3;width:100%;justify-content:center}.reviewRoot header nav button{flex:1}.comparePane{grid-template-columns:1fr 1fr}.studyHeading{flex-direction:column}.studyTitle{width:100%;justify-content:space-between}.subRow{flex-direction:column}.reviewRoot .picker{grid-template-columns:repeat(3,minmax(0,1fr))}.reviewRoot .pickArt{min-height:105px}}
+
+.pickArt{position:relative}
+@media(min-width:851px) and (orientation:landscape){
+.reviewRoot .pickArt img{width:min(82%,9.1vh)}
+.reviewRoot .reviewPage{padding:.55em 0 .6em}
+.reviewRoot .picker{margin-top:.65em;gap:.55em}
+.reviewRoot .studyMain{padding:.95em 1.3em .65em}
+.reviewRoot .studyHeading{padding-bottom:.7em}
+.reviewRoot .drawing{max-width:34vh}
+.reviewRoot .pickArt span{font-size:.84em;line-height:1.05}
+.reviewRoot .pickArt{justify-content:center}
+}
+@media(min-aspect-ratio:17/10) and (min-width:851px){
+.reviewRoot .reviewPage{font-size:min(1em,2.1vh)}
+.reviewRoot .drawing{max-width:32vh}
+.reviewRoot .pickArt img{width:min(82%,8.5vh)}
+}
+
+.reviewRoot .eyeChoice{display:flex;align-items:center;gap:.55em;white-space:nowrap}
+.reviewRoot .subRow{flex-wrap:wrap}
+.reviewRoot .eyeChoice nav button{min-width:3.7em;padding-inline:.9em}
+@media(max-width:900px){.reviewRoot .subRow>span{display:none}}
+@media(max-width:650px) and (orientation:portrait){.reviewRoot .subRow{gap:.45em}.reviewRoot .eyeChoice nav button{min-height:38px}}

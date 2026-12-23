@@ -1,0 +1,9 @@
+<resources>
+<style name="Studio" parent="@android:style/Theme.Material.NoActionBar">
+    <item name="android:windowBackground">#112958</item>
+    <item name="android:windowFullscreen">true</item>
+    <item name="android:windowNoTitle">true</item>
+    <item name="android:colorAccent">#ffce55</item>
+    <item name="android:navigationBarColor">#112958</item>
+</style>
+</resources>

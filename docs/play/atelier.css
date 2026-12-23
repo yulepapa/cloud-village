@@ -1,0 +1,172 @@
+/* A single sheet, a small reference print and a porcelain paint box. */
+.paintPane{gap:1.24rem}
+.paintPane .easel{gap:1.4rem}
+.paintPane .heading{font-size:min(3.65rem,44rem / var(--letters))}
+.paintPane .paper.art{width:var(--sheet,50.6rem);padding:.36rem;border-radius:2.1rem;grid-template-columns:100%;grid-template-rows:100%}
+.paintPane .art canvas{grid-area:1/1/2/2;min-width:0;min-height:0}
+#gapHint{grid-area:1/1;position:relative;width:100%;height:100%;min-width:0;min-height:0;pointer-events:none;overflow:hidden;border-radius:1.75rem}
+#gapHint #glimmer{position:absolute;inset:0;transform-origin:0 0;border-radius:0;opacity:.62;animation:gapColour 1.8s ease-in-out infinite}
+#gapHint i{position:absolute;display:grid;place-items:center;width:clamp(34px,4rem,52px);aspect-ratio:1;
+ transform:translate(-50%,-50%);border:clamp(3px,.38rem,5px) solid #da0b5a;border-radius:50%;
+ box-shadow:0 0 0 3px white,inset 0 0 0 2px white,0 .24rem .64rem #280e3588;animation:gapRing 1.8s ease-in-out infinite}
+#gapHint.outside #glimmer{display:none}
+#gapHint.outside i{background:#da0b5a}
+#gapHint.outside i:before{content:"";width:60%;aspect-ratio:1;background:white;transform:rotate(var(--angle));clip-path:polygon(0 39%,55% 39%,35% 15%,53% 2%,100% 50%,53% 98%,35% 85%,55% 61%,0 61%)}
+@keyframes gapRing{0%,100%{transform:translate(-50%,-50%) scale(.93)}50%{transform:translate(-50%,-50%) scale(1.14)}}
+@keyframes gapColour{0%,100%{opacity:.36}50%{opacity:.78}}
+.paintPane .leftRef{gap:0}
+.paintPane .leftRef figure{position:relative;overflow:visible;padding:.42rem .42rem 1.15rem;border-radius:2.28rem;background:linear-gradient(#fffcf5,#fff5e1)}
+.paintPane.evening .leftRef figure{background:linear-gradient(#fffcff,#f2e7ff)}
+.barMeter{position:relative;border-radius:2rem;padding:.28rem;width:91%;margin:1.14rem auto 0;background:#234962;box-shadow:inset 0 .2rem .24rem #051d3b77,0 .16rem .08rem #fff,0 0 0 .1rem #234762;overflow:hidden}
+#meter{display:block;border-radius:2rem;width:100%;height:1.36rem;background:linear-gradient(#fffaac 0%,#ffdd56 26%,#ffbf29 67%,#ff9619);transform-origin:left center;transition:transform .095s linear}
+#meter:before{content:'';display:block;position:relative;left:.46rem;top:.17rem;width:94%;height:.2rem;border-radius:2rem;background:#fff9cfad}
+.barMeter.full #meter{background:linear-gradient(#b9ffe4,#43e6ab 30%,#13bf9b)}
+.paintPane .rightPalette{flex:none;width:19.8rem;display:flex;flex-flow:column nowrap;align-items:stretch;justify-content:center;gap:.34rem;padding:.64rem .65rem 1rem;border-radius:3rem;background:linear-gradient(120deg,#fffcf4,#fff5e2 75%);color:#17375b}
+.paintPane .pigments{height:33.8rem;border-radius:2.22rem}
+.pigments .leaf{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(5,1fr);padding:.18rem .28rem}
+.paintPane .pigments .swatch{height:5.58rem;width:5.58rem;border-radius:50%;border:.23rem solid #fffffff2;background:
+ radial-gradient(ellipse at 43% 78%,#ffffff40,transparent 46%),
+ linear-gradient(150deg,#ffffff26 4%,#fff0 46%,#29154013 78%),
+ var(--c);
+ box-shadow:inset .1rem .25rem .21rem #ffffff82,inset -.05rem -.42rem .38rem #1e0b392c,0 0 0 .12rem #b9a99477,0 .27rem .24rem #381d3838;
+ outline:none;isolation:isolate;transition:box-shadow .16s,transform .18s}
+.paintPane .pigments .swatch:before{content:'';position:absolute;top:8%;left:14%;width:59%;height:27%;border-radius:60% 54% 46% 55%;background:linear-gradient(172deg,#ffffffce,#ffffff10 92%);transform:rotate(-17deg);pointer-events:none}
+.paintPane .pigments .swatch:after{content:'';position:absolute;width:7%;height:12%;top:34%;left:9%;background:#ffffffbc;border-radius:50%;transform:rotate(21deg);pointer-events:none}
+.paintPane .pigments .swatch[aria-pressed=true]{box-shadow:inset .1rem .25rem .21rem #ffffff82,inset -.05rem -.42rem .38rem #1e0b392c,0 0 0 .3rem #193b5a,0 .36rem .35rem #1c21404d}
+.paintPane .pigments .swatch:focus-visible{outline:.21rem solid #027172;outline-offset:.32rem}
+.pigments .swatch svg{width:2.28rem;height:2.28rem;z-index:2;filter:drop-shadow(0 .12rem .14rem #0c1949e0) drop-shadow(0 0 .1rem #0007);animation:wet .23s cubic-bezier(.2,.75,.29,1.5)}
+@keyframes wet{0%{transform:scale(.62)}80%{transform:scale(1.07)}100%{transform:scale(1)}}
+.colorPages,.pageDots,.sizes{display:flex;align-items:center;justify-content:center}
+.colorPages{justify-content:space-between;padding:0 .56rem}
+.colorPages .flip{width:4.25rem;height:4.25rem;flex:none}
+.pageDots{gap:.51rem}
+.pageDots i{display:block;width:.72rem;height:.72rem;border-radius:1rem;background:#b1b8c0;transition:width .2s}
+.pageDots i.on{background:#037769;width:1.55rem}
+.evening .pageDots i.on{background:#6752a6}
+.sizes{margin:.28rem .38rem .17rem;gap:.42rem;padding:.35rem;border-radius:1.8rem;background:#7152380e;box-shadow:inset 0 .12rem .24rem #61412f15}
+.lineChoice{flex:1;height:4.15rem;border-radius:1.52rem}
+.lineChoice i{display:block;border-radius:1.2rem;width:3.15rem;background:var(--pigment);box-shadow:0 0 0 .1rem #15365350,inset 0 .1rem .1rem #00224411}
+.lineChoice[aria-pressed=true]{background:white;box-shadow:0 0 0 .2rem #13796c,0 .23rem .26rem #542a231f}
+.paintPane .rightPalette .wiper{font-size:1.74rem;width:auto;margin:.24rem .46rem 0;height:4.42rem;gap:.7rem;border-radius:2rem;box-shadow:0 .21rem .1rem #c6b399;color:#274262}
+.paintPane .wiper{touch-action:none;-webkit-touch-callout:none}
+.wiper.holding:after{content:"";position:absolute;bottom:.14rem;left:15%;width:70%;height:max(3px,.31rem);border-radius:1rem;background:#007969;animation:eraserHold .7s linear both}
+@keyframes eraserHold{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.wiper .rubber{height:2.89rem;width:3.49rem}
+.paintPane .rightPalette .wiper[aria-pressed=true]{background:#ffe0ea;box-shadow:0 0 0 .24rem #af3a62}
+@media (orientation:portrait){
+ .paintPane .toolbar{top:calc(50% - 44.9rem)}
+ .paintPane .toolbar .ctrl{width:5.7rem;height:5.7rem;font-size:2.5rem}
+ .paintPane .namebar{margin-right:6.95rem;gap:.8rem}
+ .paintPane .listen.ticket{padding:.5rem 1rem}
+ .paintPane .heading{font-size:min(2.95rem,19rem / var(--letters))}
+ .paintPane .heading:before,.paintPane .heading:after{display:none}
+ .leftHanded .leftRef,.leftHanded .leftRef figure{flex-direction:row-reverse}
+ .paintPane.leftHanded .rightPalette{grid-template-columns:16rem 36rem}
+ .paintPane.leftHanded .pigments{grid-column:2}
+ .paintPane.leftHanded .rightPalette :is(.colorPages,.sizes,.wiper){grid-column:1}
+ .paintPane .easel{gap:1.48rem}
+ .paintPane .leftRef{width:100%;gap:1.2rem}
+ .paintPane .leftRef figure{display:flex;align-items:center;gap:1rem;justify-content:space-around;width:36rem;height:13.6rem;padding:.35rem 1rem .35rem .55rem}
+ .paintPane .refInline{flex:none;width:12.2rem}
+ .paintPane .leftRef .continueInk{margin-top:0}
+ .paintPane .barMeter{width:19rem;margin:0}
+ .paintPane .rightPalette{display:grid;grid-template-columns:36rem 16rem;grid-template-rows:repeat(3,5rem);padding:.75rem;width:55.6rem;gap:.5rem;align-items:center}
+ .paintPane .pigments{height:16rem;grid-area:1/1/4/2}
+ .paintPane .pigments .leaf{grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(2,1fr)}
+ .paintPane .colorPages{grid-area:1/2}
+ .paintPane .sizes{grid-area:2/2}
+ .paintPane .rightPalette .wiper{grid-area:3/2;flex-direction:row}
+}
+@media(prefers-reduced-motion:reduce){.paintPane *{animation:none!important;transition:none!important}}
+
+.paintPane .continueInk{margin-top:1.2rem;min-height:4.3rem;font-size:1.65rem;padding:.6rem 1.2rem;gap:.6rem}
+.paintPane .continueInk svg{width:1.9rem}
+.library .under .folio{font-variant-numeric:tabular-nums;white-space:nowrap;min-width:7.4rem;text-align:center}
+
+/* The sample clips its own crop. The short first-use hint sits outside it. */
+.refInline{position:relative;aspect-ratio:1;overflow:hidden;touch-action:none;overscroll-behavior:contain;border-radius:1.68rem;background:white;cursor:grab}
+.refInline:active{cursor:grabbing}
+.paintPane .refInline img{display:block;width:100%;height:100%;border-radius:0;pointer-events:none;user-select:none}
+.refGuide{pointer-events:none;position:absolute;bottom:calc(100% + 1.15rem);left:50%;transform:translateX(-50%);display:grid;grid-template-columns:4.8rem auto;align-items:center;gap:.5rem;padding:.98rem 1.18rem .98rem .7rem;border-radius:3rem;background:#14395a;color:#fffefa;box-shadow:0 .3rem .65rem #1915523b;font-size:1.51rem;line-height:1.3;white-space:nowrap;animation:guideShow 4.9s ease both}
+.refGuide span{grid-area:1/2;animation:guideSpread 4.9s ease both}
+.refGuide span:last-of-type{animation-name:guideReset}
+.refGuide i{grid-area:1/1;position:relative;display:grid;place-items:center}
+.refGuide i:before,.refGuide i:after{--dir:1;content:"";grid-area:1/1;width:1.12rem;aspect-ratio:1;border-radius:50%;background:#ffdf74;box-shadow:0 0 0 .21rem #fffc;animation:guideTouch 4.9s ease-in-out both}
+.refGuide i:before{--dir:-1}
+@keyframes guideShow{0%,6%,100%{opacity:0}12%,93%{opacity:1}}
+@keyframes guideSpread{0%,45%{opacity:1}49%,100%{opacity:0}}
+@keyframes guideReset{0%,49%{opacity:0}55%,100%{opacity:1}}
+@keyframes guideTouch{
+ 0%,13%,42%{transform:translateX(calc(.87rem * var(--dir)))}
+ 26%,31%{transform:translateX(calc(1.77rem * var(--dir)))}
+ 52%,60%,72%,84%,100%{transform:scale(1.08)}
+ 66%,78%{transform:scale(.62)}
+}
+@media(orientation:portrait){
+ .paintPane .refGuide{left:auto;right:.5rem;bottom:calc(50% + 1.6rem);transform:none;font-size:1.4rem;padding:.7rem .95rem .7rem .45rem}
+ .paintPane.leftHanded .refGuide{left:.5rem;right:auto}
+}
+@media(prefers-reduced-motion:reduce){
+ .refGuide{display:flex;flex-direction:column;gap:.12rem;padding:.5rem 1.4rem}
+ .refGuide i{display:none}
+}
+
+/* Both rows share three columns. Only the side panels switch places. */
+.paintPane .toolbar [disabled]{opacity:1;filter:none;color:#92989c;background:#eeeae2;border-color:#f6f1e7;box-shadow:0 .25rem #bdb4a6}
+@media (orientation:landscape){
+ .paintPane{
+  --sheet:50.6rem;--gap:1.25rem;gap:var(--gap);
+  --side:clamp(22.1rem,(100vw - var(--sheet) - 2 * var(--gap) - 2.7rem)/2,25.2rem);
+  --columns:var(--side) var(--sheet) var(--side)
+ }
+ .paintPane .toolbar,.paintPane .easel{display:grid;grid-template-columns:var(--columns);gap:var(--gap);width:max-content}
+ .paintPane .toolbar{width:100%;justify-content:center;padding:0;top:calc(50% - (var(--sheet) + var(--gap))/2);transform:translateY(-50%)}
+ .paintPane .toolbar{--tool:5.35rem}
+ .paintPane .toolbar .ctrl{width:var(--tool);height:var(--tool)}
+ .paintPane .toolbar .tools{grid-column:3;justify-content:center;gap:var(--gap)}
+ .paintPane .toolbar [data-do=back]{position:absolute;left:var(--nav-inset)}
+ .paintPane .easel{grid-template-areas:"sample board tray"}
+ .paintPane.leftHanded .easel{grid-template-areas:"tray board sample"}
+ .paintPane .leftRef{grid-area:sample;width:100%}
+ .paintPane .art{grid-area:board}
+ .paintPane .rightPalette{grid-area:tray;width:100%;height:var(--sheet);border-radius:2.1rem;padding:.6rem calc((var(--side) - 18.5rem)/2) .9rem}
+ .paintPane .leftRef figure{border-radius:2.1rem}
+ .paintPane .colorPages,.paintPane .sizes,.paintPane .wiper{flex-shrink:0}
+}
+.paintPane .refGuide b{grid-column:1/-1;justify-self:center;color:#ffe594}
+.paintPane .refGuide b:only-child{padding-left:.5rem}
+.paintPane .pigments .swatch.found{
+ outline:.34rem solid #c6166b;outline-offset:.08rem;
+ box-shadow:inset 0 -.42rem .38rem #1e0b392c,0 0 0 .56rem white;
+ animation:findPigment .78s ease-in-out 3
+}
+@keyframes findPigment{0%,100%{scale:.93}50%{scale:1.03;outline-color:#6b21bf}}
+@media (orientation:landscape) and (max-width:1156px),(orientation:landscape) and (max-height:710px){
+ .paintPane :is(.ctrl,.lineChoice,.flip,.wiper)::before,.library :is(.ctrl,.facechip)::before{
+  content:"";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);
+  min-width:48px;min-height:48px;width:100%;height:100%
+ }
+ .paintPane .pigments .swatch{width:max(5.58rem,48px);height:max(5.58rem,48px)}
+}
+@media (orientation:landscape) and (max-height:510px){
+ .paintPane .toolbar{--tool:6rem}
+ .paintPane .toolbar .ctrl{font-size:2.6rem}
+}
+/* Short tablet windows need separate hit bands, even above the eraser. */
+@media (orientation:landscape) and (min-width:800px) and (min-height:494px) and (max-height:609px){
+ .paintPane .rightPalette{padding:.52rem calc((var(--side) - 19rem)/2);gap:.3rem}
+ .paintPane .pigments{height:auto;flex:1;min-height:0}
+ .paintPane .sizes{margin:0;padding:0;gap:.25rem}
+ .paintPane .colorPages,.paintPane .sizes,.paintPane .rightPalette .wiper{height:48px;margin-top:0}
+ .paintPane .lineChoice{height:44px}
+ .paintPane .pigments .swatch{height:46px;width:46px}
+ .paintPane .pigments .swatch:after{inset:auto;width:48px;height:48px;background:none;transform:none;pointer-events:auto}
+}
+
+
+/* Only the two side panels move. Keep the child's drawing above their edges. */
+.paintPane .easel.switching .art{z-index:1}
+.paintPane .easel.switching :is(.rightPalette,.leftRef){pointer-events:none}
+body[data-sky=christmas] .paintPane :is(.leftRef figure,.rightPalette){
+ background:linear-gradient(145deg,#fff,#e1f3ff);box-shadow:0 .4rem #b8dcf7,0 .7rem #537ca4,0 1.2rem 1.6rem #143e6966
+}

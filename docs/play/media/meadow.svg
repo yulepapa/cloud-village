@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 450" preserveAspectRatio="none">
+<defs>
+<linearGradient id="grass" x2="0.3" y2="1"><stop stop-color="#ace09d"/><stop offset="1" stop-color="#5fbc92"/></linearGradient>
+<g id="daisy"><path d="M0 6 Q-4 26-1 38M0 33Q-23 34-22 19Q-8 19 0 33M0 28Q5 13 21 14Q16 28 0 28" stroke="#548E68" stroke-width="4" fill="#548E68"/>
+<g fill="#fffff4"><circle cx="0" cy="-9" r="8"/><circle cx="-10" cy="-2" r="8"/><circle cx="10" cy="-2" r="8"/><circle cx="-7" cy="9" r="8"/><circle cx="7" cy="9" r="8"/></g><circle fill="#ffbd41" r="7"/></g></defs>
+<path fill="#b0db9e" d="M0 128Q367 259 792 200T1600 90V450H0Z"/><path fill="url(#grass)" d="M0 228Q326 109 809 244T1600 165V450H0Z"/>
+<path fill="#84ce89" d="M0 277Q531 425 1120 265T1600 285V450H0Z"/>
+<use href="#daisy" transform="translate(119 331) scale(1.4)"/><use href="#daisy" x="61" y="274"/><use href="#daisy" x="1500" y="307"/>
+<use href="#daisy" transform="translate(1420 368) scale(1.35)"/><use href="#daisy" x="390" y="396"/>
+</svg>

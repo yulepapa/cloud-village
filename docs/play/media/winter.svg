@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 450" preserveAspectRatio="none">
+<defs>
+<linearGradient id="a" x2=".2" y2="1"><stop stop-color="#d2eaff"/><stop offset="1" stop-color="#638fd7"/></linearGradient>
+<linearGradient id="b" x2=".3" y2="1"><stop stop-color="#95c4f9"/><stop offset="1" stop-color="#3564af"/></linearGradient>
+<g id="tree"><path fill="#204b86" d="M60 0 16 81h16L6 137h21L0 189Q60 205 120 189L95 137H114L88 81H104Z"/>
+<path fill="url(#a)" d="M60 0 16 81q9 12 24-2t30 1 34 1zM32 82 6 137q7 11 19 0t30 0 28 1 31-1L91 86q4 29-13 29t-30-1-16-32M27 150 0 189q16 17 28 0t29-2 37 0 26 2l-26-41q0 23-23 19t-44-17"/>
+<path fill="#ffdb74" d="M60-8l4 9 10 2-7 7 1 10-8-6-9 6 2-10-8-7 10-2Z"/></g>
+<g id="house"><path fill="#a75b4e" d="M4 44 50 9l45 35v51H4z"/><path fill="#4e365e" d="M17 36V5h12v17L49 5l57 44-5 7L49 19 0 57l-6-8Z"/>
+<path fill="#ffe8a5" d="M19 52h21v21H19zm41 0h21v21H60Z"/><path stroke="#ffbd66" stroke-width="2" d="M29 52v21M19 62h21M70 52v21M60 62h21"/>
+<path d="M-4 44 48 4l54 40" fill="none" stroke="url(#a)" stroke-linecap="round" stroke-width="14"/></g>
+</defs>
+<path d="M0 120Q300 255 590 223T1050 180T1600 76V450H0" fill="#4879bb"/>
+<path d="M0 140Q200 229 398 241T870 207T1200 214T1600 108V450H0" fill="url(#b)"/>
+<use href="#tree" x="44" y="98"/><use href="#tree" transform="translate(1540 117) scale(.7)"/>
+<use href="#house" transform="translate(165 205) scale(.9)"/><use href="#house" transform="translate(1390 144) scale(1.15)"/>
+<path d="M0 350Q355 192 677 305T1223 284T1600 240V450H0" fill="url(#a)"/>
+<use href="#tree" transform="translate(-44 141) scale(1.45)"/><use href="#tree" transform="translate(1450 39) scale(1.8)"/>
+<path d="M0 348Q226 393 575 351T1115 375T1600 317V450H0" fill="url(#b)"/>
+</svg>

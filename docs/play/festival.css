@@ -1,0 +1,45 @@
+/* The first screen and stage use the same winter artwork as the gift page. */
+#cover .front{inset:0;aspect-ratio:auto;width:100%;background-size:cover;background-position:58% center}
+#cover .winterTitle{position:absolute;left:5.2%;top:50%;transform:translateY(-50%);color:#fff9e9;text-align:center;font-family:Story,sans-serif;text-shadow:0 .18em .7em #0a255baa}
+.winterTitle img{width:5.7vw;filter:drop-shadow(0 .2em .24em #1722466e)}
+#cover .winterTitle h1{margin:.15em 0 0;font-size:8.4vw;line-height:1.1;letter-spacing:-.065em;font-weight:400;color:inherit;text-shadow:0 .055em 0 #0c275d}
+.winterTitle p{font-size:2.8vw;margin:.15em 0 1.3em;letter-spacing:.015em;color:#dff4ff}
+.winterTitle b{display:inline-block;border-radius:4em;padding:.5em 1.3em;background:#ffdc7b;color:#4c3119;text-shadow:none;box-shadow:0 .15em #cc7b2a,0 .38em 1em #142e5770;font-size:2.45vw;font-weight:400}
+#cover .introAudio{top:2.6vh;left:auto;right:2.4vw}
+#cover .mute{width:clamp(48px,5.6vw,78px)}
+body #meadow{background:url(media/meadow.svg) center bottom/100% 40% no-repeat,linear-gradient(#9fdcf4,#fff7db 95%)}
+body[data-sky=night] #meadow{background:url(media/meadow.svg) center bottom/100% 33% no-repeat,linear-gradient(#161940,#465299 78%,#704b91)}
+body[data-sky=christmas] #meadow{background:url(media/winter.svg) center bottom/100% 41% no-repeat,linear-gradient(#122b58,#366a9e 76%,#a7daef)}
+body[data-sky] #meadow:before{background:none}
+body[data-sky=night] #meadow:after{background:linear-gradient(transparent 63%,#22205799)}
+.bust{background-size:contain;background-position:center}
+.faces{grid-template-columns:repeat(4,1fr);gap:.65rem}
+.face .bust{width:6.25rem}
+.paintPane .art canvas.sculpture{height:100%;width:100%;pointer-events:none;opacity:0;transition:opacity .36s ease-out;border-radius:1.5rem}
+.paintPane .art canvas.sculpture.ready{opacity:1}
+#party .word{position:absolute;top:1.5%;font-size:4rem;-webkit-text-stroke-width:.7rem}
+#party .crown{top:7%}
+#party .crown svg{width:3.5rem}
+#party .crown svg:nth-child(2){translate:0 -1rem}
+@media (prefers-reduced-motion:reduce){
+ #cover.openBook,#twinkles i{animation:none}
+ .paintPane .art canvas.sculpture{transition:none}
+}
+/* Release the full-screen compositing surface after the entry animation. */
+.screen.enter{animation-fill-mode:backwards}
+.screen{isolation:auto}
+body:has(.sculpture) .paintPane .namebar{visibility:hidden}
+body:has(.sculpture) .paintPane .leftRef .refGuide{visibility:hidden}
+#party .word{top:2.7%}
+#party .crown{top:5.8%}
+@media (orientation:portrait){
+ #cover{background:radial-gradient(ellipse at 50% 45%,#184893,#061b55 74%,#04113d)}
+ #cover .front{inset:auto 0 0;width:100%;height:min(78vw,58dvh);background-position:100% bottom;mask-image:linear-gradient(transparent,#000 16%)}
+ #cover .winterTitle{left:0;right:0;top:calc((100dvh - min(74vw,55dvh)) / 2);transform:translateY(-50%);text-align:center}
+ .winterTitle img{width:min(11.8vw,6.6dvh)}
+ #cover .winterTitle h1{font-size:min(17vw,9.8dvh)}
+ .winterTitle p{font-size:min(6.8vw,3.6dvh);margin:.28em 0 1.12em}
+ .winterTitle b{font-size:min(6.3vw,3.6dvh);padding:.52em 1.4em}
+ #cover .introAudio{top:max(12px,env(safe-area-inset-top));right:4vw}
+ body[data-sky] #meadow{background-size:135% 23%,auto}
+}

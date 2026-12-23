@@ -1,0 +1,118 @@
+@font-face{font-family:Story;src:url('media/Jua-Regular.ttf') format('truetype');font-weight:400 900;font-display:swap}
+:root{--sky:url(media/meadow.svg);--dusk:url(media/meadow.svg)}
+.bust{background-size:contain;background-position:center}
+#cover{--coverWidth:min(100vw,160vh);position:fixed;inset:0;background:radial-gradient(#394d99,#141c3c);z-index:6;display:grid;place-items:center}
+#cover .front{position:absolute;width:var(--coverWidth);aspect-ratio:8/5;background:url('media/winter-cover.webp') center/100% 100%}
+#cover .start{position:absolute;inset:0;width:100%;height:100%;transform:none!important}
+#cover .introAudio{
+ position:absolute;top:calc(50% - var(--coverWidth)*.288);left:calc(50% - var(--coverWidth)*.477);
+ display:flex;gap:max(8px,var(--coverWidth)*.015)
+}
+#cover .mute{width:max(48px,var(--coverWidth)*.074);aspect-ratio:1;border-radius:50%}
+.front>div{position:absolute;inset:0;background:none center/100% 100%;--a:8%;--b:36%;--r:72%;--u:36%;clip-path:inset(var(--b) var(--r) var(--u) var(--a));animation:fillPage .77s ease forwards .12s}
+.front>.friend{--a:73%;--b:30%;--r:3%;--u:28%;animation-delay:.52s}
+.front>.glint{--a:45%;--b:6%;--r:45%;--u:79%;animation-delay:1.06s}
+@keyframes fillPage{to{clip-path:inset(var(--b) var(--r) calc(100% - var(--b)) var(--a))}}
+.front i{position:absolute;width:6%;aspect-ratio:1;background:none center/contain no-repeat;animation:twinkle .75s both}
+@keyframes twinkle{0%{opacity:0;transform:scale(.15)}50%{opacity:1}100%{opacity:0;transform:translate(32%,-96%) rotate(65deg) scale(.85)}}
+#cover.openBook{animation:unfold .36s ease-in-out both;pointer-events:none}
+@keyframes unfold{from{clip-path:polygon(0 0,50% 0,50% 100%,50% 100%,50% 0,100% 0,100% 100%,0 100%)}to{clip-path:polygon(0 0,0 0,0 100%,100% 100%,100% 0,100% 0,100% 100%,0 100%)}}
+.hasCover canvas{position:absolute;inset:5%;width:90%;height:90%;border-radius:2rem;background:white}
+.hasCover .portrait{width:33%;align-self:end;justify-self:start;left:1%;bottom:1%;background:var(--light);border-radius:50%;border:.22rem solid #fff}
+.library{gap:1.25rem;padding-top:.2rem}
+.library .facechip{width:5rem;height:5rem}.library .tabs{padding:.37rem}.library .tab{font-size:1.78rem;min-height:3.82rem}
+.library .drawings{display:grid;grid-template-columns:repeat(4,19.55rem);grid-template-rows:repeat(2,17.65rem);gap:1.72rem 2.25rem;align-items:center;justify-content:center;touch-action:pan-y;min-height:36.8rem;margin:.25rem 0 .35rem}
+.library .drawings.few{display:flex;align-items:center;gap:2rem}
+.library .artTile{height:17.45rem;width:19.55rem;display:flex;padding:.48rem .54rem .1rem;border-radius:2rem;gap:0;justify-content:space-between}
+.artTile .sample{height:13.2rem;background:linear-gradient(#fff,#fffcf6);border-radius:1.5rem;flex:none}
+.artTile .sample img,.artTile .sample canvas{width:auto;max-width:100%;height:13rem;display:block;mix-blend-mode:normal}
+.artTile .label{min-height:3.1rem;max-width:100%;line-height:1.06;padding:.18rem 0;color:#203654}
+.topics .artTile .sample{background:linear-gradient(#edfaff,#f6fffe)}
+.topics .artTile:nth-child(2n) .sample{background:linear-gradient(#ffecde,#fff9f1)}
+.topics .artTile:nth-child(3n) .sample{background:linear-gradient(#f0eaff,#fffbff)}
+.topics .artTile:nth-child(4n) .sample{background:linear-gradient(#e1f7eb,#fbfff6)}
+.senior .artTile{background:#fff1fa;box-shadow:0 .29rem #eccfea,0 .62rem #92659e,0 .96rem .88rem #59415433}
+.senior .artTile .label{color:#513572}
+.library .under{gap:1.3rem;min-height:4.6rem;position:relative}.under .ctrl{width:4.7rem;height:4.7rem;font-size:2.1rem}
+.folio,.score{background:#133a59e8;color:#fff;padding:.63rem 1.45rem;border-radius:3rem;font-size:1.7rem}
+.score{position:absolute;top:-.52rem;right:-.65rem;display:flex;gap:.4rem;align-items:center;font-size:1.22rem;padding:.4rem 1rem;box-shadow:0 .25rem .33rem #21354955}
+.score svg{color:#ffcb3d}.artTile .medal{width:4.1rem}
+.resume{height:4.5rem;min-height:0;font-size:1.7rem;padding-left:.46rem}.resume img{height:3.81rem;width:3.81rem;background:#fff;border-radius:3rem}
+.turn{animation:turn .23s ease-out}
+@keyframes turn{from{transform:translateX(var(--shift));opacity:.52}}
+.viewer{gap:2rem}.viewer .heading{font-size:3.43rem}
+.mount{border-radius:2.64rem;padding:1rem;background:#fff;transform:rotate(-.68deg);touch-action:pan-y}
+.mount canvas{width:39rem;display:block}.viewer .ticket{font-size:1.8rem}.viewer .heart{color:#fff3bd}
+@media (max-height:510px){.library .toolbar{top:1.45rem}.library .ctrl{width:5.9rem;height:5.9rem}}
+body[data-sky=christmas] #meadow{background-image:url(media/winter.svg)}
+/* Put the tree above the shorter reference card, whichever hand is drawing.
+   Crossfade just the background. Snow and controls keep their coordinates. */
+body[data-sky=christmas] #meadow:before{background:inherit;transform:scaleX(-1);transition:none}
+body[data-sky=christmas]:has(.paintPane.leftHanded) #meadow:before{opacity:1}
+body[data-sky=christmas]:has(.easel.switching) #meadow:before{transition:opacity .42s ease-in-out}
+/* The snow belongs to the scenery. Reuse the existing stars behind the board. */
+body[data-sky=christmas] #twinkles i{
+ clip-path:none;width:clamp(3px,.48rem,8px);aspect-ratio:1;border-radius:50%;background:#fff;
+ box-shadow:3.2vw 26vh 1px #ffffffe0,-6vw -18vh 1px #ffffffad;opacity:.82
+}
+@media(prefers-reduced-motion:no-preference){
+ body[data-sky=christmas] #twinkles i{
+  top:0;animation:snowfall 11s linear infinite;animation-delay:var(--snowDelay)
+ }
+ body[data-sky=christmas] #twinkles i:nth-child(3n){animation-duration:8s;opacity:.66}
+ body[data-sky=christmas] #twinkles i:nth-child(3n+1){animation-duration:15s;opacity:.94}
+}
+@keyframes snowfall{
+ from{transform:translate3d(-1vw,-28vh,0)}
+ 35%{transform:translate3d(1.3vw,24.5vh,0)}
+ 74%{transform:translate3d(-.6vw,83vh,0)}
+ to{transform:translate3d(.7vw,122vh,0)}
+}
+.paintPane{gap:1.43rem}.paintPane .easel{gap:2.4rem}.paintPane .paper.art{width:48.6rem;padding:.5rem}
+.paintPane .leftRef{gap:1.32rem;width:19.8rem}.paintPane .rightPalette{gap:1rem;padding:1.4rem 1.1rem;width:19.9rem}
+.evening .rightPalette,.evening figure{background:linear-gradient(150deg,#fff7ff,#e7d5f8);box-shadow:0 .4rem #dfc5fa,0 .7rem #77598a,0 1.2rem 1.6rem #46315d66}
+body[data-sky=day] .evening .rightPalette,body[data-sky=day] .evening figure{background:#e2fbeb}
+.evening .swatch:not(.wiper){border-radius:5rem;box-shadow:inset .14rem .52rem .4rem #ffffff6b,inset 0 -.4rem .1rem #36244228,0 .2rem .4rem #8969a675}
+.paintPane .swatch{height:5.33rem;width:7.48rem}
+.paintPane .wiper{width:95%;height:4.1rem}
+.width,.extra{font-size:1.53rem;min-height:4.1rem;padding:.5rem 1.16rem}.width i{aspect-ratio:1;border-radius:50%;background:#294a5e}.extra{grid-column:1/-1;width:96%;background:linear-gradient(125deg,#fff2b1,#ffe3ec,#defcff)}
+.paintPane .practice{min-width:76%}.progress{min-height:3.76rem}.progress.complete{background:#007668}
+#party .crown{display:flex;gap:1.4rem;position:absolute;top:14%;left:50%;translate:-50% 0;filter:drop-shadow(0 .55rem .06rem #bb742a) drop-shadow(0 .67rem .57rem #54345640);animation:pop 2.1s both}
+.crown svg{width:8rem;height:auto;color:#ffbd12;stroke:#fff7da;stroke-width:1.25}.crown svg:nth-child(2){translate:0 -3rem;scale:1.36}
+#party .heart{stroke:white;stroke-width:.9}
+#party .word{color:#162e54}
+.allink{display:flex;flex-wrap:wrap;gap:.8rem;justify-content:center}
+.allink .swatch{width:6rem;height:5.7rem}
+.littleRef{width:5.2rem;height:5.2rem;object-fit:contain;border:.2rem solid #fff5db;background:white;border-radius:1.5rem;box-shadow:0 .28rem .2rem #35415644}
+.tracePan .booklet{width:69.4rem}
+@media (orientation:portrait){.tracePan .booklet{width:56rem}.booklet canvas{aspect-ratio:1.6}}
+#dialog:not(:empty){position:fixed;inset:0;z-index:15;background:#11284999;display:grid;place-items:center}
+.modal{width:65rem;max-width:95vw;max-height:94vh;border-radius:3.2rem;padding:2.1rem 2.65rem 2.7rem;position:relative;overflow:auto;overscroll-behavior:contain;color:#233655;animation:floatIn .18s both}
+.modal h2{margin:.3rem auto 2.3rem;font-size:2.7rem;line-height:1.3}
+.modal .content{display:flex;align-items:center;flex-direction:column;justify-content:center;gap:1.44rem}
+.modal p{font-size:1.8rem;line-height:1.6;word-break:keep-all}
+.modal .dismiss{position:absolute;left:1.7rem;top:1.45rem;width:4.65rem;height:4.65rem}
+.modal .sum{font-size:4.35rem;color:#006c67}.modal .ticket{padding:.7rem 1.58rem;font-size:1.71rem;min-height:4.7rem}
+.modal .bar{justify-content:center;flex-wrap:wrap;gap:1.3rem}.sum+.bar .ticket{font-size:2.5rem;min-width:9rem}
+.modal .danger{background:#ffe3ce;color:#942e27}
+.modal .prefs{display:flex;align-items:center;justify-content:center;gap:1rem}
+.setting span{padding:.31rem .9rem;border-radius:3rem;color:white;background:#77695b;font-size:1.36rem}
+.setting[aria-pressed=true] span{background:#03766d}
+.settingsBox{display:flex;flex-direction:column;align-items:center;gap:1.2rem;border-radius:2.1rem;background:#f3e4c8;padding:1.42rem 1.28rem;width:100%}
+.modal .note{font-size:1.52rem;color:#506072}
+.who{display:flex;align-items:center;gap:1rem;font-size:1.86rem}
+select{font:inherit;min-width:15rem;text-align:center;background:#fffdf7;color:#1d3851;padding:.5rem 1.3rem;border:solid .2rem #c4a783;border-radius:1.8rem}
+.proof{display:grid;grid-template-columns:repeat(6,1fr);gap:.68rem;width:100%;min-height:10rem}
+.proof .sample{background:#fff;border-radius:1rem;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:.3rem;align-items:center;padding:.4rem}
+.proof canvas{width:100%}.proof strong{font-size:3.12rem;color:#efad26}.proof span{font-size:1.24rem}
+#toast{max-width:92vw;white-space:normal}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:0s!important}}
+img{-webkit-user-drag:none;user-select:none}
+.drawings,.shelf,.mount,.drawings button,.shelf button{touch-action:pan-y}
+.artTile>*{pointer-events:none}
+@media(min-aspect-ratio:2/1){
+ .toolbar{top:2rem}.profiles .heading{font-size:5.3rem}
+}
+@media (orientation:landscape) and (max-aspect-ratio:13/10){
+ .library{gap:1.65rem}.library .drawings{gap:2.25rem 2rem}
+}

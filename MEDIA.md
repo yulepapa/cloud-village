@@ -1,0 +1,26 @@
+# 구름마을 그림과 소리 이용 안내
+
+[English](MEDIA.en.md) · [처음으로](README.md)
+
+구름마을의 프로그램 코드는 [MIT 라이선스](LICENSE)로 공개합니다. 아래 콘텐츠의 이용 범위는 별도로 정했습니다.
+
+## 가족과 함께 쓰는 방법
+
+게임을 즐기고 개인 기기에 그림을 저장할 수 있습니다. 집에서 가족과 함께 쓸 수 있도록 그림책을 내려받거나 출력해도 됩니다. 다른 가족에게 알려주고 싶을 때는 [소개 페이지](https://yulepapa.github.io/cloud-village/)를 공유해 주세요.
+
+## 코드를 이용하는 분께
+
+프로젝트를 실행하고 검토하기 위해 포함된 콘텐츠를 로컬에서 사용할 수 있습니다. 프로그램을 따로 배포할 때는 직접 만든 콘텐츠나 재배포 허가를 받은 콘텐츠로 교체해 주세요. 이 안내는 콘텐츠의 별도 재배포·판매, 캐릭터 상품 제작이나 다른 서비스에 포함할 권리를 부여하지 않습니다. [GitHub 이용약관에 따른 저장소 열람과 포크](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users) 및 법령이 허용하는 이용은 그대로 적용됩니다.
+
+| 콘텐츠 | 저장 위치 |
+| --- | --- |
+| 캐릭터와 이름, 설정, 제목 | `docs/play/cast/`, `docs/play/cast.js`, `source/plan.json`, `docs/assets/titles.json` |
+| 원화, 미리보기, 도안별 영역과 선, 해당 그림을 재현하는 데이터 | `docs/play/stories/`, `docs/play/catalog.js`, `docs/play/routes.json`, `source/line_studies.json`, 도안별 좌표 및 표정 자료 |
+| 배경, 아이콘, 로고, 인쇄본, 영상, 그림 예시 | `docs/play/media/`의 그림, `android/res/drawable/`, `docs/assets/`의 미디어, 코드 안에 포함된 그림 |
+| 배경음악과 효과음 | `docs/play/audio/` |
+
+주아체는 [Google Fonts 배포본](https://github.com/google/fonts/tree/main/ofl/jua)이며 [SIL Open Font License 1.1](docs/play/media/OFL.txt)이 적용됩니다. 오프라인 ZIP에는 `media/OFL.txt`가 있습니다.
+
+## 어떻게 만들었나요?
+
+구름마을에서 기획한 십이지 친구를 바탕으로 OpenAI의 이미지 생성 도구를 이용해 캐릭터와 장면을 제작했습니다. 원화를 바탕으로 색칠 구역과 윤곽선을 만들고 일부 곡선은 사람이 검토할 수 있도록 별도 경로로 다듬었습니다. 표지에는 쫑아, 모루, 호찌가 등장합니다. 완성 효과는 평면 그림에 빛과 질감을 표현합니다. 햇살 우체국, 물감 방울 소풍, 별빛 이불과 두 효과음은 프로젝트용으로 합성했습니다. 영상은 임시 프로필에서 실행한 웹 앱을 녹화했습니다. 실제 어린이의 작품이나 입력은 포함하지 않았습니다.
