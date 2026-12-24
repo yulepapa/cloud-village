@@ -24,7 +24,7 @@ function showTime() {
 function revealControls() {
   clearTimeout(hideTimer);
   theater.classList.remove('quiet');
-  if (!movie.paused && !movie.ended) {
+  if (!movie.paused && !movie.ended && !movie.error) {
     hideTimer = setTimeout(() => {
       if (movie.paused || theater.querySelector('.transport :active, #exitFilm:active')) return;
       theater.classList.add('quiet');
@@ -32,7 +32,7 @@ function revealControls() {
   }
 }
 function statusBar() {
-  const running = !movie.paused && !movie.ended;
+  const running = !movie.paused && !movie.ended && !movie.error;
   toggle.setAttribute('aria-label', running ? t('일시 정지','Pause') : movie.ended ? t('다시 보기','Replay') : t('재생','Play'));
   toggle.classList.toggle('running', running);
   transport.hidden = !movie.readyState || !!movie.error;
@@ -49,6 +49,8 @@ async function playFilm() {
   try {
     await movie.play();
   } catch {
+    // Playback can require a second tap when opened from a shared link.
+  } finally {
     statusBar();
   }
 }
@@ -113,5 +115,7 @@ document.addEventListener('keydown', e => {
 });
 window.addEventListener('pagehide', () => movie.pause());
 movie.focus({preventScroll:true});
+// A cached film can start before the deferred script receives any media events.
+statusBar();
 if (movie.error) $('#filmError').hidden = false;
-else playFilm();
+else if (movie.paused && !movie.ended) playFilm();
