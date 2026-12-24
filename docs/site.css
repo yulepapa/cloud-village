@@ -1,6 +1,6 @@
-@font-face{font-family:Village;src:url("assets/parents/body.woff?v=205book3") format("woff");font-weight:400 550;font-display:swap}
-@font-face{font-family:Village;src:url("assets/parents/bold.woff?v=205book3") format("woff");font-weight:600 750;font-display:swap}
-@font-face{font-family:Village;src:url("assets/parents/title.woff?v=205book3") format("woff");font-weight:800 900;font-display:swap}
+@font-face{font-family:Village;src:url("assets/parents/body.woff?v=ink1") format("woff");font-weight:400 550;font-display:swap}
+@font-face{font-family:Village;src:url("assets/parents/bold.woff?v=ink1") format("woff");font-weight:600 750;font-display:swap}
+@font-face{font-family:Village;src:url("assets/parents/title.woff?v=ink1") format("woff");font-weight:800 900;font-display:swap}
 :root{--ink:#262238;--purple:#6644cc;--cream:#fffbf4;--gold:#ffcb48;--type:Village,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;--width:1220px}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
@@ -436,43 +436,6 @@ h1:lang(en) svg{bottom:-.19em}
  .tray{gap:6px}
 }
 
-
-/* The film fills its own stage. Text alternatives stay on the page. */
-#theater{padding:0;background:transparent;color:#fff;border:0;border-radius:0;max-width:none;max-height:none;width:min(94vw,1580px,calc(177.7778dvh - 198px));overflow:visible}
-#theater::backdrop{background:#100e19}
-.player{position:relative;isolation:isolate;aspect-ratio:16/9;background:#0d0b15;outline:0}
-#movie{width:100%;height:100%;cursor:pointer;outline-offset:-3px}
-#movie:focus{outline:none}
-#exitFilm,.start,.transport button{display:grid;place-items:center;color:white}
-#exitFilm,.transport{position:absolute;z-index:2;transition:opacity .24s ease}
-#exitFilm{top:-51px;right:0;width:46px;height:46px;background:#181528bb;border-radius:50%}
-#exitFilm .ico{width:24px;height:24px}
-#exitFilm:hover,.transport button:hover{background:#393549}
-.start{position:absolute;inset:0;width:100%;height:100%;background:#17142121}
-.start .ico{width:clamp(50px,6vw,88px);height:auto;padding:1.1em;background:var(--purple);border:3px solid #fff;border-radius:50%;box-shadow:0 5px 19px #2115323b}
-.transport{display:flex;align-items:center;gap:11px;bottom:0;inset-inline:0;background:linear-gradient(transparent,#161422eb);padding:34px 12px 5px}
-.transport button{width:44px;height:44px;flex:none;border-radius:50%}
-.transport svg{width:19px;height:19px}
-.transport .pauseIcon,.transport .running .ico{display:none}
-.transport .running .pauseIcon{display:block}
-.transport input{flex:1;width:100%;height:42px;min-width:40px;accent-color:#ffca44;touch-action:none}
-.transport span{font-size:14px;font-variant-numeric:tabular-nums;letter-spacing:0;white-space:nowrap}
-.quiet .transport,.quiet #exitFilm{opacity:0;pointer-events:none}
-.quiet .player{cursor:none}
-.quiet #movie{cursor:none}
-#theater :focus-visible:not(video){outline-offset:-3px;outline-color:var(--gold)}
-#filmError{position:absolute;inset:0;padding:10%;display:grid;place-items:center;text-align:center;background:#181526;color:white}
-.player:fullscreen{width:100%;height:100%;background:#000}
-.player:fullscreen #exitFilm{top:max(8px,env(safe-area-inset-top));right:max(8px,env(safe-area-inset-right))}
-.player:fullscreen .transport{padding-bottom:max(8px,env(safe-area-inset-bottom))}
-@media(max-height:570px),(max-width:740px){
- #theater{width:min(100vw,177.7778dvh)}
- #exitFilm{top:4px;right:4px}
- .transport{padding:18px 4px 0;gap:5px}
- .transport span{font-size:12px}
- .start .ico{padding:.75em}
-}
-@media(max-width:740px) and (min-height:570px){#exitFilm{top:-54px;right:8px}}
 
 /* Keep the headline in two lines even between phone and tablet layouts. */
 .hero h1{font-size:clamp(40px,6.05vw,84px);line-height:1.17}

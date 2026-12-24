@@ -1,6 +1,6 @@
 [한국어](README.md) · **English**　　[Visit Cloud Village](https://yulepapa.github.io/cloud-village/en/)
 
-[![Cloud Village · Come for the colors · Watch the 40-second film](docs/assets/parents/book-en.jpg)](https://yulepapa.github.io/cloud-village/en/#film)
+[![Cloud Village · Come for the colors · Watch the 40-second film](docs/assets/parents/book-en.jpg)](https://yulepapa.github.io/cloud-village/en/watch/)
 
 # Cloud Village
 
@@ -10,7 +10,7 @@ In First Colors a child hears 장화 and traces two syllables to open a picture 
 
 A free Korean-language app for Galaxy Tab in landscape. Once installed it works offline without sign-up, ads or in-app purchases.
 
-**[40-second film](https://yulepapa.github.io/cloud-village/en/#film)**　·　[All 32 pictures](https://yulepapa.github.io/cloud-village/en/#pictures)　·　[Printable PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)
+**[40-second film](https://yulepapa.github.io/cloud-village/en/watch/)**　·　[All 32 pictures](https://yulepapa.github.io/cloud-village/en/#pictures)　·　[Printable PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)
 
 **[Get the free APK · v2.0.5 · 27.2 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.5/CloudVillage-2.0.5.apk)**　·　[Before installing](https://yulepapa.github.io/cloud-village/en/#install)
 
@@ -28,7 +28,7 @@ The creator distributes this APK directly on GitHub. It is not listed on Google 
 
 **One little spot left on the sole?** A short pause when the picture is nearly done lets the app fill tiny gaps. Highlights and shadows bring out the colors your child chose. The picture is saved in **My Art** on the tablet.
 
-The silent 40-second film uses the v2.0.5 app interface with a test profile and simulated pen and touch input. Touch markers, close-ups and changes in playback speed help show each action.
+The silent 40-second film and word previews show the upcoming tracing update with smoother stroke joins. The download is still v2.0.5. The film uses a test profile and simulated pen and touch input. Touch markers, close-ups and changes in playback speed help show each action.
 
 ## A day for crayons
 

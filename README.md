@@ -1,6 +1,6 @@
 **한국어** · [English](README.en.md)　　[구름마을 소개 페이지](https://yulepapa.github.io/cloud-village/)
 
-[![구름마을 · 색칠하러 왔다가 한글도 두 글자 · 40초 소개 영상](docs/assets/parents/book-ko.jpg)](https://yulepapa.github.io/cloud-village/#film)
+[![구름마을 · 색칠하러 왔다가 한글도 두 글자 · 40초 소개 영상](docs/assets/parents/book-ko.jpg)](https://yulepapa.github.io/cloud-village/watch/)
 
 # 구름마을
 
@@ -10,7 +10,7 @@
 
 갤럭시 탭 가로 화면에 맞춘 무료 앱이에요. 한 번 설치하면 인터넷 없이 그릴 수 있어요. 회원 가입이나 광고도 없고 앱 안에서 따로 살 것도 없어요.
 
-**[40초 소개 영상](https://yulepapa.github.io/cloud-village/#film)**　·　[그림 32장 둘러보기](https://yulepapa.github.io/cloud-village/#pictures)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)
+**[40초 소개 영상](https://yulepapa.github.io/cloud-village/watch/)**　·　[그림 32장 둘러보기](https://yulepapa.github.io/cloud-village/#pictures)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)
 
 **[무료 APK 받기 · v2.0.5 · 27.2 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.5/CloudVillage-2.0.5.apk)**　·　[설치 전 확인](https://yulepapa.github.io/cloud-village/#install)
 
@@ -28,7 +28,7 @@
 
 **다 칠한 줄 알았는데** 장화 끝에 작은 틈이 남았어요. 거의 다 칠하고 잠시 손을 떼면 이런 틈이 채워져요. 아이가 고른 색에 빛과 그림자가 더해지고 완성한 그림은 **내 작품**에 남아요.
 
-40초 무음 영상은 v2.0.5 앱 화면에서 테스트용 프로필로 펜과 터치 입력을 재현했습니다. 동작이 잘 보이도록 터치 위치를 표시하고 일부 장면의 배율과 속도를 조절했습니다.
+40초 무음 영상과 낱말 미리보기에는 획이 만나는 곳을 다듬은 다음 버전의 한글 쓰기가 담겨 있습니다. 현재 설치 파일은 v2.0.5입니다. 테스트용 프로필로 펜과 터치 입력을 재현했습니다. 동작이 잘 보이도록 터치 위치를 표시하고 일부 장면의 배율과 속도를 조절했습니다.
 
 ## 오늘은 색연필로
 
