@@ -1,4 +1,4 @@
-[English](README.en.md)　·　[구름마을 소개](https://yulepapa.github.io/cloud-village/)　·　[50초 영상](https://yulepapa.github.io/cloud-village/#film)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)
+[English](README.en.md)　·　[구름마을 소개](https://yulepapa.github.io/cloud-village/)　·　[50초 영상](https://yulepapa.github.io/cloud-village/#film)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)　·　[설치 안내](https://yulepapa.github.io/cloud-village/#install)
 
 [![보라색 장화를 신고 물웅덩이에 뛰어든 호찌. 내가 고른 색으로 쏙, 살아나요.](docs/assets/share-ko.jpg)](https://yulepapa.github.io/cloud-village/)
 
@@ -23,9 +23,21 @@
 
 A4 세로 용지에 실제 크기(100%)로 인쇄하세요. 컬러 예시가 있는 활동지만 뽑을 때는 그림책 **3~34쪽**을 선택합니다. 프린터 미리보기에서 가장자리가 잘리면 용지에 맞춤을 선택하세요.
 
+## 갤럭시 탭에 설치하기
+
+[설치 순서와 파일 확인](https://yulepapa.github.io/cloud-village/#install) · Android 8.0 이상 · v2.0.4 · 26.6 MB
+
+설치 파일은 비공개로 전달합니다. **CloudVillage-2.0.4.apk**를 받았다면 보호자가 위 안내에서 원본과 일치하는지 확인해 주세요. 파일은 기기 안에서만 비교합니다.
+
+1. 업데이트 전에는 **보호자 설정 → 백업과 복원 → 전체 백업**을 마치고 백업 파일과 비밀번호를 보관하세요.
+2. **내 파일 → 다운로드**에서 확인한 APK를 여세요. 권한 안내가 나오면 파일을 연 앱에만 잠시 설치를 허용하세요.
+3. **구름마을 2**인지 확인하고 **설치** 또는 **업데이트**를 누르세요. 설치가 끝나거나 도중에 멈추면 임시 권한을 꺼 주세요.
+
+설치가 차단되면 멈추고 Play 프로텍트와 보안 위험 자동 차단은 켜 두세요. 업데이트가 거부돼도 기존 앱이나 데이터를 지우면 작품을 잃을 수 있습니다. [Android 설치 안전 안내](https://support.google.com/android/answer/9457058?hl=ko)
+
 ## 앱에서 그리는 모습
 
-[한국어 영상](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.mp4?v=204)　·　[English video](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.mp4?v=204)　·　[장면을 골라 보기](https://yulepapa.github.io/cloud-village/#film)
+[앱 소개 영상 보기](https://yulepapa.github.io/cloud-village/#film)　·　[English video](https://yulepapa.github.io/cloud-village/en/#film)
 
 | 색칠하기 전 | 청록색 장화 | 보라색 장화 |
 |:---:|:---:|:---:|

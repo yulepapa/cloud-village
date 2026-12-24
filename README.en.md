@@ -1,4 +1,4 @@
-[한국어](README.md)　·　[Meet Cloud Village](https://yulepapa.github.io/cloud-village/en/)　·　[50-second tour](https://yulepapa.github.io/cloud-village/en/#film)　·　[Printable book](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)
+[한국어](README.md)　·　[Meet Cloud Village](https://yulepapa.github.io/cloud-village/en/)　·　[50-second tour](https://yulepapa.github.io/cloud-village/en/#film)　·　[Printable book](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)　·　[Installation](https://yulepapa.github.io/cloud-village/en/#install)
 
 [![Hojji jumps in a puddle wearing purple rain boots.](docs/assets/share-en.jpg)](https://yulepapa.github.io/cloud-village/en/)
 
@@ -23,9 +23,21 @@ You can print all 32 pictures without the app. For a first page, try [A mushroom
 
 Print on A4 paper in portrait at actual size (100%). Select **pages 3–34** for the activities with color examples. If the print preview cuts off an edge, choose Fit to page.
 
+## Install on Galaxy Tab
+
+[Installation steps and file check](https://yulepapa.github.io/cloud-village/en/#install) · Android 8.0 or later · v2.0.4 · 26.6 MB
+
+The APK is distributed privately. If you have received **CloudVillage-2.0.4.apk**, an adult can compare the file with the original on the tablet using the link above. The file stays on the device.
+
+1. Before updating, use **Family settings → Backup and restore → Full backup**. Keep the file and password safe.
+2. In **My Files → Downloads**, open the verified APK. If prompted, temporarily allow installation only for the app that opened it.
+3. Check the name **구름마을 2**, then tap **Install** or **Update**. Turn the temporary permission off when you finish or cancel.
+
+Keep Play Protect and Auto Blocker on. If the installation is blocked, stop. If updating fails, keep the current app and its data to protect saved pictures. [Android installation guidance](https://support.google.com/android/answer/9457058?hl=en)
+
 ## A closer look at the app
 
-[English film](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.mp4?v=204)　·　[한국어 영상](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.mp4?v=204)　·　[Choose a chapter](https://yulepapa.github.io/cloud-village/en/#film)
+[Watch the app tour](https://yulepapa.github.io/cloud-village/en/#film)　·　[한국어 영상](https://yulepapa.github.io/cloud-village/#film)
 
 | Before coloring | A splash of teal | Purple boots |
 |:---:|:---:|:---:|

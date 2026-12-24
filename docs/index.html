@@ -21,14 +21,14 @@
 <link rel="alternate" hreflang="x-default" href="https://yulepapa.github.io/cloud-village/">
 <link rel="icon" href="assets/mark.svg">
 <link rel="preload" href="play/media/Jua-Regular.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="site.css?v=204">
-<script defer src="site.js?v=204"></script>
+<link rel="stylesheet" href="site.css?v=204i">
+<script defer src="site.js?v=204i"></script>
 </head>
 <body id="top">
 <a class="skip" href="#try">본문으로</a>
 <header class="wrap mast"><a class="brand" href="#top"><span aria-hidden="true"></span>구름마을</a>
  <nav id="nav" aria-label="소개 메뉴">
-  <a href="#film">앱 소개</a><a href="#pictures">그림 둘러보기</a><a href="#paper">그림책 PDF</a><a href="#guide">사용 안내</a>
+  <a href="#film">앱 소개</a><a class="installLink" href="#install"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M9.5 16.5h5"/></svg>앱 설치</a><a href="#pictures">그림 둘러보기</a><a href="#paper">그림책 PDF</a><a href="#guide">사용 안내</a>
  </nav>
  <a class="lang" id="language" lang="en" hreflang="en" href="en/"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M3 12h18"/></svg>English</a>
  <button class="menu" aria-label="메뉴" aria-expanded="false" aria-controls="nav"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
@@ -68,14 +68,57 @@
   </div>
   <div class="watch">
    <div class="player">
-    <video id="movie" controls preload="none" playsinline muted poster="assets/poster-ko.jpg" width="1920" height="1080" src="assets/cloud-village-ko.mp4?v=204" aria-label="구름마을 색칠 앱 소개" aria-describedby="credits"></video>
+    <video id="movie" controls controlslist="nodownload" preload="none" playsinline muted poster="assets/poster-ko.jpg" width="1920" height="1080" src="assets/cloud-village-ko.mp4?v=204" aria-label="구름마을 색칠 앱 소개" aria-describedby="credits"></video>
     <button class="start" type="button" aria-label="소개 영상 재생"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M5 4a2 2 0 0 1 3-1.7l13 8a2 2 0 0 1 0 3.4l-13 8A2 2 0 0 1 5 20z"/></svg></button>
    </div>
-   <div class="tools"><span id="credits">50초 · 소리 없이 보는 앱 화면</span><a href="assets/cloud-village-ko.mp4?v=204" download><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v13m-5-5 5 5 5-5M3 15v5h18v-5"/></svg> 영상 저장 · 19.4 MB</a></div>
+   <p class="credits" id="credits">50초 · 소리 없이 보는 앱 화면</p>
    <details class="script"><summary>장면별 설명 읽기<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><ol><li><b>한글 따라 쓰기</b> 점선을 따라 ‘장화’를 쓰면 호찌의 색칠판이 열려요.</li><li><b>예시에서 물감 찾기</b> 왼쪽 버섯 우산을 꾹 누르면 오른쪽에서 빨간 물감이 반짝여요.</li><li><b>붓질과 칸 채우기</b> 아기 고래의 등에 짧은 획을 그어 봐요. 같은 칸을 톡 누르면 남은 부분이 채워져요.</li><li><b>되돌리고 이어 칠하기</b> 우산을 채우기 전으로 한 번 되돌려요. 다시 열어도 보라색 붓과 먼저 그은 선이 기다려요.</li><li><b>입체감이 생기는 순간</b> 호찌에게 보라색 장화를 신겨요. 빛과 그림자가 더해진 그림이 ‘내 작품’에 남아요.</li></ol>
     <p>앱에 포함된 화면을 테스트 프로필로 실행하고 펜과 터치 입력을 재현했어요. 입력 위치를 표시하고 일부 장면의 속도와 배율을 조절했어요.</p>
    </details>
   </div>
+ </div>
+</section>
+<section id="install" aria-labelledby="app-title" class="install">
+ <div class="wrap installGrid">
+  <div class="setup">
+   <span class="kicker">보호자용 설치 안내</span>
+   <h2 id="app-title">갤럭시 탭에 설치하기</h2>
+   <p class="setupLead">v2.0.4 설치 파일은 비공개로 전달합니다. 파일을 받은 보호자가 갤럭시 탭에서 진행해 주세요.</p>
+   <div class="package">
+    <div class="apkLabel">
+     <img loading="lazy" src="assets/studio/15-mini.webp" alt="" width="78" height="78">
+     <div><b>구름마을 2</b><span>v2.0.4 · Android&nbsp;8.0+ · 26.6&nbsp;MB</span></div>
+    </div>
+    <span class="apkName">CloudVillage-2.0.4.apk</span>
+    <details class="identity">
+     <summary>설치 파일 확인하기<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary>
+     <p>받은 파일을 선택하면 이 기기에서 원본과 같은지 확인해요. 파일은 전송되지 않아요.</p>
+     <div class="localCheck" hidden>
+      <label class="filePick">내 파일 선택<input id="apkFile" type="file" accept=".apk,application/vnd.android.package-archive" aria-label="받은 APK 선택"></label>
+      <output role="status" id="match" for="apkFile" aria-live="polite"></output>
+     </div>
+     <small>SHA-256</small><code id="apkDigest">aeab6fc4179653247f53cd87a2ef58fcbc34c457d9aee78a869888664756d748</code>
+     <small>앱 ID</small><code>io.github.yulepapa.cloudvillage2</code>
+    </details>
+   </div>
+  </div>
+  <div class="how">
+   <ol class="steps">
+    <li><h3>기존 작품을 먼저 백업해요</h3>
+     <p>처음 설치한다면 2단계부터 시작하세요. 업데이트할 때는 기존 앱에서 <strong>보호자 설정 → 백업과 복원 → 전체 백업</strong>을 마치고 파일과 비밀번호를 보관하세요.</p></li>
+    <li><h3>내 파일에서 APK를 열어요</h3>
+     <p>갤럭시 탭에서 <strong>내 파일 → 다운로드</strong>를 열고 원본과 일치하는 APK를 누르세요. 출처가 불분명한 파일은 열지 마세요.</p></li>
+    <li><h3>설치 권한과 앱 이름을 확인해요</h3>
+     <p>권한을 요청하면 설정에서 <strong>출처를 알 수 없는 앱 설치</strong>를 찾아 파일을 연 앱에만 잠시 허용하세요. 돌아와서 <strong>구름마을 2</strong>인지 확인하고 설치 또는 업데이트를 누르세요.</p></li>
+    <li><h3>임시 권한을 다시 꺼요</h3>
+     <p>설치가 끝나거나 도중에 멈추면 방금 허용한 권한을 꺼 주세요. 설치 후에는 앱을 열어 기존 작품이 보이는지 확인하세요.</p></li>
+   </ol>
+  </div>
+  <aside class="caution">
+    <b>설치가 차단되면 멈춰 주세요</b>
+    <p>Play 프로텍트나 보안 위험 자동 차단을 끄지 마세요. 업데이트가 안 되더라도 기존 앱과 데이터를 그대로 두세요. 삭제하면 작품을 잃을 수 있어요.</p>
+    <a href="https://support.google.com/android/answer/9457058?hl=ko" target="_blank" rel="noopener noreferrer">Android 설치 안전 안내<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  </aside>
  </div>
 </section>
 <section class="wrap gallery" id="pictures" aria-labelledby="gallery-title">
@@ -192,12 +235,13 @@
 </section>
 <section class="wrap faq grid" id="guide" aria-labelledby="help">
  <div><span class="kicker">함께 그리는 어른에게</span><h2 id="help">시작하기 전에</h2></div>
- <div><details><summary>구름마을은 어떤 기기에서 쓰나요?<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>구름마을은 갤럭시 탭의 가로 화면과 S펜에 맞춘 안드로이드 앱입니다. 손가락으로도 칠할 수 있어요. v2.0.4의 설치 파일(APK)과 앱 소스는 비공개입니다. 그림책 PDF는 앱 없이도 받을 수 있어요.</p></details><details><summary>처음 색칠하는 아이와 어떤 그림을 고를까요?<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>쓱쓱 그림책의 ‘귀’는 두 칸으로 시작해요. 큰 귀에 무슨 소리가 들릴지 이야기해 보세요. 작은 무늬를 좋아한다면 꼼꼼 그림책의 ‘달팽이와 버섯 우산’에서 빗방울을 찾아보세요.</p></details><details><summary>왼손으로 그릴 때 예시 그림이 가려지면요?<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>색칠 화면 오른쪽 위의 양방향 화살표를 누르면 물감과 예시 그림이 자리를 바꿔요. 예시와 색칠판은 따로따로 두 손가락으로 확대하거나 옮길 수 있어요.</p></details><details><summary>그림 한 장만 인쇄하려면 어떻게 하나요?<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>그림 둘러보기에서 원하는 그림을 누른 다음 ‘이 그림만 PDF로 받기’를 선택하세요. A4 세로 용지에 실제 크기(100%)로 인쇄하세요. 미리보기에서 가장자리가 잘리면 용지에 맞춤을 선택하세요.</p></details><details><summary>그림책을 친구에게 소개해도 될까요?<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>가정에서 함께 그릴 때 자유롭게 내려받아 인쇄하세요. 다른 가족에게는 이 페이지의 주소를 보내 주세요. 그림과 영상의 재배포나 판매는 허용하지 않습니다.</p></details></div>
+ <div><details><summary>구름마을은 어떤 기기에서 쓰나요?<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>갤럭시 탭 가로 화면에 맞춘 Android 앱이에요. S펜이나 손가락으로 칠할 수 있어요. 아이폰과 아이패드에서는 APK를 설치할 수 없지만 그림책 PDF를 받아 인쇄할 수 있어요.</p></details><details><summary>처음 색칠하는 아이와 어떤 그림을 고를까요?<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>쓱쓱 그림책의 ‘귀’는 두 칸으로 시작해요. 큰 귀에 무슨 소리가 들릴지 이야기해 보세요. 작은 무늬를 좋아한다면 꼼꼼 그림책의 ‘달팽이와 버섯 우산’에서 빗방울을 찾아보세요.</p></details><details><summary>왼손으로 그릴 때 예시 그림이 가려지면요?<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>색칠 화면 오른쪽 위의 양방향 화살표를 누르면 물감과 예시 그림이 자리를 바꿔요. 예시와 색칠판은 따로따로 두 손가락으로 확대하거나 옮길 수 있어요.</p></details><details><summary>그림 한 장만 인쇄하려면 어떻게 하나요?<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>그림 둘러보기에서 원하는 그림을 누른 다음 ‘이 그림만 PDF로 받기’를 선택하세요. A4 세로 용지에 실제 크기(100%)로 인쇄하세요. 미리보기에서 가장자리가 잘리면 용지에 맞춤을 선택하세요.</p></details><details><summary>그림책을 친구에게 소개해도 될까요?<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary><p>가정에서 함께 그릴 때 자유롭게 내려받아 인쇄하세요. 다른 가족에게는 이 페이지의 주소를 보내 주세요. 그림과 영상의 재배포나 판매는 허용하지 않습니다.</p></details></div>
 </section>
 </main>
 <footer><div class="wrap tail"><a class="brand" href="#top"><span aria-hidden="true"></span>구름마을</a>
  <a href="https://github.com/yulepapa/cloud-village">GitHub <svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
  <a href="https://github.com/yulepapa/cloud-village/blob/main/README.md">그림책 안내</a>
+ <a href="#install">설치 안내</a>
  <a href="#paper">인쇄용 PDF</a>
  <a href="#top">맨 위로 ↑</a>
 </div></footer>
