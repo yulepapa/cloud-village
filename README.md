@@ -12,7 +12,7 @@
 
 **[44초 소개 영상](https://yulepapa.github.io/cloud-village/watch/)**　·　[그림 32장 둘러보기](https://yulepapa.github.io/cloud-village/#pictures)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)
 
-**[무료 APK 받기 · v2.0.7 · 29.4 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.7/CloudVillage-2.0.7.apk)**　·　[설치 전 확인](https://yulepapa.github.io/cloud-village/#install)
+**[무료 APK 받기 · v2.0.7 · 29.4 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.7/CloudVillage-2.0.7.apk)**　·　[설치 방법 보기](https://yulepapa.github.io/cloud-village/#install)
 
 제작자가 GitHub에서 직접 배포하는 APK입니다. Google Play에 등록되지 않았습니다.
 
@@ -57,13 +57,17 @@ A4 세로 용지에 실제 크기(100%)로 인쇄하세요. 컬러 예시가 있
 
 ## 갤럭시 탭에 설치하기
 
-**[APK 받기 · 29.4 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.7/CloudVillage-2.0.7.apk)**　·　[설치 전 확인](https://yulepapa.github.io/cloud-village/#install)　·　[출력용 그림책](https://yulepapa.github.io/cloud-village/#paper)
+**[APK 받기 · 29.4 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.7/CloudVillage-2.0.7.apk)**　·　[설치 방법 보기](https://yulepapa.github.io/cloud-village/#install)　·　[출력용 그림책](https://yulepapa.github.io/cloud-village/#paper)
 
-이 앱은 제작자가 GitHub에서 직접 배포합니다. Google Play에 등록되어 있지 않으며 Android 개발용 인증서로 서명했습니다. 설치가 망설여지면 [그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)로 먼저 만나 보세요.
+Android 8.0 이상인 갤럭시 탭에서 보호자가 함께 진행해 주세요.
 
-1. 보호자가 갤럭시 탭에서 [릴리즈](https://github.com/yulepapa/cloud-village/releases/tag/v2.0.7)의 **CloudVillage-2.0.7.apk** 파일을 받습니다. Android 8.0 이상에서 사용할 수 있습니다.
-2. [설치 파일 확인하기](https://yulepapa.github.io/cloud-village/#install)에서 받은 파일을 선택하세요. 기기 안에서만 비교합니다. 일치해도 앱의 안전성을 보증하지 않습니다.
-3. 파일이 다르거나 설치가 차단되면 중단하세요. Play 프로텍트와 보안 위험 자동 차단은 켜 두세요. [Android 설치 안내](https://support.google.com/android/answer/9457058?hl=ko)
+1. [GitHub에서 설치 파일](https://github.com/yulepapa/cloud-village/releases/tag/v2.0.7)을 받아요. [설치 파일 확인하기](https://yulepapa.github.io/cloud-village/#check-apk)에서 원본과 같은지 비교할 수 있어요.
+2. **내 파일 → 다운로드**에서 **CloudVillage-2.0.7.apk**를 눌러요. 설치 권한을 물으면 [내 파일 설정 방법](https://yulepapa.github.io/cloud-village/#allow-install)을 확인해 주세요. 잠시 허용한 권한은 설치를 마치거나 취소한 뒤 다시 꺼 주세요.
+3. 앱 이름이 **구름마을 2**인지 확인하고 **설치** 또는 **업데이트**를 눌러요. 다 되면 **열기**를 눌러 아이와 동물 친구를 골라 보세요.
+
+[Play 프로텍트에서 검사를 권할 때](https://yulepapa.github.io/cloud-village/#scan-help) · [설치가 차단될 때](https://yulepapa.github.io/cloud-village/#blocked-help) · [종이로 인쇄하기](https://yulepapa.github.io/cloud-village/#paper)
+
+제작자가 Android 개발용 인증서로 서명해 GitHub에서 직접 배포하는 앱이에요. Google Play 심사는 받지 않았어요. 원본 비교는 파일이 같은지 확인하는 기능이에요. Play 프로텍트와 보안 위험 자동 차단은 켜 두세요.
 
 이 버전은 인터넷·카메라·마이크 권한을 요청하지 않습니다. [저장과 개인정보](https://github.com/yulepapa/cloud-village/blob/main/SECURITY.md)
 

@@ -259,12 +259,39 @@ swipe($('.tiles'), n=>showPage(page+n));
 showPage(0);
 document.documentElement.classList.add('enhanced');
 
+// Keep direct links to setup answers usable across languages and on reload.
+const setupAnswers = new Map(all('#install details[id]').map(el => ['#'+el.id,el]));
+function showSetupAnswer(hash) {
+  const answer = setupAnswers.get(hash);
+  if (!answer) return;
+  answer.open = true;
+  answer.querySelector('summary').focus({preventScroll:true});
+  answer.scrollIntoView({block:'start'});
+}
+window.addEventListener('hashchange', () => showSetupAnswer(location.hash));
+$('#install').addEventListener('click', event => {
+  const link = event.target.closest('a[href^="#"]');
+  if (link && link.hash === location.hash && !event.ctrlKey && !event.metaKey && !event.shiftKey)
+    showSetupAnswer(link.hash);
+});
+const linkedAnswer = setupAnswers.get(location.hash);
+if (linkedAnswer) {
+  linkedAnswer.open = true;
+  // Browser scroll restoration can use the old position of a longer, expanded FAQ.
+  window.addEventListener('pageshow', () => {
+    document.fonts.ready.then(() => requestAnimationFrame(() => {
+      if (linkedAnswer.open && linkedAnswer === setupAnswers.get(location.hash))
+        linkedAnswer.scrollIntoView({block:'start',behavior:'instant'});
+    }));
+  }, {once:true});
+}
+
 // Match the local APK against the published digest. File bytes stay on the device.
 const picker = $('#apkFile');
 const digest = $('#apkDigest').textContent.trim();
 const result = $('#match');
 const manual = t('이 기기에서는 자동 확인을 사용할 수 없어요. 아래 SHA-256 값을 비교해 주세요.', 'Automatic verification is unavailable. Compare the SHA-256 value below.');
-const fail = t('v2.0.7 원본과 다른 파일이에요. 설치하지 마세요.', 'This file differs from the v2.0.7 original. Do not install it.');
+const fail = t('원본과 달라요. 이 파일은 설치하지 말고 위의 무료 APK 받기에서 새로 받아 주세요.', 'This file differs from the original. Leave it uninstalled and use Download APK above to get a fresh copy.');
 const fileState = (key,msg) => {
   result.dataset.result = key;
   result.textContent = msg;
@@ -284,7 +311,7 @@ if (window.crypto?.subtle && window.File?.prototype.arrayBuffer) {
       if (id !== pickID) return;
       const hex = Array.from(hash, x => x.toString(16).padStart(2,'0')).join('');
       if (hex !== digest) return fileState('different',fail);
-      fileState('match', t('구름마을 v2.0.7 원본과 일치해요.', 'This matches the original Cloud Village v2.0.7 APK.'));
+      fileState('match', t('구름마을 v2.0.7 원본과 일치해요. 내 파일 → 다운로드에서 이 파일을 열어 주세요.', 'This matches the original Cloud Village v2.0.7 APK. Open it in My Files → Downloads.'));
     } catch {
       if (id === pickID) fileState('error',manual);
     }

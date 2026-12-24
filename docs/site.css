@@ -157,7 +157,7 @@ footer{background:white;border-top:1px solid #e1d5bf}
 .package{background:#fff;border-radius:25px;box-shadow:0 5px var(--ink);border:2px solid var(--ink);padding:24px 27px;max-width:505px}
 .apkLabel{display:flex;align-items:center;gap:17px}
 .apkLabel img{width:76px;height:76px;flex-shrink:0}
-.apkLabel b,.steps h3,.caution b{font:700 26px/1.22 var(--type);letter-spacing:-.015em}
+.apkLabel b,.steps h3{font:700 26px/1.22 var(--type);letter-spacing:-.015em}
 .apkLabel span{display:block;font-size:15px;color:#504866;font-weight:600;margin-top:4px}
 .package .solid{display:flex;width:100%;margin:20px 0 6px;font-size:17px}
 .apkName{display:block;text-align:center;font:600 14px/1.45 system-ui,sans-serif;letter-spacing:.01em;margin-top:17px;color:#514667;word-break:break-all}
@@ -177,12 +177,28 @@ footer{background:white;border-top:1px solid #e1d5bf}
 .steps li{position:relative;padding-left:57px;counter-increment:setup}
 .steps li:before{content:counter(setup);display:grid;place-items:center;position:absolute;top:-1px;left:0;width:39px;height:39px;border-radius:50%;background:#fff;border:1.8px solid var(--ink);box-shadow:0 2px var(--ink);font:700 22px var(--type)}
 .steps h3{margin:0;line-height:1.4;text-wrap:pretty}
-.steps p,.caution p{font-size:16px;line-height:1.65;color:#453d59;margin-top:5px;text-wrap:pretty}
-.steps strong{font-weight:750;color:var(--ink)}
-.caution{margin-top:0;border-radius:19px;padding:21px 25px 15px;background:#fff3d4}
-.caution b{font-size:22px;color:#693716}
-.caution a{display:inline-flex;gap:5px;padding:10px 0;align-items:center;text-decoration:underline;text-underline-offset:3px;font-size:14px;font-weight:700;color:#713b14}
-.caution .ico{width:15px}
+.steps p,.installHelp p{font-size:16px;line-height:1.65;color:#453d59;margin-top:5px;text-wrap:pretty}
+.steps strong,.installHelp strong{font-weight:750;color:var(--ink)}
+.install .fileName,.steps a{display:inline-block;max-width:100%;overflow-wrap:anywhere}
+.steps a,.installHelp a{color:#5932b6;text-decoration:underline;text-underline-offset:.19em;font-weight:700}
+.installHelp{margin-top:30px}
+.installHelp h3{font-size:20px;margin:0 0 13px;letter-spacing:-.035em}
+.installHelp details{border-top:1px solid #e2ddee}
+.installHelp details:last-child{border-bottom:1px solid #e2ddee}
+.installHelp summary{line-height:1.45;min-height:52px;font-size:16px;letter-spacing:-.018em;padding:13px 6px 13px 2px}
+.installHelp .ico{width:17px;height:17px;color:var(--purple)}
+.installHelp p{padding-right:20px;margin:0 0 12px;overflow-wrap:anywhere}
+.installHelp p:last-child{margin-bottom:20px}
+.installHelp details[open] summary,.installHelp summary:hover{color:#5b36b5}
+.installHelp details,.identity{scroll-margin-top:16px}
+@media(max-width:860px){
+ .installGrid .setup{display:contents}
+ .installGrid .handoff{order:1;margin-top:0}
+ .installGrid .how{display:flex;flex-direction:column}
+ .installGrid .proofNote{order:1;margin:28px 0 0}
+ .installGrid .installHelp summary{font-size:15px}
+ .installHelp p{padding-right:0}
+}
 @media(max-width:860px){
  .installGrid{grid-template-columns:minmax(0,1fr);gap:37px;max-width:640px}
  .package{max-width:none}
@@ -191,8 +207,7 @@ footer{background:white;border-top:1px solid #e1d5bf}
  .steps h3{font-size:22px}
  .steps li{padding-left:46px}
  .steps li:before{width:31px;height:31px;font-size:19px}
- .steps p,.caution p{font-size:15px}
- .caution{padding:18px 19px 11px}
+ .steps p,.installHelp p{font-size:15px}
 }
 @media(max-width:460px){
  .package{padding:19px}
@@ -227,8 +242,7 @@ footer{background:white;border-top:1px solid #e1d5bf}
 .package{box-shadow:0 8px 24px #33286a08}
 .package,.steps li:before{border-color:#e7e0f5}
 .steps li:before{font-weight:800;box-shadow:none;color:var(--purple)}
-.steps h3,.caution b{font-size:21px}
-.caution{grid-column:1/-1}
+.steps h3{font-size:21px}
 .installGrid{row-gap:36px}
 .faq details:first-child,.faq details{border-color:#e9dfd1}
 .faq summary{font-size:clamp(17px,1.35vw,20px)}
@@ -345,7 +359,7 @@ footer{background:white;border-top:1px solid #e1d5bf}
  .tail{gap:7px 16px;font-size:14px}
  .tail .brand{width:100%;font-size:24px}
  .faq summary{padding:16px 0}
- .steps h3,.caution b{font-size:19px}
+ .steps h3{font-size:19px}
 }
 @media(max-width:380px){
  .heroActions a{padding-inline:14px;gap:5px;font-size:14px}

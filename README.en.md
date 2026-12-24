@@ -12,7 +12,7 @@ A free Korean-language app for Galaxy Tab in landscape. Once installed it works 
 
 **[44-second film](https://yulepapa.github.io/cloud-village/en/watch/)**　·　[All 32 pictures](https://yulepapa.github.io/cloud-village/en/#pictures)　·　[Printable PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)
 
-**[Get the free APK · v2.0.7 · 29.4 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.7/CloudVillage-2.0.7.apk)**　·　[Before installing](https://yulepapa.github.io/cloud-village/en/#install)
+**[Get the free APK · v2.0.7 · 29.4 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.7/CloudVillage-2.0.7.apk)**　·　[How to install](https://yulepapa.github.io/cloud-village/en/#install)
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
@@ -57,13 +57,17 @@ Print on A4 paper in portrait at actual size (100%). Select **pages 3–34** for
 
 ## Install on Galaxy Tab
 
-**[Get the APK · 29.4 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.7/CloudVillage-2.0.7.apk)**　·　[Before installing](https://yulepapa.github.io/cloud-village/en/#install)　·　[Printable book](https://yulepapa.github.io/cloud-village/en/#paper)
+**[Get the APK · 29.4 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.7/CloudVillage-2.0.7.apk)**　·　[How to install](https://yulepapa.github.io/cloud-village/en/#install)　·　[Printable book](https://yulepapa.github.io/cloud-village/en/#paper)
 
-The creator distributes this app directly on GitHub. It is not listed on Google Play and uses an Android debug signing certificate. Prefer to start on paper? Open the [printable PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf).
+On a Galaxy Tab running Android 8.0 or later, an adult can install the app in three steps.
 
-1. An adult should download **CloudVillage-2.0.7.apk** from the [release](https://github.com/yulepapa/cloud-village/releases/tag/v2.0.7) on a Galaxy Tab running Android 8.0 or later.
-2. Use the [file check](https://yulepapa.github.io/cloud-village/en/#install) to compare the download on your device. A match confirms file identity only. It cannot guarantee safety.
-3. Stop if the file differs or installation is blocked. Keep Play Protect and Auto Blocker on. See [Android installation guidance](https://support.google.com/android/answer/9457058?hl=en).
+1. Download **CloudVillage-2.0.7.apk** from the [GitHub release](https://github.com/yulepapa/cloud-village/releases/tag/v2.0.7). You can [compare the file](https://yulepapa.github.io/cloud-village/en/#check-apk) with the original on your tablet.
+2. Open **My Files → Downloads** and tap the APK. If asked for permission, follow the [My Files instructions](https://yulepapa.github.io/cloud-village/en/#allow-install). Turn off any temporary permission when you finish or cancel.
+3. Look for **구름마을 2** and tap **Install** or **Update**. Tap **Open** to start.
+
+[Play Protect scan](https://yulepapa.github.io/cloud-village/en/#scan-help) · [Installation blocked](https://yulepapa.github.io/cloud-village/en/#blocked-help) · [Print the book](https://yulepapa.github.io/cloud-village/en/#paper)
+
+The creator distributes this APK directly on GitHub with an Android debug signing certificate. Google Play has not reviewed it. A file match confirms the download is unchanged. Keep Play Protect and Auto Blocker on.
 
 This version requests no internet, camera or microphone permissions. [Storage and privacy](https://github.com/yulepapa/cloud-village/blob/main/SECURITY.en.md)
 
