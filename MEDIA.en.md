@@ -2,7 +2,9 @@
 
 [한국어](MEDIA.md) · [Project home](README.en.md)
 
-The program code is available under the [MIT license](LICENSE). The following terms cover the accompanying media.
+The [MIT license](LICENSE) covers the earlier code published in this repository. The v2.0.5 development source is private.
+
+The v2.0.5 tracing sheets use [NanumSquareRound ExtraBold](https://hangeul.naver.com/fonts/search?f=nanum), © 2017 NAVER Corporation, designed by Sandoll Communications Inc. See the [NAVER font license](https://help.naver.com/service/11029/contents/18088?lang=ko&osType=PC).
 
 ## For families
 

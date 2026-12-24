@@ -1,6 +1,6 @@
-[English](README.en.md)　·　**[APK 받기 · 26.6 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.4/CloudVillage-2.0.4.apk)**　·　[구름마을 소개](https://yulepapa.github.io/cloud-village/)　·　[30초 영상](https://yulepapa.github.io/cloud-village/#film)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)　·　[설치 안내](https://yulepapa.github.io/cloud-village/#install)
+[English](README.en.md)　·　**[APK 받기 · 27.2 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.5/CloudVillage-2.0.5.apk)**　·　[구름마을 소개](https://yulepapa.github.io/cloud-village/)　·　[35초 영상](https://yulepapa.github.io/cloud-village/#film)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)　·　[설치 안내](https://yulepapa.github.io/cloud-village/#install)
 
-[![내 장화는 보라색이야! 호찌의 장화를 칠하는 아이. 30초 소개 영상 보기](docs/assets/parents/cover-ko.jpg)](https://yulepapa.github.io/cloud-village/#film)
+[![내 장화는 보라색이야! 호찌의 장화를 칠하는 아이. 35초 소개 영상 보기](docs/assets/parents/cover-ko.jpg)](https://yulepapa.github.io/cloud-village/#film)
 
 # 구름마을
 
@@ -8,7 +8,9 @@
 
 5~9세를 위한 한글 낱말 16개와 색칠 그림 32장을 담았습니다. 갤럭시 탭 가로 화면에 최적화한 무료 Android 앱으로, S펜이나 손가락으로 그릴 수 있어요.
 
-[장화 색 바꿔 보기](https://yulepapa.github.io/cloud-village/#try)　·　[그림 32장 둘러보기](https://yulepapa.github.io/cloud-village/#pictures)
+[한글 쓰기 미리보기](https://yulepapa.github.io/cloud-village/#words)　·　[장화 색 바꿔 보기](https://yulepapa.github.io/cloud-village/#try)　·　[그림 32장 둘러보기](https://yulepapa.github.io/cloud-village/#pictures)
+
+‘귀’에서 ‘장화’, ‘소방차’로 넘어가도 쓰기판은 제자리에 있어요. 같은 자모는 다른 낱말에서도 익숙한 모양으로 만나게 돼요.
 
 ## 오늘은 색연필로
 
@@ -25,15 +27,15 @@ A4 세로 용지에 실제 크기(100%)로 인쇄하세요. 컬러 예시가 있
 
 ## 갤럭시 탭에 설치하기
 
-[설치 순서와 파일 확인](https://yulepapa.github.io/cloud-village/#install) · Android 8.0 이상 · v2.0.4 · 26.6 MB
+**[APK 받기 · 27.2 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.5/CloudVillage-2.0.5.apk)**　·　[설치 전 확인](https://yulepapa.github.io/cloud-village/#install)　·　[출력용 그림책](https://yulepapa.github.io/cloud-village/#paper)
 
-[CloudVillage-2.0.4.apk](https://github.com/yulepapa/cloud-village/releases/download/v2.0.4/CloudVillage-2.0.4.apk)를 받으세요. 보호자가 설치 안내의 **설치 파일 확인하기**에서 원본과 일치하는지 확인할 수 있습니다. [GitHub 릴리즈 보기](https://github.com/yulepapa/cloud-village/releases/tag/v2.0.4)
+이 앱은 제작자가 GitHub에서 직접 배포합니다. Google Play에 등록되어 있지 않으며 Android 개발용 인증서로 서명했습니다. 설치가 망설여지면 [그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)로 먼저 만나 보세요.
 
-1. 업데이트 전에는 **보호자 설정 → 백업과 복원 → 전체 백업**을 마치고 백업 파일과 비밀번호를 보관하세요.
-2. **내 파일 → 다운로드**에서 확인한 APK를 여세요. 권한 안내가 나오면 파일을 연 앱에만 잠시 설치를 허용하세요.
-3. **구름마을 2**인지 확인하고 **설치** 또는 **업데이트**를 누르세요. 설치가 끝나거나 도중에 멈추면 임시 권한을 꺼 주세요.
+1. 보호자가 갤럭시 탭에서 [릴리즈](https://github.com/yulepapa/cloud-village/releases/tag/v2.0.5)의 **CloudVillage-2.0.5.apk** 파일을 받습니다. Android 8.0 이상에서 사용할 수 있습니다.
+2. [설치 파일 확인하기](https://yulepapa.github.io/cloud-village/#install)에서 받은 파일을 선택하세요. 기기 안에서만 비교합니다. 일치해도 앱의 안전성을 보증하지 않습니다.
+3. 파일이 다르거나 설치가 차단되면 중단하세요. Play 프로텍트와 보안 위험 자동 차단은 켜 두세요. [Android 설치 안내](https://support.google.com/android/answer/9457058?hl=ko)
 
-설치가 차단되면 멈추고 Play 프로텍트와 보안 위험 자동 차단은 켜 두세요. 업데이트가 거부돼도 기존 앱이나 데이터를 지우면 작품을 잃을 수 있습니다. [Android 설치 안전 안내](https://support.google.com/android/answer/9457058?hl=ko)
+이 버전은 인터넷·카메라·마이크 권한을 요청하지 않습니다. [저장과 개인정보](https://github.com/yulepapa/cloud-village/blob/main/SECURITY.md)
 
 ## 앱에서 그리는 모습
 
@@ -45,10 +47,10 @@ A4 세로 용지에 실제 크기(100%)로 인쇄하세요. 컬러 예시가 있
 
 쓱쓱 그림책에서는 ‘장화’를 한 획씩 따라 쓰고, 꼼꼼 그림책에서는 바로 색칠을 시작합니다. 예시 그림을 꾹 누르면 같은 색 물감이 반짝여요. 붓으로 쓱쓱 칠하거나 한 칸을 톡 채워 보세요. 완성하면 아이가 고른 색 위에 빛과 그림자가 더해져 **내 작품**에 남습니다.
 
-영상은 v2.0.4 앱 화면을 테스트 프로필로 실행해 펜과 터치 입력을 재현한 30초 무음 영상입니다. 움직임이 잘 보이도록 일부 장면의 배율과 속도를 조절했습니다.
+영상은 v2.0.5 앱 화면을 테스트 프로필로 실행해 펜과 터치 입력을 재현한 35초 무음 영상입니다. 움직임이 잘 보이도록 일부 장면의 배율과 속도를 조절했습니다.
 
 ## 공개 범위
 
-서명된 **v2.0.4 APK**는 GitHub 릴리즈에서 받을 수 있습니다. v2.0.4 앱 개발 소스는 비공개입니다. 해당 태그의 자동 생성 ZIP과 TAR에는 릴리즈 안내 문서만 담았습니다. 이 저장소에서 공개한 앱 코드는 이전 버전입니다.
+서명된 **v2.0.5 APK**는 GitHub 릴리즈에서 받을 수 있습니다. v2.0.5 앱 개발 소스는 비공개입니다. 해당 태그의 자동 생성 ZIP과 TAR에는 릴리즈 안내 문서만 담았습니다. 이 저장소에서 공개한 앱 코드는 이전 버전입니다.
 
 그림책은 가정에서 내려받아 인쇄할 수 있습니다. 다른 가족에게는 [소개 페이지](https://yulepapa.github.io/cloud-village/)를 공유해 주세요. [그림과 영상 이용 안내](MEDIA.md)

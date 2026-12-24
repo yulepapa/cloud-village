@@ -2,7 +2,9 @@
 
 [English](MEDIA.en.md) · [처음으로](README.md)
 
-구름마을의 프로그램 코드는 [MIT 라이선스](LICENSE)로 공개합니다. 아래 콘텐츠의 이용 범위는 별도로 정했습니다.
+이 저장소에 공개된 이전 버전 코드에는 [MIT 라이선스](LICENSE)가 적용됩니다. v2.0.5 앱 개발 소스는 비공개입니다.
+
+v2.0.5 한글 쓰기에는 네이버의 [나눔스퀘어라운드 ExtraBold](https://hangeul.naver.com/fonts/search?f=nanum)를 사용했습니다. © 2017 NAVER Corporation. 디자인은 산돌커뮤니케이션에서 맡았습니다. [네이버 나눔글꼴 라이선스](https://help.naver.com/service/11029/contents/18088?lang=ko&osType=PC)를 따릅니다.
 
 ## 가족과 함께 쓰는 방법
 
