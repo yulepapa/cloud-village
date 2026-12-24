@@ -367,10 +367,10 @@ nav .installLink{color:var(--purple);font-weight:800;display:flex;align-items:ce
 
 
 @media(min-width:861px){
- .how{grid-row:1 / span 2;grid-column:2}
+ .how{grid-row:1;grid-column:2}
  .installGrid{grid-template-rows:auto 1fr}
- .caution{grid-row:2;grid-column:1;max-width:505px}
- .setup{align-self:end}
+ .caution{grid-row:2;grid-column:2;max-width:none}
+ .setup{grid-row:1 / span 2;align-self:start}
 }
 @media(min-width:861px) and (max-width:1050px){
  .apkLabel{gap:12px}
@@ -381,4 +381,34 @@ nav .installLink{color:var(--purple);font-weight:800;display:flex;align-items:ce
  .apkLabel{gap:9px}
  .apkLabel img{width:17%}
  .apkLabel span{letter-spacing:-.01em;font-size:12px}
+}
+
+.hero .heroActions{gap:clamp(18px,1.7vw,27px)}
+.heroActions .textlink{min-height:46px;gap:7px}
+.heroActions .textlink .ico{color:var(--purple);width:1.08em}
+.heroActions .textlink:hover .ico{transform:none}
+.heroActions .textlink:hover,.releaseInfo:hover{text-decoration:underline;text-underline-offset:4px}
+.releaseInfo{display:flex;width:fit-content;min-height:40px;align-items:center;gap:6px;justify-content:center;margin:0 auto;color:var(--purple);font-size:14px;font-weight:700}
+.releaseInfo .ico{width:15px}
+.package .apkName{margin:15px 0 0}
+.package .identity{margin-top:8px}
+.steps p{overflow-wrap:anywhere}
+@media(max-width:1249px){
+ .heroActions .solid small{display:none}
+ .hero .heroActions{gap:16px}
+ .hero .heroActions .textlink{font-size:15px;gap:5px}
+}
+@media(min-width:741px) and (max-width:920px),(max-width:425px){
+ .hero .actions.heroActions{gap:14px}
+ .hero .heroActions .solid{padding:12px 15px;gap:6px;font-size:16px}
+ .hero .heroActions .textlink{font-size:14px;gap:5px}
+}
+@media(min-width:741px) and (max-width:815px),(max-width:370px){
+ .hero .actions.heroActions{gap:12px}
+ .hero .heroActions .solid{padding:11px 12px;font-size:15px}
+ .hero .heroActions .textlink{font-size:14px;letter-spacing:-.025em}
+ .hero .heroActions .textlink .ico{display:none}
+}
+@media(max-width:365px){
+ .package .solid{font-size:15px;padding-inline:13px}
 }

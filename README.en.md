@@ -1,4 +1,4 @@
-[한국어](README.md)　·　[Meet Cloud Village](https://yulepapa.github.io/cloud-village/en/)　·　[50-second tour](https://yulepapa.github.io/cloud-village/en/#film)　·　[Printable book](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)　·　[Installation](https://yulepapa.github.io/cloud-village/en/#install)
+[한국어](README.md)　·　**[Download APK · 26.6 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.4/CloudVillage-2.0.4.apk)**　·　[Meet Cloud Village](https://yulepapa.github.io/cloud-village/en/)　·　[50-second tour](https://yulepapa.github.io/cloud-village/en/#film)　·　[Printable book](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)　·　[Installation](https://yulepapa.github.io/cloud-village/en/#install)
 
 [![Hojji jumps in a puddle wearing purple rain boots.](docs/assets/share-en.jpg)](https://yulepapa.github.io/cloud-village/en/)
 
@@ -27,7 +27,7 @@ Print on A4 paper in portrait at actual size (100%). Select **pages 3–34** for
 
 [Installation steps and file check](https://yulepapa.github.io/cloud-village/en/#install) · Android 8.0 or later · v2.0.4 · 26.6 MB
 
-The APK is distributed privately. If you have received **CloudVillage-2.0.4.apk**, an adult can compare the file with the original on the tablet using the link above. The file stays on the device.
+[Download CloudVillage-2.0.4.apk](https://github.com/yulepapa/cloud-village/releases/download/v2.0.4/CloudVillage-2.0.4.apk) from the [GitHub release](https://github.com/yulepapa/cloud-village/releases/tag/v2.0.4). An adult can use **Check your APK** in the installation guide to verify the file on the tablet.
 
 1. Before updating, use **Family settings → Backup and restore → Full backup**. Keep the file and password safe.
 2. In **My Files → Downloads**, open the verified APK. If prompted, temporarily allow installation only for the app that opened it.
@@ -49,6 +49,6 @@ The silent 50-second film shows the v2.0.4 app interface running with a test pro
 
 ## What’s public
 
-The **v2.0.4 APK and app source are private**. This update shares the introduction, Korean and English films, printable books and reading guides. Earlier public code in this repository belongs to a previous version.
+The signed **v2.0.4 APK** is available on GitHub Releases. The v2.0.4 development source is private. The automatic ZIP and TAR archives for this tag contain only a release guide. Earlier code in this repository belongs to a previous version.
 
 Families can download and print the book at home. To invite another family, share the [introduction](https://yulepapa.github.io/cloud-village/en/). See the [media terms](MEDIA.en.md).

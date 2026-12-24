@@ -1,4 +1,4 @@
-[English](README.en.md)　·　[구름마을 소개](https://yulepapa.github.io/cloud-village/)　·　[50초 영상](https://yulepapa.github.io/cloud-village/#film)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)　·　[설치 안내](https://yulepapa.github.io/cloud-village/#install)
+[English](README.en.md)　·　**[APK 받기 · 26.6 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.4/CloudVillage-2.0.4.apk)**　·　[구름마을 소개](https://yulepapa.github.io/cloud-village/)　·　[50초 영상](https://yulepapa.github.io/cloud-village/#film)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)　·　[설치 안내](https://yulepapa.github.io/cloud-village/#install)
 
 [![보라색 장화를 신고 물웅덩이에 뛰어든 호찌. 내가 고른 색으로 쏙, 살아나요.](docs/assets/share-ko.jpg)](https://yulepapa.github.io/cloud-village/)
 
@@ -27,7 +27,7 @@ A4 세로 용지에 실제 크기(100%)로 인쇄하세요. 컬러 예시가 있
 
 [설치 순서와 파일 확인](https://yulepapa.github.io/cloud-village/#install) · Android 8.0 이상 · v2.0.4 · 26.6 MB
 
-설치 파일은 비공개로 전달합니다. **CloudVillage-2.0.4.apk**를 받았다면 보호자가 위 안내에서 원본과 일치하는지 확인해 주세요. 파일은 기기 안에서만 비교합니다.
+[CloudVillage-2.0.4.apk](https://github.com/yulepapa/cloud-village/releases/download/v2.0.4/CloudVillage-2.0.4.apk)를 받으세요. 보호자가 설치 안내의 **설치 파일 확인하기**에서 원본과 일치하는지 확인할 수 있습니다. [GitHub 릴리즈 보기](https://github.com/yulepapa/cloud-village/releases/tag/v2.0.4)
 
 1. 업데이트 전에는 **보호자 설정 → 백업과 복원 → 전체 백업**을 마치고 백업 파일과 비밀번호를 보관하세요.
 2. **내 파일 → 다운로드**에서 확인한 APK를 여세요. 권한 안내가 나오면 파일을 연 앱에만 잠시 설치를 허용하세요.
@@ -49,6 +49,6 @@ A4 세로 용지에 실제 크기(100%)로 인쇄하세요. 컬러 예시가 있
 
 ## 공개 범위
 
-v2.0.4의 **APK 설치 파일과 앱 소스는 비공개**입니다. 이번에 공개한 자료는 소개 페이지, 한국어·영어 영상, 인쇄용 그림책과 안내 문서입니다. 저장소의 이전 공개 버전과는 구분됩니다.
+서명된 **v2.0.4 APK**는 GitHub 릴리즈에서 받을 수 있습니다. v2.0.4 앱 개발 소스는 비공개입니다. 해당 태그의 자동 생성 ZIP과 TAR에는 릴리즈 안내 문서만 담았습니다. 이 저장소에서 공개한 앱 코드는 이전 버전입니다.
 
 그림책은 가정에서 내려받아 인쇄할 수 있습니다. 다른 가족에게는 [소개 페이지](https://yulepapa.github.io/cloud-village/)를 공유해 주세요. [그림과 영상 이용 안내](MEDIA.md)
