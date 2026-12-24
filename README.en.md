@@ -1,12 +1,10 @@
-[한국어](README.md)　·　**[Download APK · 26.6 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.4/CloudVillage-2.0.4.apk)**　·　[Meet Cloud Village](https://yulepapa.github.io/cloud-village/en/)　·　[50-second tour](https://yulepapa.github.io/cloud-village/en/#film)　·　[Printable book](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)　·　[Installation](https://yulepapa.github.io/cloud-village/en/#install)
+[한국어](README.md)　·　**[Download APK · 26.6 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.4/CloudVillage-2.0.4.apk)**　·　[Meet Cloud Village](https://yulepapa.github.io/cloud-village/en/)　·　[30-second tour](https://yulepapa.github.io/cloud-village/en/#film)　·　[Printable book](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)　·　[Installation](https://yulepapa.github.io/cloud-village/en/#install)
 
-[![Hojji jumps in a puddle wearing purple rain boots.](docs/assets/share-en.jpg)](https://yulepapa.github.io/cloud-village/en/)
+[![My boots are purple! A child colors Hojji’s rain boots.](docs/assets/parents/cover-en.jpg)](https://yulepapa.github.io/cloud-village/en/#film)
 
 # Cloud Village
 
-**“Do rain boots have to be yellow?”**
-
-Pick purple and Hojji splashes through the puddles in purple boots. Cloud Village is an **Android coloring app optimized for Galaxy Tab**. Children ages 5–9 can trace Korean words and color twelve zodiac friends with an S Pen or a finger, with the tablet in landscape.
+Trace **장화** (rain boots), then choose the color Hojji wears into the rain. Children ages 5–9 can trace 16 Korean words and color 32 pictures with an S Pen or a finger. The free Android app is in Korean and optimized for Galaxy Tab in landscape.
 
 [Try a different boot color](https://yulepapa.github.io/cloud-village/en/#try)　·　[Explore 32 pictures](https://yulepapa.github.io/cloud-village/en/#pictures)
 
@@ -45,7 +43,7 @@ Keep Play Protect and Auto Blocker on. If the installation is blocked, stop. If 
 
 In **First Colors**, trace 장화, the Korean word for rain boots. **Little Details** takes you straight to the picture. Hold a color in the example to find the matching paint. Brush across a shape or tap to fill it. When the picture is finished, highlights and shadows bring the chosen colors to life in the child’s gallery.
 
-The silent 50-second film shows the v2.0.4 app interface running with a test profile and simulated pen and touch input. Selected shots are enlarged or retimed for clarity.
+The silent 30-second film shows the v2.0.4 app interface running with a test profile and simulated pen and touch input. Selected shots are enlarged or retimed for clarity.
 
 ## What’s public
 

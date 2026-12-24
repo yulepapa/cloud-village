@@ -1,12 +1,12 @@
-[English](README.en.md)　·　**[APK 받기 · 26.6 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.4/CloudVillage-2.0.4.apk)**　·　[구름마을 소개](https://yulepapa.github.io/cloud-village/)　·　[50초 영상](https://yulepapa.github.io/cloud-village/#film)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)　·　[설치 안내](https://yulepapa.github.io/cloud-village/#install)
+[English](README.en.md)　·　**[APK 받기 · 26.6 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.4/CloudVillage-2.0.4.apk)**　·　[구름마을 소개](https://yulepapa.github.io/cloud-village/)　·　[30초 영상](https://yulepapa.github.io/cloud-village/#film)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)　·　[설치 안내](https://yulepapa.github.io/cloud-village/#install)
 
-[![보라색 장화를 신고 물웅덩이에 뛰어든 호찌. 내가 고른 색으로 쏙, 살아나요.](docs/assets/share-ko.jpg)](https://yulepapa.github.io/cloud-village/)
+[![내 장화는 보라색이야! 호찌의 장화를 칠하는 아이. 30초 소개 영상 보기](docs/assets/parents/cover-ko.jpg)](https://yulepapa.github.io/cloud-village/#film)
 
 # 구름마을
 
-**“장화는 꼭 노란색일까?”**
+**‘장화’를 따라 쓰면 호찌의 색칠판이 열려요.** 아이가 방금 쓴 낱말을 좋아하는 색으로 칠해 보세요.
 
-아이가 보라색을 고르면 호찌가 보라색 장화를 신어요. 구름마을은 5~9세 어린이가 한글 낱말을 따라 쓰고 열두 띠 친구들을 색칠하는 **갤럭시 탭용 안드로이드 앱**입니다. 가로로 놓은 화면에서 S펜과 손가락으로 그리기 좋게 만들었습니다.
+5~9세를 위한 한글 낱말 16개와 색칠 그림 32장을 담았습니다. 갤럭시 탭 가로 화면에 최적화한 무료 Android 앱으로, S펜이나 손가락으로 그릴 수 있어요.
 
 [장화 색 바꿔 보기](https://yulepapa.github.io/cloud-village/#try)　·　[그림 32장 둘러보기](https://yulepapa.github.io/cloud-village/#pictures)
 
@@ -45,7 +45,7 @@ A4 세로 용지에 실제 크기(100%)로 인쇄하세요. 컬러 예시가 있
 
 쓱쓱 그림책에서는 ‘장화’를 한 획씩 따라 쓰고, 꼼꼼 그림책에서는 바로 색칠을 시작합니다. 예시 그림을 꾹 누르면 같은 색 물감이 반짝여요. 붓으로 쓱쓱 칠하거나 한 칸을 톡 채워 보세요. 완성하면 아이가 고른 색 위에 빛과 그림자가 더해져 **내 작품**에 남습니다.
 
-영상은 v2.0.4 앱 화면을 테스트 프로필로 실행해 펜과 터치 입력을 재현한 50초 무음 영상입니다. 움직임이 잘 보이도록 일부 장면의 배율과 속도를 조절했습니다.
+영상은 v2.0.4 앱 화면을 테스트 프로필로 실행해 펜과 터치 입력을 재현한 30초 무음 영상입니다. 움직임이 잘 보이도록 일부 장면의 배율과 속도를 조절했습니다.
 
 ## 공개 범위
 

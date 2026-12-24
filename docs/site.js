@@ -36,7 +36,26 @@ function split() {
   hero.style.setProperty('--crop', (x - 2.5) / .95 + '%');
   reveal.setAttribute('aria-valuetext', t('완성 그림 ', 'Finished picture ') + (100-x) + '%');
 }
-reveal.oninput = split;
+let finishAnimation;
+function stopReveal() {
+  cancelAnimationFrame(finishAnimation);
+  hero.classList.remove('finished');
+}
+reveal.oninput = () => { stopReveal(); split(); };
+function finishColor() {
+  stopReveal();
+  const from = Number(reveal.value);
+  const duration = matchMedia('(prefers-reduced-motion: reduce)').matches ? 0 : 420;
+  const start = performance.now();
+  function step(tick) {
+    const u = duration ? Math.max(0, Math.min(1, (tick - start) / duration)) : 1;
+    reveal.value = Math.round(from + (8 - from) * (1 - (1 - u)**3));
+    split();
+    if (u < 1) finishAnimation = requestAnimationFrame(step);
+  }
+  hero.classList.add('finished');
+  step(start);
+}
 split();
 let selected = 0;
 for (const color of all('.paint')) {
@@ -52,11 +71,8 @@ for (const color of all('.paint')) {
       }
     }
     if (id !== selected) return;
-    if (Number(reveal.value)>38) {
-      reveal.value = 17;
-      split();
-    }
     lit.src = img.src;
+    finishColor();
     const label = color.getAttribute('aria-label');
     lit.alt = t('호찌의 장화 색은 ' + label, 'Hojji’s boots in ' + label.toLowerCase());
     const hue = ['노란', '보라색', '청록색', '분홍색', '빨간'][all('.paint').indexOf(color)];
@@ -78,7 +94,6 @@ function cue() {
 }
 function play(time) {
   start.hidden = true;
-  movie.controls = true;
   seekTo = time;
   cue();
   movie.play().catch(() => {
@@ -88,22 +103,119 @@ function play(time) {
 function highlight() {
   const time = movie.currentTime;
   chapters.forEach((b, i) => {
-    const end = i + 1 < chapters.length ? Number(chapters[i+1].dataset.seek) : 45.6;
+    const end = i + 1 < chapters.length ? Number(chapters[i+1].dataset.seek) : 27.3;
     if (time >= Number(b.dataset.seek) && time < end) b.setAttribute('aria-current', 'true');
     else b.removeAttribute('aria-current');
   });
 }
-movie.addEventListener('loadedmetadata', cue);
-movie.addEventListener('play', () => { start.hidden = true; });
-movie.addEventListener('timeupdate', highlight);
-movie.addEventListener('ended', () => { start.hidden = false; movie.controls = false; });
-movie.addEventListener('error', () => { start.hidden = true; movie.controls = true; });
+// Keep the playback controls below the drawing, including on narrow screens.
+const transport = $('.transport');
+const toggle = $('#togglePlayback');
+const position = $('#filmTime');
+const expand = $('#expandFilm');
+const elapsed = $('#elapsed');
+const clock = time => '0:' + String(Math.floor(time)).padStart(2,'0');
+function showTime() {
+  const time = movie.currentTime;
+  position.value = time;
+  elapsed.textContent = clock(time);
+  position.setAttribute('aria-valuetext', clock(time) + ' / 0:30');
+}
+function statusBar() {
+  const running = !movie.paused && !movie.ended;
+  toggle.setAttribute('aria-label', running ? t('일시 정지','Pause') : movie.ended ? t('다시 보기','Replay') : t('재생','Play'));
+  toggle.classList.toggle('running', running);
+  transport.hidden = !theater.open || !movie.readyState || !!movie.error;
+  showTime();
+}
+function transportPlay() {
+  if (movie.paused) play(movie.ended ? 0 : movie.currentTime);
+  else movie.pause();
+}
+movie.addEventListener('loadedmetadata', () => { cue(); statusBar(); });
+movie.addEventListener('play', () => { start.hidden = true; statusBar(); });
+movie.addEventListener('pause', statusBar);
+movie.addEventListener('timeupdate', () => { highlight(); showTime(); });
+movie.addEventListener('ended', () => {
+  start.hidden = true;
+  statusBar();
+  if (document.fullscreenElement === movie) document.exitFullscreen().catch(() => {});
+});
+movie.addEventListener('error', () => {
+  start.hidden = true;
+  movie.controls = true;
+  transport.hidden = true;
+  $('#filmError').hidden = false;
+});
 movie.controls = false;
 start.onclick = () => play(0);
-$('[data-watch]').onclick = () => play(0);
+toggle.onclick = transportPlay;
+movie.onclick = () => { if (!movie.controls) transportPlay(); };
+position.oninput = () => {
+  movie.currentTime = Number(position.value);
+  showTime();
+};
+expand.hidden = !((document.fullscreenEnabled && movie.requestFullscreen) || movie.webkitEnterFullscreen);
+expand.onclick = async () => {
+  try {
+    if (document.fullscreenEnabled && movie.requestFullscreen) await movie.requestFullscreen();
+    else movie.webkitEnterFullscreen();
+  } catch {
+    movie.controls = true;
+    expand.hidden = true;
+  }
+};
+document.addEventListener('fullscreenchange', () => {
+  movie.controls = document.fullscreenElement === movie;
+});
+const theater = $('#theater');
+function openTour(playNow) {
+  if (!theater.open) {
+    theater.showModal();
+    theater.scrollTop = 0;
+  }
+  if (playNow) play(0);
+  else transport.hidden = true;
+}
+function leaveTour() {
+  if (theater.open) return;
+  movie.pause();
+  seekTo = null;
+  if (movie.readyState > 0) movie.currentTime = 0;
+  movie.controls = !!movie.error;
+  transport.hidden = true;
+  start.hidden = !!movie.error;
+  $('.script').open = false;
+  if (location.hash === '#film') {
+    history.replaceState(history.state, '', location.pathname + location.search);
+    syncLink();
+  }
+}
+for (const link of all('a[href="#film"]')) {
+  link.addEventListener('click', e => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    nav(false);
+    openTour(true);
+  });
+}
+theater.addEventListener('close', leaveTour);
+theater.addEventListener('click', e => {
+  if (e.target !== theater) return;
+  const box = theater.getBoundingClientRect();
+  if (e.clientX < box.left || e.clientX > box.right || e.clientY < box.top || e.clientY > box.bottom) theater.close();
+});
+$('#exitFilm').onclick = () => theater.close();
+$('#pick').onclick = () => theater.close();
+function readFilmLink() {
+  if (location.hash === '#film') openTour(false);
+  else if (theater.open) theater.close();
+}
+window.addEventListener('hashchange', readFilmLink);
+readFilmLink();
 for (const b of chapters) {
   b.onclick = () => {
-    play(Number(b.dataset.seek) + .32);
+    play(Number(b.dataset.seek) + .04);
     const rect = movie.getBoundingClientRect();
     if (rect.top < 0 || rect.bottom > innerHeight) movie.scrollIntoView({block:'center'});
   };
