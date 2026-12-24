@@ -1,4 +1,4 @@
-@font-face{font-family:Village;src:url("assets/parents/body.woff?v=ink1") format("woff");font-weight:400 550;font-display:swap}
+@font-face{font-family:Village;src:url("assets/parents/body.woff?v=206share") format("woff");font-weight:400 550;font-display:swap}
 @font-face{font-family:Village;src:url("assets/parents/bold.woff?v=ink1") format("woff");font-weight:600 750;font-display:swap}
 @font-face{font-family:Village;src:url("assets/parents/title.woff?v=ink1") format("woff");font-weight:800 900;font-display:swap}
 :root{--ink:#262238;--purple:#6644cc;--cream:#fffbf4;--gold:#ffcb48;--type:Village,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;--width:1220px}

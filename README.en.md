@@ -63,4 +63,4 @@ This version requests no internet, camera or microphone permissions. [Storage an
 
 The signed **v2.0.6 APK** is available on GitHub Releases. The v2.0.6 development source is private. The automatic ZIP and TAR archives for this tag contain only a release guide. Earlier code in this repository belongs to a previous version.
 
-Families can download and print the book at home. To invite another family, share the [introduction](https://yulepapa.github.io/cloud-village/en/). See the [media terms](MEDIA.en.md).
+You can download and print the book at home. Feel free to share the [Cloud Village page](https://yulepapa.github.io/cloud-village/en/) with a friend. See the [media terms](MEDIA.en.md).
