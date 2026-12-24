@@ -1,6 +1,6 @@
 [한국어](README.md) · **English**　　[Visit Cloud Village](https://yulepapa.github.io/cloud-village/en/)
 
-[![Cloud Village · Come for the colors · Watch the 40-second film](docs/assets/parents/book-en.jpg)](https://yulepapa.github.io/cloud-village/en/watch/)
+[![Cloud Village · Hangul tracing and coloring · Watch the 44-second film](docs/assets/parents/book-en.jpg)](https://yulepapa.github.io/cloud-village/en/watch/)
 
 # Cloud Village
 
@@ -10,7 +10,7 @@ In First Colors a child hears 장화 and traces two syllables to open a picture 
 
 A free Korean-language app for Galaxy Tab in landscape. Once installed it works offline without sign-up, ads or in-app purchases.
 
-**[40-second film](https://yulepapa.github.io/cloud-village/en/watch/)**　·　[All 32 pictures](https://yulepapa.github.io/cloud-village/en/#pictures)　·　[Printable PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)
+**[44-second film](https://yulepapa.github.io/cloud-village/en/watch/)**　·　[All 32 pictures](https://yulepapa.github.io/cloud-village/en/#pictures)　·　[Printable PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)
 
 **[Get the free APK · v2.0.6 · 27.9 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.6/CloudVillage-2.0.6.apk)**　·　[Before installing](https://yulepapa.github.io/cloud-village/en/#install)
 
@@ -24,11 +24,19 @@ The creator distributes this APK directly on GitHub. It is not listed on Google 
 
 [Watch the three tracing previews](https://yulepapa.github.io/cloud-village/en/#words)　·　[Compare flat and finished colors](https://yulepapa.github.io/cloud-village/en/#try)
 
-**Which orange was it?** Hold a finger on Hojji’s forehead in the example to find the matching paint. The color stays inside the outline. Zoom in for a finer tip between the stripes.
+**Paints on the drawing side**
 
-**One little spot left on the sole?** A short pause when the picture is nearly done lets the app fill tiny gaps. Highlights and shadows bring out the colors your child chose. The picture is saved in **My Art** on the tablet.
+A tap puts the paints on the left and moves the example to the right so a left hand won’t cover it.
 
-Watch the strokes of 장화 meet and the picture come to life in 40 seconds. The music and sound effects come from the app. If playback starts muted, tap the film and turn on the speaker.
+**Color stays inside the lines**
+
+Press and hold the example to find a matching paint. Zoom in for a finer brush between the stripes.
+
+**Help with the last little gap**
+
+A short pause near the end fills tiny gaps in the boots. The finished picture is saved in **My Art**.
+
+[Watch the 44-second film](https://yulepapa.github.io/cloud-village/en/watch/) · If it starts muted, tap the film and turn on the speaker.
 
 The film uses a test profile with simulated pen and touch input. Close-ups and changes in playback speed help show small gestures.
 

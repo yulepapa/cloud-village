@@ -8,11 +8,11 @@ The v2.0.6 tracing sheets use [NanumSquareRound ExtraBold](https://hangeul.naver
 
 ## For families
 
-Play the game, save pictures on your device, and download or print the coloring book for personal and family use at home. To give another family a copy, please share the [project page](https://yulepapa.github.io/cloud-village/en/).
+Download the coloring book to print at home. Feel free to send a friend the [Cloud Village link](https://yulepapa.github.io/cloud-village/en/).
 
 ## For developers
 
-The bundled content may be used locally to run and evaluate the project. Replace it with your own or appropriately licensed materials when distributing your own build. These terms do not grant permission to redistribute the content separately, sell it, make character merchandise, or include it in another service. Uses permitted by law and the [GitHub terms for viewing and forking public repositories](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users) are unaffected.
+For your own app, use artwork and audio you created or have permission to use. Uses permitted by law and the [GitHub terms for viewing and forking public repositories](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users) are unaffected.
 
 | Content | Location |
 | --- | --- |

@@ -125,7 +125,7 @@ for (const word of words) {
     if (!same || tracingPreview.error) {
       tracingPreview.hidden = true;
       tracingPreview.dataset.activeWord = word.dataset.word;
-      tracingPreview.src = new URL('../parents/trace-' + word.dataset.word + '.mp4?v=206a', galleryPath);
+      tracingPreview.src = new URL('../parents/trace-' + word.dataset.word + '.mp4?v=care1', galleryPath);
     }
     if (tracingPreview.ended) tracingPreview.currentTime = 0;
     traceStatus.textContent = '';

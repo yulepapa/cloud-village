@@ -1,6 +1,6 @@
 **한국어** · [English](README.en.md)　　[구름마을 소개 페이지](https://yulepapa.github.io/cloud-village/)
 
-[![구름마을 · 색칠하러 왔다가 한글도 두 글자 · 40초 소개 영상](docs/assets/parents/book-ko.jpg)](https://yulepapa.github.io/cloud-village/watch/)
+[![구름마을 · 한글 따라 쓰기와 색칠 놀이 · 44초 소개 영상](docs/assets/parents/book-ko.jpg)](https://yulepapa.github.io/cloud-village/watch/)
 
 # 구름마을
 
@@ -10,7 +10,7 @@
 
 갤럭시 탭 가로 화면에 맞춘 무료 앱이에요. 한 번 설치하면 인터넷 없이 그릴 수 있어요. 회원 가입이나 광고도 없고 앱 안에서 따로 살 것도 없어요.
 
-**[40초 소개 영상](https://yulepapa.github.io/cloud-village/watch/)**　·　[그림 32장 둘러보기](https://yulepapa.github.io/cloud-village/#pictures)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)
+**[44초 소개 영상](https://yulepapa.github.io/cloud-village/watch/)**　·　[그림 32장 둘러보기](https://yulepapa.github.io/cloud-village/#pictures)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)
 
 **[무료 APK 받기 · v2.0.6 · 27.9 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.6/CloudVillage-2.0.6.apk)**　·　[설치 전 확인](https://yulepapa.github.io/cloud-village/#install)
 
@@ -24,11 +24,19 @@
 
 [귀 · 장화 · 소방차 따라 쓰기](https://yulepapa.github.io/cloud-village/#words)　·　[완성 전후 비교하기](https://yulepapa.github.io/cloud-village/#try)
 
-**이 색은 어디 있지?** 예시 그림에서 호찌의 이마를 꾹 누르면 주황색 물감이 반짝여요. 손이 조금 삐끗해도 색은 선 안에 머물러요. 작은 줄무늬를 확대하면 붓끝이 더 가늘어져요.
+**왼손으로 그릴 땐 물감도 왼쪽에**
 
-**다 칠한 줄 알았는데** 장화 끝에 작은 틈이 남았어요. 거의 다 칠하고 잠시 손을 떼면 이런 틈이 채워져요. 아이가 고른 색에 빛과 그림자가 더해지고 완성한 그림은 **내 작품**에 남아요.
+버튼을 한 번 누르면 예시 그림이 오른쪽으로 옮겨 가요. 왼손으로 칠하는 동안에도 그림을 볼 수 있어요.
 
-40초 영상에서 장화를 한 획씩 쓰는 모습과 그림이 완성되는 순간을 볼 수 있어요. 앱의 ‘별빛 이불’과 효과음을 담았어요. 소리가 나지 않으면 영상을 한 번 누르고 스피커를 켜 주세요.
+**선을 넘어도 색은 칸 안에**
+
+예시를 꾹 누르면 같은 색 물감이 반짝여요. 작은 칸을 확대하면 붓끝도 가늘어져요.
+
+**마지막에 남은 작은 틈은 자동으로**
+
+거의 다 칠하고 잠시 손을 떼면 장화 밑창에 남은 작은 틈이 채워져요. 완성한 그림은 **내 작품**에 모여요.
+
+[44초 영상 보기](https://yulepapa.github.io/cloud-village/watch/) · 소리가 나지 않으면 화면을 누르고 스피커를 켜 주세요
 
 테스트용 프로필로 펜과 터치 입력을 재현했습니다. 작은 동작을 보여 주기 위해 일부 장면을 확대하거나 천천히 재생합니다.
 

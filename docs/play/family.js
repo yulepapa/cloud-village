@@ -104,7 +104,6 @@ function safetyMenu(){
    if(cmd==='rights')popup('오픈소스 및 저작권',
     '<p>한글 글꼴 · 주아체<br>© 2018 The Jua Project Authors · SIL OFL 1.1</p>'+
     '<p>낱말 음성 · 기기에 설치된 한국어 음성을 써요.</p>'+
-    '<p class="note">그림과 음원의 재배포 권한은 별도로 확인해 주세요.</p>'+
     row('ofl','book','글꼴 라이선스','SIL Open Font License 1.1 전문'),async a=>{
      if(a!=='ofl')return;
      const dialog=$('.modal');

@@ -8,11 +8,11 @@ v2.0.6 한글 쓰기에는 네이버의 [나눔스퀘어라운드 ExtraBold](htt
 
 ## 가족과 함께 쓰는 방법
 
-게임을 즐기고 개인 기기에 그림을 저장할 수 있습니다. 집에서 가족과 함께 쓸 수 있도록 그림책을 내려받거나 출력해도 됩니다. 다른 가족에게 알려주고 싶을 때는 [소개 페이지](https://yulepapa.github.io/cloud-village/)를 공유해 주세요.
+집에서 그림책을 내려받아 가족과 함께 색칠해 보세요. 친구에게도 [구름마을 소개 페이지](https://yulepapa.github.io/cloud-village/)를 편하게 보내 주세요.
 
 ## 코드를 이용하는 분께
 
-프로젝트를 실행하고 검토하기 위해 포함된 콘텐츠를 로컬에서 사용할 수 있습니다. 프로그램을 따로 배포할 때는 직접 만든 콘텐츠나 재배포 허가를 받은 콘텐츠로 교체해 주세요. 이 안내는 콘텐츠의 별도 재배포·판매, 캐릭터 상품 제작이나 다른 서비스에 포함할 권리를 부여하지 않습니다. [GitHub 이용약관에 따른 저장소 열람과 포크](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users) 및 법령이 허용하는 이용은 그대로 적용됩니다.
+직접 만든 앱에는 직접 제작했거나 이용 허락을 받은 콘텐츠를 사용해 주세요. [GitHub 이용약관에 따른 저장소 열람과 포크](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service#5-license-grant-to-other-users) 및 법령이 허용하는 이용은 그대로 적용됩니다.
 
 | 콘텐츠 | 저장 위치 |
 | --- | --- |
