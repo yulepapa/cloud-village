@@ -59,7 +59,9 @@ for (const color of all('.paint')) {
     lit.src = img.src;
     const label = color.getAttribute('aria-label');
     lit.alt = t('호찌의 장화 색은 ' + label, 'Hojji’s boots in ' + label.toLowerCase());
-    $('#announce').textContent = lit.alt;
+    const hue = ['노란', '보라색', '청록색', '분홍색', '빨간'][all('.paint').indexOf(color)];
+    $('#announce').textContent = t('“' + hue + ' 장화를 신고 어디로 놀러 갈까?”',
+      '“Where would you go in ' + label.toLowerCase() + ' boots?”');
     all('.paint').forEach(b => press(b, b === color));
   };
 }
@@ -240,4 +242,25 @@ if (window.crypto?.subtle && window.File?.prototype.arrayBuffer) {
   });
 } else {
   $('.identity p').textContent = manual;
+}
+
+const copyGuide = $('#copyGuide');
+const guide = $('#guideLink');
+const feedback = $('#copied');
+if (navigator.clipboard?.writeText) {
+  copyGuide.hidden = false;
+  let reset;
+  copyGuide.onclick = async () => {
+    clearTimeout(reset);
+    try {
+      await navigator.clipboard.writeText(guide.href);
+      feedback.textContent = t('링크를 복사했어요.', 'Link copied.');
+      reset = setTimeout(() => { feedback.textContent = ''; }, 3500);
+    } catch {
+      guide.hidden = false;
+      feedback.textContent = t('아래 주소를 직접 복사해 주세요.', 'Copy the address below.');
+    }
+  };
+} else {
+  guide.hidden = false;
 }
