@@ -1,14 +1,16 @@
-[한국어](README.md)　·　**[Download APK · 27.2 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.5/CloudVillage-2.0.5.apk)**　·　[Meet Cloud Village](https://yulepapa.github.io/cloud-village/en/)　·　[35-second tour](https://yulepapa.github.io/cloud-village/en/#film)　·　[Printable book](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)　·　[Installation](https://yulepapa.github.io/cloud-village/en/#install)
+[한국어](README.md)　·　**[Download APK · 27.2 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.5/CloudVillage-2.0.5.apk)**　·　[Meet Cloud Village](https://yulepapa.github.io/cloud-village/en/)　·　[40-second film](https://yulepapa.github.io/cloud-village/en/#film)　·　[Printable book](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)　·　[Installation](https://yulepapa.github.io/cloud-village/en/#install)
 
-[![My boots are purple! A child colors Hojji’s rain boots.](docs/assets/parents/cover-en.jpg)](https://yulepapa.github.io/cloud-village/en/#film)
+[![Come for the colors. Stay for the Hangul](docs/assets/parents/cover-en.jpg)](https://yulepapa.github.io/cloud-village/en/#film)
 
 # Cloud Village
 
-Trace **장화** (rain boots), then choose the color Hojji wears into the rain. Children ages 5–9 can trace 16 Korean words and color 32 pictures with an S Pen or a finger. The free Android app is in Korean and optimized for Galaxy Tab in landscape.
+**Hear the word 장화 and trace its two syllables.** Hojji’s picture opens with a pair of rain boots ready to color.
 
-[Preview tracing](https://yulepapa.github.io/cloud-village/en/#words)　·　[Try a different boot color](https://yulepapa.github.io/cloud-village/en/#try)　·　[Explore 32 pictures](https://yulepapa.github.io/cloud-village/en/#pictures)
+Cloud Village pairs 16 Korean words with pictures and includes 16 more drawings for children who want to start coloring right away. The free Korean-language app is designed for ages 5–9 on Galaxy Tab in landscape. Use a finger or an S Pen.
 
-The writing board stays still as words grow from one to three syllables. The same letter keeps its familiar shape in different words.
+[Preview tracing](https://yulepapa.github.io/cloud-village/en/#words)　·　[Preview the finished picture](https://yulepapa.github.io/cloud-village/en/#try)　·　[Explore 32 pictures](https://yulepapa.github.io/cloud-village/en/#pictures)
+
+The writing board stays in place for short and long words. Tap 시범 보기 to watch the strokes before trying them.
 
 ## A day for crayons
 
@@ -39,13 +41,17 @@ This version requests no internet, camera or microphone permissions. [Storage an
 
 [Watch the app tour](https://yulepapa.github.io/cloud-village/en/#film)　·　[한국어 영상](https://yulepapa.github.io/cloud-village/#film)
 
-| Before coloring | A splash of teal | Purple boots |
+| Trace a word | Color inside the lines | See the finished picture |
 |:---:|:---:|:---:|
-| ![Hojji in outline](docs/assets/studio/15-line.webp) | ![Teal boots](docs/assets/studio/boots-2bb5a9.webp) | ![Purple boots](docs/assets/studio/boots-7762db.webp) |
+| ![Tracing 장화](docs/assets/parents/write-boots.webp) | ![An enlarged orange pen stroke along Hojji’s stripes](docs/assets/parents/nib.webp) | ![Hojji wearing the purple boots saved in My Art](docs/assets/studio/boots-7762db.webp) |
 
-In **First Colors**, trace 장화, the Korean word for rain boots. **Little Details** takes you straight to the picture. Hold a color in the example to find the matching paint. Brush across a shape or tap to fill it. When the picture is finished, highlights and shadows bring the chosen colors to life in the child’s gallery.
+- **Trace and color** — Listen to 장화 and trace each stroke to open Hojji’s picture in First Colors. Little Details goes straight to coloring.
+- **Find a color** — Press and hold the orange in the example to see the matching paint light up.
+- **Get closer** — The brush stays inside the outline and its tip gets finer as the picture gets bigger.
+- **Finish the corners** — When a picture is nearly complete a short pause gives the app time to fill tiny gaps. Deliberately erased areas stay clear.
+- **Keep the picture** — Highlights and shadows bring out the colors your child chose. The finished picture is saved in My Art on the tablet.
 
-The silent 35-second film shows the v2.0.5 app interface running with a test profile and simulated pen and touch input. Selected shots are enlarged or retimed for clarity.
+The silent 40-second film uses the v2.0.5 app interface with a test profile and simulated pen and touch input. Touch markers, close-ups and changes in playback speed help show each action.
 
 ## What’s public
 

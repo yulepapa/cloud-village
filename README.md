@@ -1,16 +1,16 @@
-[English](README.en.md)　·　**[APK 받기 · 27.2 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.5/CloudVillage-2.0.5.apk)**　·　[구름마을 소개](https://yulepapa.github.io/cloud-village/)　·　[35초 영상](https://yulepapa.github.io/cloud-village/#film)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)　·　[설치 안내](https://yulepapa.github.io/cloud-village/#install)
+[English](README.en.md)　·　**[APK 받기 · 27.2 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.5/CloudVillage-2.0.5.apk)**　·　[구름마을 소개](https://yulepapa.github.io/cloud-village/)　·　[40초 소개 영상](https://yulepapa.github.io/cloud-village/#film)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)　·　[설치 안내](https://yulepapa.github.io/cloud-village/#install)
 
-[![내 장화는 보라색이야! 호찌의 장화를 칠하는 아이. 35초 소개 영상 보기](docs/assets/parents/cover-ko.jpg)](https://yulepapa.github.io/cloud-village/#film)
+[![색칠하러 왔다가 한글도 두 글자](docs/assets/parents/cover-ko.jpg)](https://yulepapa.github.io/cloud-village/#film)
 
 # 구름마을
 
-**‘장화’를 따라 쓰면 호찌의 색칠판이 열려요.** 아이가 방금 쓴 낱말을 좋아하는 색으로 칠해 보세요.
+**‘장화’를 듣고 한 획씩 따라 쓰면 호찌가 기다리고 있어요**
 
-5~9세를 위한 한글 낱말 16개와 색칠 그림 32장을 담았습니다. 갤럭시 탭 가로 화면에 최적화한 무료 Android 앱으로, S펜이나 손가락으로 그릴 수 있어요.
+열두 동물 친구와 한글 낱말 16개를 쓰고 그림 32장을 칠해 보세요. 갤럭시 탭 가로 화면에 맞춘 5~9세용 무료 앱입니다. 손가락과 S펜으로 그릴 수 있어요.
 
-[한글 쓰기 미리보기](https://yulepapa.github.io/cloud-village/#words)　·　[장화 색 바꿔 보기](https://yulepapa.github.io/cloud-village/#try)　·　[그림 32장 둘러보기](https://yulepapa.github.io/cloud-village/#pictures)
+[한글 쓰기 미리보기](https://yulepapa.github.io/cloud-village/#words)　·　[완성 그림 미리보기](https://yulepapa.github.io/cloud-village/#try)　·　[그림 32장 둘러보기](https://yulepapa.github.io/cloud-village/#pictures)
 
-‘귀’에서 ‘장화’, ‘소방차’로 넘어가도 쓰기판은 제자리에 있어요. 같은 자모는 다른 낱말에서도 익숙한 모양으로 만나게 돼요.
+‘귀’부터 ‘소방차’까지 낱말이 길어져도 쓰기판은 제자리에 있어요. 어려운 획은 ‘시범 보기’로 먼저 살펴볼 수 있어요.
 
 ## 오늘은 색연필로
 
@@ -41,13 +41,17 @@ A4 세로 용지에 실제 크기(100%)로 인쇄하세요. 컬러 예시가 있
 
 [앱 소개 영상 보기](https://yulepapa.github.io/cloud-village/#film)　·　[English video](https://yulepapa.github.io/cloud-village/en/#film)
 
-| 색칠하기 전 | 청록색 장화 | 보라색 장화 |
+| 장화 따라 쓰기 | 줄무늬 사이 칠하기 | 내 작품에 남은 호찌 |
 |:---:|:---:|:---:|
-| ![색칠하기 전 호찌](docs/assets/studio/15-line.webp) | ![청록색 장화를 신은 호찌](docs/assets/studio/boots-2bb5a9.webp) | ![보라색 장화를 신은 호찌](docs/assets/studio/boots-7762db.webp) |
+| ![장화를 따라 쓰는 화면](docs/assets/parents/write-boots.webp) | ![줄무늬를 따라 가늘게 칠한 주황색 선](docs/assets/parents/nib.webp) | ![보라색 장화를 신은 호찌](docs/assets/studio/boots-7762db.webp) |
 
-쓱쓱 그림책에서는 ‘장화’를 한 획씩 따라 쓰고, 꼼꼼 그림책에서는 바로 색칠을 시작합니다. 예시 그림을 꾹 누르면 같은 색 물감이 반짝여요. 붓으로 쓱쓱 칠하거나 한 칸을 톡 채워 보세요. 완성하면 아이가 고른 색 위에 빛과 그림자가 더해져 **내 작품**에 남습니다.
+- **한글 따라 쓰기**　쓱쓱 그림책에서 ‘장화’를 듣고 따라 쓰면 호찌의 색칠판이 열려요. 꼼꼼 그림책에서는 바로 칠할 수 있어요
+- **물감 찾기**　예시 그림에서 호찌의 이마를 꾹 누르면 주황색 물감이 반짝여요
+- **선 안에 칠하기**　펜이 살짝 나가도 색은 선 안에 머물러요. 두 손가락으로 그림을 확대하면 붓끝도 가늘어져요
+- **작은 빈틈 채우기**　거의 다 칠하고 잠시 손을 떼면 모서리에 남은 작은 틈이 채워져요. 지우개로 지운 자리는 그대로 둬요
+- **내 작품에 저장**　아이가 고른 색에 빛과 그림자가 더해져요. 완성한 그림은 태블릿에서 다시 볼 수 있어요
 
-영상은 v2.0.5 앱 화면을 테스트 프로필로 실행해 펜과 터치 입력을 재현한 35초 무음 영상입니다. 움직임이 잘 보이도록 일부 장면의 배율과 속도를 조절했습니다.
+40초 무음 영상은 v2.0.5 앱 화면에서 테스트용 프로필로 펜과 터치 입력을 재현했습니다. 동작이 잘 보이도록 터치 위치를 표시하고 일부 장면의 배율과 속도를 조절했습니다.
 
 ## 공개 범위
 
