@@ -264,7 +264,7 @@ const picker = $('#apkFile');
 const digest = $('#apkDigest').textContent.trim();
 const result = $('#match');
 const manual = t('이 기기에서는 자동 확인을 사용할 수 없어요. 아래 SHA-256 값을 비교해 주세요.', 'Automatic verification is unavailable. Compare the SHA-256 value below.');
-const fail = t('v2.0.6 원본과 다른 파일이에요. 설치하지 마세요.', 'This file differs from the v2.0.6 original. Do not install it.');
+const fail = t('v2.0.7 원본과 다른 파일이에요. 설치하지 마세요.', 'This file differs from the v2.0.7 original. Do not install it.');
 const fileState = (key,msg) => {
   result.dataset.result = key;
   result.textContent = msg;
@@ -276,7 +276,7 @@ if (window.crypto?.subtle && window.File?.prototype.arrayBuffer) {
     const id = ++pickID;
     const file = picker.files[0];
     if (!file) return fileState('none','');
-    if (file.size !== 27862641) return fileState('different',fail);
+    if (file.size !== 29443763) return fileState('different',fail);
     fileState('pending', t('파일을 확인하고 있어요.', 'Checking the file…'));
     try {
       const bytes = await file.arrayBuffer();
@@ -284,7 +284,7 @@ if (window.crypto?.subtle && window.File?.prototype.arrayBuffer) {
       if (id !== pickID) return;
       const hex = Array.from(hash, x => x.toString(16).padStart(2,'0')).join('');
       if (hex !== digest) return fileState('different',fail);
-      fileState('match', t('구름마을 v2.0.6 원본과 일치해요.', 'This matches the original Cloud Village v2.0.6 APK.'));
+      fileState('match', t('구름마을 v2.0.7 원본과 일치해요.', 'This matches the original Cloud Village v2.0.7 APK.'));
     } catch {
       if (id === pickID) fileState('error',manual);
     }

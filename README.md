@@ -12,7 +12,7 @@
 
 **[44초 소개 영상](https://yulepapa.github.io/cloud-village/watch/)**　·　[그림 32장 둘러보기](https://yulepapa.github.io/cloud-village/#pictures)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)
 
-**[무료 APK 받기 · v2.0.6 · 27.9 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.6/CloudVillage-2.0.6.apk)**　·　[설치 전 확인](https://yulepapa.github.io/cloud-village/#install)
+**[무료 APK 받기 · v2.0.7 · 29.4 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.7/CloudVillage-2.0.7.apk)**　·　[설치 전 확인](https://yulepapa.github.io/cloud-village/#install)
 
 제작자가 GitHub에서 직접 배포하는 APK입니다. Google Play에 등록되지 않았습니다.
 
@@ -57,11 +57,11 @@ A4 세로 용지에 실제 크기(100%)로 인쇄하세요. 컬러 예시가 있
 
 ## 갤럭시 탭에 설치하기
 
-**[APK 받기 · 27.9 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.6/CloudVillage-2.0.6.apk)**　·　[설치 전 확인](https://yulepapa.github.io/cloud-village/#install)　·　[출력용 그림책](https://yulepapa.github.io/cloud-village/#paper)
+**[APK 받기 · 29.4 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.7/CloudVillage-2.0.7.apk)**　·　[설치 전 확인](https://yulepapa.github.io/cloud-village/#install)　·　[출력용 그림책](https://yulepapa.github.io/cloud-village/#paper)
 
 이 앱은 제작자가 GitHub에서 직접 배포합니다. Google Play에 등록되어 있지 않으며 Android 개발용 인증서로 서명했습니다. 설치가 망설여지면 [그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)로 먼저 만나 보세요.
 
-1. 보호자가 갤럭시 탭에서 [릴리즈](https://github.com/yulepapa/cloud-village/releases/tag/v2.0.6)의 **CloudVillage-2.0.6.apk** 파일을 받습니다. Android 8.0 이상에서 사용할 수 있습니다.
+1. 보호자가 갤럭시 탭에서 [릴리즈](https://github.com/yulepapa/cloud-village/releases/tag/v2.0.7)의 **CloudVillage-2.0.7.apk** 파일을 받습니다. Android 8.0 이상에서 사용할 수 있습니다.
 2. [설치 파일 확인하기](https://yulepapa.github.io/cloud-village/#install)에서 받은 파일을 선택하세요. 기기 안에서만 비교합니다. 일치해도 앱의 안전성을 보증하지 않습니다.
 3. 파일이 다르거나 설치가 차단되면 중단하세요. Play 프로텍트와 보안 위험 자동 차단은 켜 두세요. [Android 설치 안내](https://support.google.com/android/answer/9457058?hl=ko)
 
@@ -69,6 +69,6 @@ A4 세로 용지에 실제 크기(100%)로 인쇄하세요. 컬러 예시가 있
 
 ## 공개 범위
 
-서명된 **v2.0.6 APK**는 GitHub 릴리즈에서 받을 수 있습니다. v2.0.6 앱 개발 소스는 비공개입니다. 해당 태그의 자동 생성 ZIP과 TAR에는 릴리즈 안내 문서만 담았습니다. 이 저장소에서 공개한 앱 코드는 이전 버전입니다.
+서명된 **v2.0.7 APK**는 GitHub 릴리즈에서 받을 수 있습니다. v2.0.7 앱 개발 소스는 비공개입니다. 해당 태그의 자동 생성 ZIP과 TAR에는 릴리즈 안내 문서만 담았습니다. 이 저장소에서 공개한 앱 코드는 이전 버전입니다.
 
 그림책은 집에서 내려받아 인쇄할 수 있어요. 친구에게도 [구름마을 소개 페이지](https://yulepapa.github.io/cloud-village/)를 편하게 보내 주세요. [그림과 영상 이용 안내](MEDIA.md)

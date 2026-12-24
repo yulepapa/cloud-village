@@ -2,9 +2,9 @@
 
 [한국어](MEDIA.md) · [Project home](README.en.md)
 
-The [MIT license](LICENSE) covers the earlier code published in this repository. The v2.0.6 development source is private.
+The [MIT license](LICENSE) covers the earlier code published in this repository. The v2.0.7 development source is private.
 
-The v2.0.6 tracing sheets use [NanumSquareRound ExtraBold](https://hangeul.naver.com/fonts/search?f=nanum), © 2017 NAVER Corporation, designed by Sandoll Communications Inc. See the [NAVER font license](https://help.naver.com/service/11029/contents/18088?lang=ko&osType=PC).
+The v2.0.7 tracing sheets use [NanumSquareRound ExtraBold](https://hangeul.naver.com/fonts/search?f=nanum), © 2017 NAVER Corporation, designed by Sandoll Communications Inc. See the [NAVER font license](https://help.naver.com/service/11029/contents/18088?lang=ko&osType=PC).
 
 ## For families
 
@@ -25,4 +25,10 @@ For your own app, use artwork and audio you created or have permission to use. U
 
 ## Production notes
 
-The characters and illustrations were created with OpenAI image generation tools using the project's twelve zodiac animal designs. The reference scenes supply the color regions and outlines. Selected curves have individual corrections. The cover features Jjonga, Moru and Hojji. The finished pictures use lighting and texture on a two-dimensional surface. All three tunes and both effects were synthesized for this project. The walkthrough shows the web app in a temporary browser profile. No children's work or input was used.
+The characters and illustrations were created with OpenAI image generation tools using the project's twelve zodiac animal designs. The reference scenes supply the color regions and outlines. Selected curves have individual corrections. The cover features Jjonga, Moru and Hojji. The finished pictures use lighting and texture on a two-dimensional surface. The film shows the app running with a temporary profile. No children's work or input was used.
+
+### A Walk Above the Clouds
+
+We used ChatGPT to create the 100-second theme and the two completion sounds for the first Cloud Village app. The first book ends with a xylophone. The second ends with a harp and bells. The v2.0.7 app and both language editions of the film use these three recordings.
+
+The other three pieces are still available in the app’s sound settings.
