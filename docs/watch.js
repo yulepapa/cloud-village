@@ -12,6 +12,30 @@ const elapsed = $('#elapsed');
 const expand = $('#expandFilm');
 const exitFilm = $('#exitFilm');
 let hideTimer;
+const audioButton = $('#audioButton');
+const enableSound = $('#enableSound');
+function reflectSound() {
+  const silent = movie.muted || movie.volume === 0;
+  audioButton.classList.toggle('off', silent);
+  audioButton.setAttribute('aria-label', silent ? t('소리 켜기','Unmute') : t('소리 끄기','Mute'));
+  if (!silent) enableSound.hidden = true;
+}
+function toggleSound() {
+  if (movie.volume === 0) {
+    movie.volume = 1;
+    movie.muted = false;
+  } else movie.muted = !movie.muted;
+  reflectSound();
+  revealControls();
+}
+audioButton.onclick = toggleSound;
+enableSound.onclick = () => {
+  enableSound.hidden = true;
+  if (movie.muted || movie.volume === 0) toggleSound();
+  if (movie.paused) playFilm();
+};
+movie.addEventListener('volumechange', reflectSound);
+reflectSound();
 const clock = s => Math.floor(s/60) + ':' + String(Math.floor(s)%60).padStart(2,'0');
 function showTime() {
   const duration = Number.isFinite(movie.duration) ? movie.duration : Number(position.max);
@@ -43,13 +67,24 @@ function statusBar() {
     theater.classList.add('quiet');
   } else revealControls();
 }
-async function playFilm() {
+async function playFilm(initial = false) {
   if (movie.ended || movie.currentTime >= movie.duration - .05) movie.currentTime = 0;
   start.hidden = true;
   try {
     await movie.play();
-  } catch {
-    // Playback can require a second tap when opened from a shared link.
+  } catch (error) {
+    // A direct visit may lack a user gesture. Keep playback available
+    // without sound, with one tap to restore the existing audio track.
+    if (initial === true && error.name === 'NotAllowedError' && !movie.muted) {
+      movie.muted = true;
+      try {
+        await movie.play();
+        enableSound.hidden = false;
+        setTimeout(() => { enableSound.hidden = true; }, 2600);
+      } catch {
+        movie.muted = false;
+      }
+    }
   } finally {
     statusBar();
   }
@@ -65,7 +100,7 @@ movie.addEventListener('error', () => {
   $('#filmError').hidden = false;
   statusBar();
 });
-start.onclick = playFilm;
+start.onclick = () => playFilm();
 movie.onclick = e => {
   if (e.pointerType === 'touch' && !movie.paused) revealControls();
   else toggleFilm();
@@ -79,7 +114,10 @@ position.oninput = () => {
 for (const event of ['pointermove','pointerup','focusin','keydown']) theater.addEventListener(event, revealControls);
 theater.addEventListener('keydown', e => {
   if (e.altKey || e.ctrlKey || e.metaKey || e.target === position) return;
-  if (e.key.toLowerCase() === 'k' || (e.code === 'Space' && !e.target.closest('button'))) {
+  if (e.key.toLowerCase() === 'm') {
+    e.preventDefault();
+    if (!e.repeat) toggleSound();
+  } else if (e.key.toLowerCase() === 'k' || (e.code === 'Space' && !e.target.closest('button'))) {
     e.preventDefault();
     if (!e.repeat) toggleFilm();
   } else if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
@@ -118,4 +156,4 @@ movie.focus({preventScroll:true});
 // A cached film can start before the deferred script receives any media events.
 statusBar();
 if (movie.error) $('#filmError').hidden = false;
-else if (movie.paused && !movie.ended) playFilm();
+else if (movie.paused && !movie.ended) playFilm(true);

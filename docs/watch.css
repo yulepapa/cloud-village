@@ -37,3 +37,7 @@ button{border:0;padding:0;background:transparent;cursor:pointer;touch-action:man
  .start .ico{padding:.75em}
 }
 @media(prefers-reduced-motion:reduce){#exitFilm,.transport{transition:none}}
+#audioButton .muted,#audioButton.off .waves{display:none}
+#audioButton.off .muted{display:block}
+#enableSound{position:absolute;top:max(12px,env(safe-area-inset-top));left:max(12px,env(safe-area-inset-left));border-radius:24px;padding:0 17px;height:44px;color:white;background:#13121be8;font:600 15px system-ui,sans-serif}
+@media(max-width:355px){.transport{gap:2px}.transport button{width:40px}.transport span{font-size:11px}}

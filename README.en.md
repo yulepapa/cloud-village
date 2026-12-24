@@ -12,7 +12,7 @@ A free Korean-language app for Galaxy Tab in landscape. Once installed it works 
 
 **[40-second film](https://yulepapa.github.io/cloud-village/en/watch/)**　·　[All 32 pictures](https://yulepapa.github.io/cloud-village/en/#pictures)　·　[Printable PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)
 
-**[Get the free APK · v2.0.5 · 27.2 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.5/CloudVillage-2.0.5.apk)**　·　[Before installing](https://yulepapa.github.io/cloud-village/en/#install)
+**[Get the free APK · v2.0.6 · 27.9 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.6/CloudVillage-2.0.6.apk)**　·　[Before installing](https://yulepapa.github.io/cloud-village/en/#install)
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
@@ -28,7 +28,9 @@ The creator distributes this APK directly on GitHub. It is not listed on Google 
 
 **One little spot left on the sole?** A short pause when the picture is nearly done lets the app fill tiny gaps. Highlights and shadows bring out the colors your child chose. The picture is saved in **My Art** on the tablet.
 
-The silent 40-second film and word previews show the upcoming tracing update with smoother stroke joins. The download is still v2.0.5. The film uses a test profile and simulated pen and touch input. Touch markers, close-ups and changes in playback speed help show each action.
+Watch the strokes of 장화 meet and the picture come to life in 40 seconds. The music and sound effects come from the app. If playback starts muted, tap the film and turn on the speaker.
+
+The film uses a test profile with simulated pen and touch input. Close-ups and changes in playback speed help show small gestures.
 
 ## A day for crayons
 
@@ -47,11 +49,11 @@ Print on A4 paper in portrait at actual size (100%). Select **pages 3–34** for
 
 ## Install on Galaxy Tab
 
-**[Get the APK · 27.2 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.5/CloudVillage-2.0.5.apk)**　·　[Before installing](https://yulepapa.github.io/cloud-village/en/#install)　·　[Printable book](https://yulepapa.github.io/cloud-village/en/#paper)
+**[Get the APK · 27.9 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.6/CloudVillage-2.0.6.apk)**　·　[Before installing](https://yulepapa.github.io/cloud-village/en/#install)　·　[Printable book](https://yulepapa.github.io/cloud-village/en/#paper)
 
 The creator distributes this app directly on GitHub. It is not listed on Google Play and uses an Android debug signing certificate. Prefer to start on paper? Open the [printable PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf).
 
-1. An adult should download **CloudVillage-2.0.5.apk** from the [release](https://github.com/yulepapa/cloud-village/releases/tag/v2.0.5) on a Galaxy Tab running Android 8.0 or later.
+1. An adult should download **CloudVillage-2.0.6.apk** from the [release](https://github.com/yulepapa/cloud-village/releases/tag/v2.0.6) on a Galaxy Tab running Android 8.0 or later.
 2. Use the [file check](https://yulepapa.github.io/cloud-village/en/#install) to compare the download on your device. A match confirms file identity only. It cannot guarantee safety.
 3. Stop if the file differs or installation is blocked. Keep Play Protect and Auto Blocker on. See [Android installation guidance](https://support.google.com/android/answer/9457058?hl=en).
 
@@ -59,6 +61,6 @@ This version requests no internet, camera or microphone permissions. [Storage an
 
 ## What’s public
 
-The signed **v2.0.5 APK** is available on GitHub Releases. The v2.0.5 development source is private. The automatic ZIP and TAR archives for this tag contain only a release guide. Earlier code in this repository belongs to a previous version.
+The signed **v2.0.6 APK** is available on GitHub Releases. The v2.0.6 development source is private. The automatic ZIP and TAR archives for this tag contain only a release guide. Earlier code in this repository belongs to a previous version.
 
 Families can download and print the book at home. To invite another family, share the [introduction](https://yulepapa.github.io/cloud-village/en/). See the [media terms](MEDIA.en.md).

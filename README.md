@@ -12,7 +12,7 @@
 
 **[40초 소개 영상](https://yulepapa.github.io/cloud-village/watch/)**　·　[그림 32장 둘러보기](https://yulepapa.github.io/cloud-village/#pictures)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)
 
-**[무료 APK 받기 · v2.0.5 · 27.2 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.5/CloudVillage-2.0.5.apk)**　·　[설치 전 확인](https://yulepapa.github.io/cloud-village/#install)
+**[무료 APK 받기 · v2.0.6 · 27.9 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.6/CloudVillage-2.0.6.apk)**　·　[설치 전 확인](https://yulepapa.github.io/cloud-village/#install)
 
 제작자가 GitHub에서 직접 배포하는 APK입니다. Google Play에 등록되지 않았습니다.
 
@@ -28,7 +28,9 @@
 
 **다 칠한 줄 알았는데** 장화 끝에 작은 틈이 남았어요. 거의 다 칠하고 잠시 손을 떼면 이런 틈이 채워져요. 아이가 고른 색에 빛과 그림자가 더해지고 완성한 그림은 **내 작품**에 남아요.
 
-40초 무음 영상과 낱말 미리보기에는 획이 만나는 곳을 다듬은 다음 버전의 한글 쓰기가 담겨 있습니다. 현재 설치 파일은 v2.0.5입니다. 테스트용 프로필로 펜과 터치 입력을 재현했습니다. 동작이 잘 보이도록 터치 위치를 표시하고 일부 장면의 배율과 속도를 조절했습니다.
+40초 영상에서 장화를 한 획씩 쓰는 모습과 그림이 완성되는 순간을 볼 수 있어요. 앱의 ‘별빛 이불’과 효과음을 담았어요. 소리가 나지 않으면 영상을 한 번 누르고 스피커를 켜 주세요.
+
+테스트용 프로필로 펜과 터치 입력을 재현했습니다. 작은 동작을 보여 주기 위해 일부 장면을 확대하거나 천천히 재생합니다.
 
 ## 오늘은 색연필로
 
@@ -47,11 +49,11 @@ A4 세로 용지에 실제 크기(100%)로 인쇄하세요. 컬러 예시가 있
 
 ## 갤럭시 탭에 설치하기
 
-**[APK 받기 · 27.2 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.5/CloudVillage-2.0.5.apk)**　·　[설치 전 확인](https://yulepapa.github.io/cloud-village/#install)　·　[출력용 그림책](https://yulepapa.github.io/cloud-village/#paper)
+**[APK 받기 · 27.9 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.6/CloudVillage-2.0.6.apk)**　·　[설치 전 확인](https://yulepapa.github.io/cloud-village/#install)　·　[출력용 그림책](https://yulepapa.github.io/cloud-village/#paper)
 
 이 앱은 제작자가 GitHub에서 직접 배포합니다. Google Play에 등록되어 있지 않으며 Android 개발용 인증서로 서명했습니다. 설치가 망설여지면 [그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)로 먼저 만나 보세요.
 
-1. 보호자가 갤럭시 탭에서 [릴리즈](https://github.com/yulepapa/cloud-village/releases/tag/v2.0.5)의 **CloudVillage-2.0.5.apk** 파일을 받습니다. Android 8.0 이상에서 사용할 수 있습니다.
+1. 보호자가 갤럭시 탭에서 [릴리즈](https://github.com/yulepapa/cloud-village/releases/tag/v2.0.6)의 **CloudVillage-2.0.6.apk** 파일을 받습니다. Android 8.0 이상에서 사용할 수 있습니다.
 2. [설치 파일 확인하기](https://yulepapa.github.io/cloud-village/#install)에서 받은 파일을 선택하세요. 기기 안에서만 비교합니다. 일치해도 앱의 안전성을 보증하지 않습니다.
 3. 파일이 다르거나 설치가 차단되면 중단하세요. Play 프로텍트와 보안 위험 자동 차단은 켜 두세요. [Android 설치 안내](https://support.google.com/android/answer/9457058?hl=ko)
 
@@ -59,6 +61,6 @@ A4 세로 용지에 실제 크기(100%)로 인쇄하세요. 컬러 예시가 있
 
 ## 공개 범위
 
-서명된 **v2.0.5 APK**는 GitHub 릴리즈에서 받을 수 있습니다. v2.0.5 앱 개발 소스는 비공개입니다. 해당 태그의 자동 생성 ZIP과 TAR에는 릴리즈 안내 문서만 담았습니다. 이 저장소에서 공개한 앱 코드는 이전 버전입니다.
+서명된 **v2.0.6 APK**는 GitHub 릴리즈에서 받을 수 있습니다. v2.0.6 앱 개발 소스는 비공개입니다. 해당 태그의 자동 생성 ZIP과 TAR에는 릴리즈 안내 문서만 담았습니다. 이 저장소에서 공개한 앱 코드는 이전 버전입니다.
 
 그림책은 가정에서 내려받아 인쇄할 수 있습니다. 다른 가족에게는 [소개 페이지](https://yulepapa.github.io/cloud-village/)를 공유해 주세요. [그림과 영상 이용 안내](MEDIA.md)
