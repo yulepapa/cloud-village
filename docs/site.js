@@ -28,6 +28,7 @@ syncLink();
 
 const reveal = $('#reveal');
 const lit = $('#lit');
+const flat = $('#flat');
 const galleryPath = new URL('.', lit.src);
 const hero = $('.compare');
 function split() {
@@ -62,15 +63,18 @@ for (const color of all('.paint')) {
   color.onclick = async () => {
     const id = ++selected;
     const img = new Image();
+    const plain = new Image();
+    plain.src = new URL('../parents/flat-' + color.dataset.hue + '.webp', galleryPath);
     img.src = new URL('boots-' + color.dataset.hue + '.webp', galleryPath);
-    try { await img.decode(); }
+    try { await Promise.all([img.decode(), plain.decode()]); }
     catch {
-      if (!img.naturalWidth) {
+      if (!img.naturalWidth || !plain.naturalWidth) {
         $('#announce').textContent = t('그림을 불러오지 못했어요. 다시 눌러 주세요.', 'Please try that color again.');
         return;
       }
     }
     if (id !== selected) return;
+    flat.src = plain.src;
     lit.src = img.src;
     finishColor();
     const label = color.getAttribute('aria-label');
@@ -179,6 +183,7 @@ document.addEventListener('fullscreenchange', () => {
 });
 function openTour(from) {
   if (theater.open) return;
+  stopWriting();
   opener = from;
   nav(false);
   theater.showModal();
@@ -219,20 +224,72 @@ function readFilmLink() {
   else if (theater.open) closeTour();
 }
 window.addEventListener('hashchange', readFilmLink);
-readFilmLink();
 
 // Keep the paper in the same place as the word changes.
 const samples = all('[data-sample]');
 const words = all('[data-word]');
+const tracingPreview = $('#tracingPreview');
+const traceStatus = $('#traceStatus');
+let previewToken = 0;
+function wordAction(word, playing) {
+  word.classList.toggle('playing', playing);
+  word.setAttribute('aria-label', word.textContent + (playing ? t(' 일시 정지', ' pause preview') : t(' 따라 쓰기 재생', ' play tracing preview')));
+}
+function stopWriting() {
+  previewToken++;
+  tracingPreview.pause();
+  words.forEach(word => wordAction(word, false));
+}
 for (const word of words) {
-  word.onclick = () => {
+  word.onclick = async () => {
+    const same = tracingPreview.dataset.activeWord === word.dataset.word;
+    if (same && !tracingPreview.paused) {
+      stopWriting();
+      return;
+    }
+    stopWriting();
+    const token = previewToken;
     for (const other of words) press(other, other === word);
     for (const image of samples) {
       image.hidden = image.dataset.sample !== word.dataset.word;
       if (!image.hidden) image.loading = 'eager';
     }
+    if (!same || tracingPreview.error) {
+      tracingPreview.hidden = true;
+      tracingPreview.dataset.activeWord = word.dataset.word;
+      tracingPreview.src = new URL('../parents/trace-' + word.dataset.word + '.mp4', galleryPath);
+    }
+    if (tracingPreview.ended) tracingPreview.currentTime = 0;
+    traceStatus.textContent = '';
+    try {
+      tracingPreview.muted = true;
+      await tracingPreview.play();
+      if (token !== previewToken) return;
+      tracingPreview.hidden = false;
+      wordAction(word, true);
+      traceStatus.textContent = word.textContent + t(' 따라 쓰는 중', ' tracing');
+    } catch {
+      if (token !== previewToken) return;
+      tracingPreview.hidden = true;
+      traceStatus.textContent = t('미리보기를 재생할 수 없어 쓰기 화면을 보여 드려요', 'Showing a still because the preview could not play');
+    }
   };
 }
+tracingPreview.addEventListener('ended', () => {
+  if (!tracingPreview.ended) return;
+  stopWriting();
+  traceStatus.textContent = t('따라 쓰기를 마치고 색칠판이 열렸어요', 'The word is complete and its coloring page opens');
+});
+tracingPreview.addEventListener('error', () => {
+  if (!tracingPreview.error) return;
+  stopWriting();
+  tracingPreview.hidden = true;
+  traceStatus.textContent = t('미리보기를 재생할 수 없어 쓰기 화면을 보여 드려요', 'Showing the still tracing preview');
+});
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) stopWriting();
+});
+
 const tiles = all('.picture');
 const books = all('[data-book-filter]');
 const count = 8;
@@ -283,6 +340,7 @@ tiles.forEach((button,i) => {
     if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || !detail.showModal) return;
     e.preventDefault();
     movie.pause();
+    stopWriting();
     lid = i;
     mode='lit';
     paintPicture();
@@ -388,3 +446,5 @@ if (navigator.clipboard?.writeText) {
 } else {
   guide.hidden = false;
 }
+
+readFilmLink();
