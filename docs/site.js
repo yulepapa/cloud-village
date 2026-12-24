@@ -1,94 +1,209 @@
 'use strict';
-const one = selector => document.querySelector(selector);
-const all = selector => Array.from(document.querySelectorAll(selector));
+const $ = query => document.querySelector(query);
+const all = query => Array.from(document.querySelectorAll(query));
 const en = document.documentElement.lang === 'en';
-const compare = one('.compare');
-const input = one('#reveal');
-function reveal() {
-  compare.style.setProperty('--reveal', input.value + '%');
-  input.setAttribute('aria-valuetext', en ? 'Paint ' + input.value + '%' : '색칠 ' + input.value + '%');
+const t = (ko, english) => en ? english : ko;
+const press = (button, state) => button.setAttribute('aria-pressed', String(state));
+const locale = $('#language');
+const mast = $('.mast');
+function nav(open) {
+  mast.classList.toggle('open', open);
+  $('.menu').setAttribute('aria-expanded', String(open));
 }
-input.addEventListener('input', reveal);
-reveal();
-let request = 0;
-for (const paint of all('[data-color]')) {
-  paint.addEventListener('click', async () => {
-    const now = ++request;
-    const next = ['paint', 'light'].map(stage => {
-      const img = new Image();
-      img.src = new URL('strawberry-' + paint.dataset.color + '-' + stage + '.webp', one('#lit').src).href;
-      return img;
-    });
-    try {
-      await Promise.all(next.map(img => img.decode()));
-    } catch {
-      if (!next.every(img => img.naturalWidth)) return;
+$('.menu').onclick = () => nav(!mast.classList.contains('open'));
+document.addEventListener('click', e => {
+  if (!e.target.closest('.menu')) nav(false);
+});
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape' && mast.classList.contains('open')) {
+    nav(false);
+    $('.menu').focus();
+  }
+});
+function syncLink() {
+  locale.hash = location.hash;
+}
+window.addEventListener('hashchange', syncLink);
+syncLink();
+
+const reveal = $('#reveal');
+const lit = $('#lit');
+const galleryPath = new URL('.', lit.src);
+const hero = $('.compare');
+function split() {
+  const x = Number(reveal.value);
+  hero.style.setProperty('--line', x + '%');
+  hero.style.setProperty('--crop', (x - 2.5) / .95 + '%');
+  reveal.setAttribute('aria-valuetext', t('완성 그림 ', 'Finished picture ') + (100-x) + '%');
+}
+reveal.oninput = split;
+split();
+let selected = 0;
+for (const color of all('.paint')) {
+  color.onclick = async () => {
+    const id = ++selected;
+    const img = new Image();
+    img.src = new URL('boots-' + color.dataset.hue + '.webp', galleryPath);
+    try { await img.decode(); }
+    catch {
+      if (!img.naturalWidth) {
+        $('#announce').textContent = t('그림을 불러오지 못했어요. 다시 눌러 주세요.', 'Please try that color again.');
+        return;
+      }
     }
-    if (now !== request) return;
-    one('#flat').src = next[0].src;
-    one('#lit').src = next[1].src;
-    for (const item of all('[data-color]')) item.setAttribute('aria-pressed', String(item === paint));
-    one('#lit').alt = en ? 'Kongsil with a strawberry in ' + paint.getAttribute('aria-label') :
-      '콩실이가 안고 있는 딸기, 선택한 물감은 ' + paint.getAttribute('aria-label');
-  });
+    if (id !== selected) return;
+    if (Number(reveal.value)>38) {
+      reveal.value = 17;
+      split();
+    }
+    lit.src = img.src;
+    const label = color.getAttribute('aria-label');
+    lit.alt = t('호찌의 장화 색은 ' + label, 'Hojji’s boots in ' + label.toLowerCase());
+    $('#announce').textContent = lit.alt;
+    all('.paint').forEach(b => press(b, b === color));
+  };
 }
 
-const player = one('.player video');
-const cover = one('.playcover');
-function play(time) {
-  if (Number.isFinite(time)) {
-    const seek = () => { player.currentTime = time; };
-    if (player.readyState) seek();
-    else player.addEventListener('loadedmetadata', seek, {once: true});
-  }
-  cover.hidden = true;
-  player.controls = true;
-  player.play().catch(() => { player.controls = true; });
-}
-player.addEventListener('play', () => { cover.hidden = true; });
-cover.addEventListener('click', () => play());
-one('[data-watch]').addEventListener('click', () => play(0));
+const movie = $('#movie');
+const start = $('.start');
 const chapters = all('[data-seek]');
-for (const chapter of chapters) {
-  chapter.addEventListener('click', () => play(Number(chapter.dataset.seek)));
-}
-player.addEventListener('timeupdate', () => {
-  const current = chapters.filter(el => +el.dataset.seek <= player.currentTime).pop();
-  for (const item of chapters) item.setAttribute('aria-current', String(item === current));
-});
-player.addEventListener('ended', () => { cover.hidden = false; player.controls = false; });
-const cards = all('.picture');
-const more = one('.expand');
-let mode = 'all';
-let expanded = false;
-function list() {
-  const matching = cards.filter(el => mode === 'all' || el.dataset.book === mode);
-  for (const item of cards) {
-    const index = matching.indexOf(item);
-    item.hidden = index < 0 || (!expanded && index >= 8);
+let seekTo = null;
+function cue() {
+  if (seekTo !== null && movie.readyState > 0) {
+    movie.currentTime = seekTo;
+    seekTo = null;
   }
-  for (const button of all('[data-filter]')) button.setAttribute('aria-pressed', String(button.dataset.filter === mode));
-  more.setAttribute('aria-expanded', String(expanded));
-  more.querySelector('span').textContent = expanded ? (en ? 'Show fewer' : '접어 보기') :
-    en ? 'See all ' + matching.length + ' pictures' : '그림 ' + matching.length + '장 모두 보기';
 }
-for (const button of all('[data-filter]')) {
-  button.addEventListener('click', () => { mode = button.dataset.filter; expanded = false; list(); });
+function play(time) {
+  start.hidden = true;
+  movie.controls = true;
+  seekTo = time;
+  cue();
+  movie.play().catch(() => {
+    if (movie.paused && !movie.error) start.hidden = false;
+  });
 }
-more.addEventListener('click', () => {
-  expanded = !expanded;
-  list();
-  if (!expanded) one('#pictures').scrollIntoView();
-  else if (more.matches(':focus-visible')) cards.filter(c => !c.hidden)[8].focus();
+function highlight() {
+  const time = movie.currentTime;
+  chapters.forEach((b, i) => {
+    const end = i + 1 < chapters.length ? Number(chapters[i+1].dataset.seek) : 45.6;
+    if (time >= Number(b.dataset.seek) && time < end) b.setAttribute('aria-current', 'true');
+    else b.removeAttribute('aria-current');
+  });
+}
+movie.addEventListener('loadedmetadata', cue);
+movie.addEventListener('play', () => { start.hidden = true; });
+movie.addEventListener('timeupdate', highlight);
+movie.addEventListener('ended', () => { start.hidden = false; movie.controls = false; });
+movie.addEventListener('error', () => { start.hidden = true; movie.controls = true; });
+movie.controls = false;
+start.onclick = () => play(0);
+$('[data-watch]').onclick = () => play(0);
+for (const b of chapters) {
+  b.onclick = () => {
+    play(Number(b.dataset.seek) + .32);
+    const rect = movie.getBoundingClientRect();
+    if (rect.top < 0 || rect.bottom > innerHeight) movie.scrollIntoView({block:'center'});
+  };
+}
+
+const tiles = all('.picture');
+const books = all('[data-book-filter]');
+const count = 8;
+let page = 0;
+function showPage(index) {
+  const total = Math.ceil(tiles.length/count);
+  page = (index+total)%total;
+  const detailed = page>=2;
+  books.forEach((b,i)=>press(b,i===Number(detailed)));
+  tiles.forEach((card,i) => {card.hidden = Math.floor(i/count)!==page;});
+  $('#bookLabel').textContent = detailed ? t('작은 부분까지 · 11~17칸','More detail · 11–17 shapes') :
+    t('큰 칸부터 · 2~7칸','Start big · 2–7 shapes');
+  $('#pager').textContent = (page*count+1)+'–'+((page+1)*count)+' / '+tiles.length;
+  $('#count').textContent = (page+1)+' / '+total;
+}
+books.forEach((button,i) => {
+  button.onclick = () => showPage(i*2);
 });
-list();
-const lang = one('#language');
-function syncLanguageLink() {
-  const url = new URL(lang.href);
-  url.hash = location.hash;
-  lang.href = url.href;
+all('[data-step]').forEach(button => {
+  button.onclick = () => {
+    showPage(page+Number(button.dataset.step));
+    if ($('.filters').getBoundingClientRect().top<0) $('.filters').scrollIntoView({block:'start'});
+  };
+});
+const detail = $('#detail');
+const art = $('#large');
+const stages = all('[data-art]');
+let lid = 0;
+let mode = 'lit';
+function paintPicture() {
+  const item = tiles[lid];
+  const n = item.dataset.n;
+  const title = item.querySelector('span').textContent;
+  const isSimple = item.dataset.book === 'a';
+  $('#code').textContent = books[isSimple ? 0 : 1].textContent + ' · ' + item.querySelector('small').textContent;
+  $('#detailTitle').textContent = title;
+  $('#question').textContent = item.dataset.question;
+  $('#which').textContent = Number(n)+' / '+tiles.length;
+  const sheet = $('#sheetSave');
+  sheet.href = new URL('../sheets/'+n+'.pdf', galleryPath);
+  sheet.download = 'Cloud-Village-'+n+'.pdf';
+  art.alt = title+' · '+stages.find(b=>b.dataset.art===mode).textContent;
+  art.src = new URL(n+'-'+mode+'.webp', galleryPath);
+  stages.forEach(b=>press(b,mode===b.dataset.art));
 }
-window.addEventListener('hashchange', syncLanguageLink);
-syncLanguageLink();
-player.controls = false;
-document.body.classList.add('ready');
+tiles.forEach((button,i) => {
+  button.addEventListener('click',e=>{
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || !detail.showModal) return;
+    e.preventDefault();
+    movie.pause();
+    lid = i;
+    mode='lit';
+    paintPicture();
+    detail.showModal();
+    detail.scrollTop = 0;
+  });
+});
+stages.forEach(button => {
+  button.onclick=()=>{mode=button.dataset.art;paintPicture();};
+});
+function step(by) {
+  lid = (lid+by+tiles.length)%tiles.length;
+  paintPicture();
+}
+$('#prevArt').onclick = () => step(-1);
+$('#nextArt').onclick = () => step(1);
+detail.addEventListener('keydown',e=>{
+  if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+    e.preventDefault();
+    step(e.key === 'ArrowLeft' ? -1 : 1);
+  }
+});
+detail.addEventListener('click',e=>{
+  if (e.target !== detail) return;
+  const r = detail.getBoundingClientRect();
+  if (e.clientX < r.left || e.clientY < r.top || e.clientX > r.right || e.clientY > r.bottom) detail.close();
+});
+detail.addEventListener('close',()=>{
+  if (Math.floor(lid/count) !== page) {
+    showPage(Math.floor(lid/count));
+    tiles[lid].focus({preventScroll:true});
+  }
+});
+function swipe(el, action) {
+  let point;
+  el.addEventListener('touchstart',e=>{
+    point = e.touches.length===1 ? e.touches[0] : null;
+  },{passive:true});
+  el.addEventListener('touchend',e=>{
+    if (!point || e.touches.length) return;
+    const dx = e.changedTouches[0].clientX-point.clientX;
+    const dy = e.changedTouches[0].clientY-point.clientY;
+    point = null;
+    if (Math.abs(dx)>55 && Math.abs(dx)>2*Math.abs(dy)) action(dx>0?-1:1);
+  },{passive:true});
+}
+swipe($('.zoomArt'), step);
+swipe($('.tiles'), n=>showPage(page+n));
+showPage(0);
+document.documentElement.classList.add('enhanced');

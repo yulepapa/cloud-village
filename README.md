@@ -1,59 +1,42 @@
-[English](README.en.md) · [소개 페이지](https://yulepapa.github.io/cloud-village/) · [44초 영상](https://yulepapa.github.io/cloud-village/#film) · [그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village.pdf)
+[English](README.en.md)　·　[구름마을 소개](https://yulepapa.github.io/cloud-village/)　·　[50초 영상](https://yulepapa.github.io/cloud-village/#film)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)
 
-[![구름마을. 딸기가 꼭 빨개야 할까요? 크리스마스 선물 상자를 열어 보는 열두 띠 친구들](docs/assets/share-ko.jpg)](https://yulepapa.github.io/cloud-village/)
+[![보라색 장화를 신고 물웅덩이에 뛰어든 호찌. 내가 고른 색으로 쏙, 살아나요.](docs/assets/share-ko.jpg)](https://yulepapa.github.io/cloud-village/)
 
 # 구름마을
 
-“보라색 딸기는 무슨 맛일까?”
+**“장화는 꼭 노란색일까?”**
 
-그림을 다 칠하고 나서 아이에게 건넬 수 있는 질문입니다. 같은 한 장도 오늘은 포도 맛, 내일은 밤하늘 맛이 될 수 있겠죠. 구름마을은 한글 낱말을 따라 쓰고, 열두 띠 친구들을 좋아하는 색으로 칠하는 무료 그림책입니다. 5~9세 어린이와 곁에서 함께 그리는 어른을 위해 만들었습니다.
+아이가 보라색을 고르면 호찌가 보라색 장화를 신어요. 구름마을은 5~9세 어린이가 한글 낱말을 따라 쓰고 열두 띠 친구들을 색칠하는 **갤럭시 탭용 안드로이드 앱**입니다. 가로로 놓은 화면에서 S펜과 손가락으로 그리기 좋게 만들었습니다.
 
-**[딸기부터 칠해 보기](https://yulepapa.github.io/cloud-village/play/?story=4)**　·　[다른 그림 고르기](https://yulepapa.github.io/cloud-village/#pictures)　·　[오프라인으로 받기](https://github.com/yulepapa/cloud-village/releases/download/v2.0.1/cloud-village-offline.zip)
+[장화 색 바꿔 보기](https://yulepapa.github.io/cloud-village/#try)　·　[그림 32장 둘러보기](https://yulepapa.github.io/cloud-village/#pictures)
 
-## 첫 그림을 함께 그려 보세요
+## 오늘은 색연필로
 
-1. **쓱쓱 그림책**에서 ‘딸기’를 골라 **한글부터**를 눌러 보세요. 시작점을 따라 한 획씩 쓰면 색칠판이 열립니다. **직접 색칠하기**를 누르면 글자 쓰기를 건너뜁니다.
-2. 씨앗을 노랗게 칠하고 보라색 붓으로 딸기를 가로질러 보세요. 붓이 씨앗 위를 지나가도 노란색이 그대로 남아요.
-3. 마지막 한 칸을 칠하면 고른 색에 빛과 그림자가 더해집니다. **내 작품**에서 다시 열어 보세요.
+앱 없이도 32장 모두 인쇄할 수 있습니다. 한 장만 고른다면 [달팽이와 버섯 우산](https://yulepapa.github.io/cloud-village/assets/sheets/19.pdf)은 어떨까요? “버섯 우산 아래에 누가 더 들어올 수 있을까?” 하고 물어보세요. 아이가 떠올린 친구를 여백에 그려 넣어도 좋아요.
 
-| 보라색 붓으로 칠하는 중 | 마지막 칸까지 채운 뒤 |
-| --- | --- |
-| <img src="docs/assets/strawberry-brush.webp" width="420" alt="콩실이가 안은 딸기 윗부분에 보라색을 칠해도 노란 씨앗은 그대로 남아 있어요"> | <img src="docs/assets/strawberry-7762db-light.webp" width="420" alt="내가 고른 보라색에 명암을 입힌 딸기"> |
+| [구름마을 색칠 그림책](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf) | [달팽이와 버섯 우산 · 21쪽](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf#page=21) |
+|:---:|:---:|
+| [![구름마을 색칠 그림책 표지](docs/assets/paper-ko-1.jpg)](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf) | [![컬러 예시와 이야기 질문, 색칠할 그림, 색을 기록하는 칸](docs/assets/paper-ko-21.jpg)](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf#page=21) |
 
-쫑아의 옷을 파랗게 칠하고, 모루의 자동차 수리소에서 물감을 왼쪽으로 옮겨 보세요. 마지막엔 호찌의 빨간 망토가 파랗게 바뀝니다. 44초 동안 실제 앱에서 해 본 놀이를 자막으로 담았습니다.
+- **[한국어 그림책 36쪽](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)** · [English edition](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf) — 차례에서 제목을 누르면 해당 그림으로 이동합니다. 모든 그림에 컬러 예시와 질문이 있고, 쓱쓱 16장에는 한글을 따라 쓰는 칸도 있습니다.
+- **[흑백 도안 32장](https://yulepapa.github.io/cloud-village/assets/cloud-village-sheets.pdf)** — 컬러 예시를 빼고 그림을 크게 담았습니다. 한 장씩 받으려면 [그림 둘러보기](https://yulepapa.github.io/cloud-village/#pictures)에서 그림을 고른 뒤 **이 그림만 PDF로 받기**를 누르세요.
 
-[소개 영상과 장면별 설명](https://yulepapa.github.io/cloud-village/#film) · [한글 영상 MP4](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.mp4) · [English MP4](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.mp4)
+A4 세로 용지에 실제 크기(100%)로 인쇄하세요. 컬러 예시가 있는 활동지만 뽑을 때는 그림책 **3~34쪽**을 선택합니다. 프린터 미리보기에서 가장자리가 잘리면 용지에 맞춤을 선택하세요.
 
-## 아이가 고르는 두 권의 그림책
+## 앱에서 그리는 모습
 
-| 그림책 | 들어 있는 그림 | 함께 해 볼 놀이 |
-| --- | --- | --- |
-| 쓱쓱 16장 | 16개 낱말과 그림마다 큰 칸 8~13개 | [소방차](https://yulepapa.github.io/cloud-village/play/?story=5)를 한 획씩 쓰고 우리 동네 소방차를 칠해요. |
-| 꼼꼼 16장 | 한 장에 작은 칸 44~56개 | [달팽이와 버섯 우산](https://yulepapa.github.io/cloud-village/play/?story=19)을 열고 누가 누구에게 우산을 씌워 주는지 이야기해요. |
+[한국어 영상](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.mp4?v=204)　·　[English video](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.mp4?v=204)　·　[장면을 골라 보기](https://yulepapa.github.io/cloud-village/#film)
 
-[32장짜리 A4 그림책](https://yulepapa.github.io/cloud-village/assets/cloud-village.pdf)에는 한글과 영어 제목, 작은 컬러 예시가 함께 있습니다. 흑백 도안은 확대해도 또렷하게 인쇄되는 벡터 선으로 그렸습니다. 한 장을 두 번 인쇄해 서로 다른 맛의 딸기를 그려 보세요.
+| 색칠하기 전 | 청록색 장화 | 보라색 장화 |
+|:---:|:---:|:---:|
+| ![색칠하기 전 호찌](docs/assets/studio/15-line.webp) | ![청록색 장화를 신은 호찌](docs/assets/studio/boots-2bb5a9.webp) | ![보라색 장화를 신은 호찌](docs/assets/studio/boots-7762db.webp) |
 
-## 기기와 작품 보관
+쓱쓱 그림책에서는 ‘장화’를 한 획씩 따라 쓰고, 꼼꼼 그림책에서는 바로 색칠을 시작합니다. 예시 그림을 꾹 누르면 같은 색 물감이 반짝여요. 붓으로 쓱쓱 칠하거나 한 칸을 톡 채워 보세요. 완성하면 아이가 고른 색 위에 빛과 그림자가 더해져 **내 작품**에 남습니다.
 
-- 가로로 놓은 태블릿이나 컴퓨터에서 시작하세요. 손가락과 마우스로 칠할 수 있습니다. 펜과 브라우저가 지원하면 필압을 반영합니다. 예시 그림을 길게 누르면 해당 물감을 찾습니다. 양손 화살표로 물감 위치를 바꿀 수 있습니다.
-- 계정과 광고가 없습니다. [친구를 만들어 시작하기](https://yulepapa.github.io/cloud-village/play/?classic)에서 가족별로 그림을 구분하세요. 친구 선택은 잠금 기능이 아닙니다.
-- 웹 작품은 해당 브라우저에 저장됩니다. 브라우저를 바꾸면 옮겨지지 않습니다. 사이트 데이터를 지우기 전에 소중한 그림은 PNG로 저장하세요. [저장과 개인정보](SECURITY.md)
-- 인터넷 없이 사용하려면 [오프라인 ZIP](https://github.com/yulepapa/cloud-village/releases/download/v2.0.1/cloud-village-offline.zip)을 컴퓨터에 풀고 `index.html`을 여세요. 한국어 읽기에는 기기의 한국어 음성이 필요합니다.
+영상은 v2.0.4 앱 화면을 테스트 프로필로 실행해 펜과 터치 입력을 재현한 50초 무음 영상입니다. 움직임이 잘 보이도록 일부 장면의 배율과 속도를 조절했습니다.
 
-## 직접 실행하고 고치기
+## 공개 범위
 
-Git과 Python 3만 있으면 등록된 그림으로 웹판을 실행할 수 있습니다.
+v2.0.4의 **APK 설치 파일과 앱 소스는 비공개**입니다. 이번에 공개한 자료는 소개 페이지, 한국어·영어 영상, 인쇄용 그림책과 안내 문서입니다. 저장소의 이전 공개 버전과는 구분됩니다.
 
-```sh
-git clone https://github.com/yulepapa/cloud-village.git
-cd cloud-village
-python3 -m http.server 8080 --bind 127.0.0.1 --directory docs
-```
-
-[한국어 소개](http://127.0.0.1:8080/) · [English](http://127.0.0.1:8080/en/) · [바로 색칠](http://127.0.0.1:8080/play/) · [프로필부터 시작](http://127.0.0.1:8080/play/?classic)
-
-[개발과 기여 안내](CONTRIBUTING.md)에 색칠 엔진, 테스트와 Android 빌드 방법을 담았습니다. 고치고 싶은 부분이 보이면 그림 제목과 재현 순서를 알려 주세요. 아이의 이름이나 실제 작품은 공개 이슈에 올리지 말아 주세요.
-
-## 이용 조건
-
-프로그램 코드는 [MIT](LICENSE)로 공개합니다. 캐릭터, 도안, 음원, 영상에는 [콘텐츠 이용 안내](MEDIA.md)가 적용됩니다. 주아체는 [SIL OFL 1.1](docs/play/media/OFL.txt)을 따릅니다. 캐릭터와 원화 제작에 생성형 이미지 도구를 사용했습니다.
+그림책은 가정에서 내려받아 인쇄할 수 있습니다. 다른 가족에게는 [소개 페이지](https://yulepapa.github.io/cloud-village/)를 공유해 주세요. [그림과 영상 이용 안내](MEDIA.md)
