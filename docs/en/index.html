@@ -21,8 +21,8 @@
 <link rel="alternate" hreflang="x-default" href="https://yulepapa.github.io/cloud-village/">
 <link rel="icon" href="../assets/parents/hojji.svg">
 <link rel="preload" href="../assets/parents/title.woff?v=care1" as="font" type="font/woff" crossorigin>
-<link rel="stylesheet" href="../site.css?v=setup207">
-<script defer src="../site.js?v=setup207"></script>
+<link rel="stylesheet" href="../site.css?v=guide207">
+<script defer src="../site.js?v=guide207"></script>
 </head>
 <body id="top">
 <a class="skip" href="#main">Skip to content</a>
@@ -124,7 +124,7 @@
    </article>
  </div>
  <details class="transcript"><summary>Read the film transcript</summary>
-  <p>An orange dot guides each stroke of 장화, the Korean word for rain boots. Left-handed mode puts the paints on the left and the example on the right, where a drawing hand won’t cover it. A long press on the example highlights the matching paint. Color stays in the starting shape even if the pen crosses a line. Pinch to zoom for a finer brush. A short pause near the end fills tiny gaps in the boots. The finished picture appears in My Art.</p><p>Recorded in the Cloud Village 2 app with simulated pen and touch input. Touch markers and changes in scale and speed make small movements easier to see. The soundtrack pairs A Walk Above the Clouds with the xylophone and harp and bell sounds from the two books.</p>
+  <p>Color fills the words “One word” and “One color.” An orange dot guides each stroke of 장화, the Korean word for rain boots. Left-handed mode puts the paints on the left and the example on the right, where a drawing hand won’t cover it. A long press on the example highlights the matching paint. Color stays in the starting shape even if the pen crosses a line. Pinch to zoom for a finer brush. A short pause near the end fills tiny gaps in the boots. The finished picture appears in My Art. The film closes with all 32 pictures together.</p><p>Recorded in the Cloud Village 2 app with simulated pen and touch input. Touch markers and changes in scale and speed make small movements easier to see. The soundtrack pairs A Walk Above the Clouds with the xylophone and harp and bell sounds from the two books.</p>
  </details>
 </section>
 <section id="try" class="wrap preview" aria-labelledby="tryTitle">
@@ -278,8 +278,8 @@
    <div class="downloadBlock">
    <span class="kicker">SETUP FOR GROWN-UPS</span>
    <h2 id="app-title">Install on Galaxy Tab</h2>
-   <p class="setupLead">Open this page on your Galaxy Tab to get the installer from the creator’s GitHub page. The app is in Korean.</p>
-   <div class="package">
+   <p class="setupLead">Open this page on your tablet to download the Korean app from the creator’s GitHub release.</p>
+   <div class="package" id="get-app">
     <div class="apkLabel">
      <img loading="lazy" src="../assets/studio/15-mini.webp" alt="" width="78" height="78">
      <div><b>Cloud Village 2</b><span>v2.0.7 · Android&nbsp;8.0+ · 29.4&nbsp;MB</span></div>
@@ -300,6 +300,7 @@
     </details>
    </div>
    </div>
+   <a class="stepShortcut" href="#install-steps">See the six screens ↓</a>
    <div class="handoff">
     <img src="../assets/parents/install-en.svg" loading="lazy" alt="QR code for the Galaxy Tab setup guide" width="123" height="123">
     <div><h3>On a different device?</h3>
@@ -309,21 +310,55 @@
      <a id="guideLink" href="https://yulepapa.github.io/cloud-village/en/#install" hidden>https://yulepapa.github.io/cloud-village/en/#install</a>
     </div>
    </div>
-  </div>
-  <div class="how">
    <div class="proofNote">
     <b><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M9.5 16.5h5"/></svg>Your pictures stay on the tablet</b>
     <p>No account or payment is required. This APK requests no internet, camera or microphone permissions.</p>
     <a href="#paper">Print the book without installing<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></a>
    </div>
-   <ol class="steps">
-    <li><h3>Download the installer</h3>
-     <p>Tap <strong>Download APK</strong>. Once it’s saved, you can <a href="#check-apk">check your APK</a> against the original.</p></li>
-    <li><h3>Open My Files</h3>
-     <p>In <strong>My Files → Downloads</strong> tap <strong class="fileName">CloudVillage-2.0.7.apk</strong>. If your tablet asks for permission, see <a href="#allow-install">which setting to use</a>.</p></li>
-    <li><h3>Open Cloud Village 2</h3>
-     <p>Check that the name reads <strong lang="ko">구름마을 2</strong>. Tap <strong>Install</strong> or <strong>Update</strong> and then <strong>Open</strong>. Pick an animal friend together.</p></li>
-   </ol>
+  </div>
+  <div class="how">
+   <section id="install-steps" aria-labelledby="step-title">
+    <h3 id="step-title">Follow the six screens</h3>
+    <p class="stepNote">Examples from this page and an Android 15 emulator. Your Galaxy Tab may use different names or layouts.</p>
+    <div class="stepControls" role="group" aria-label="Choose an installation step" hidden>
+     <button type="button" aria-label="Previous step"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+     <div class="stepNumbers"></div>
+     <button type="button" aria-label="Next step"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+    </div>
+    <ol class="steps">
+     <li id="install-1">
+      <a class="stepArt" href="#get-app" aria-label="Go to the Download APK button"><img loading="lazy" width="1440" height="762" src="../assets/setup/en-1.png" alt="The purple Download APK button"></a>
+      <h4>1. Download the installer</h4>
+      <p>Tap <a href="#get-app">Download APK</a> on this page. You can <a href="#check-apk">check the file</a> against the original on your tablet.</p>
+     </li>
+     <li id="install-2">
+      <a class="stepArt" href="../assets/setup/en-2.png" target="_blank" rel="noopener" aria-label="CloudVillage-2.0.7.apk in the Downloads folder · View larger image"><img loading="lazy" width="1440" height="762" src="../assets/setup/en-2.png" alt="CloudVillage-2.0.7.apk in the Downloads folder"></a>
+      <h4>2. Open the download</h4>
+      <p>Go to <strong>My Files → Downloads</strong> and tap <strong class="fileName">CloudVillage-2.0.7.apk</strong>. If you see the Install button, <a href="#install-5">skip to step 5</a>.</p>
+     </li>
+     <li id="install-3">
+      <a class="stepArt" href="../assets/setup/en-3.png" target="_blank" rel="noopener" aria-label="Settings in the installation permission prompt · View larger image"><img loading="lazy" width="1440" height="762" src="../assets/setup/en-3.png" alt="Settings in the installation permission prompt"></a>
+      <h4>3. Only if asked for permission</h4>
+      <p>Android may ask because the app comes from outside Google Play. If the file <a href="#check-apk">matches the original</a> and you trust the source, tap <strong>Settings</strong>.</p>
+     </li>
+     <li id="install-4">
+      <a class="stepArt" href="../assets/setup/en-4.png" target="_blank" rel="noopener" aria-label="The switch next to Allow from this source · View larger image"><img loading="lazy" width="1440" height="762" src="../assets/setup/en-4.png" alt="The switch next to Allow from this source"></a>
+      <h4>4. Allow just the app you used</h4>
+      <p>If you opened the file in <strong>My Files</strong>, allow only My Files temporarily. The example shows Download Manager. <a href="#allow-install">See permission settings</a>.</p>
+     </li>
+     <li id="install-5">
+      <a class="stepArt" href="../assets/setup/en-5.png" target="_blank" rel="noopener" aria-label="Install in the confirmation window for 구름마을 2 · View larger image"><img loading="lazy" width="1440" height="762" src="../assets/setup/en-5.png" alt="Install in the confirmation window for 구름마을 2"></a>
+      <h4>5. Check the name and install</h4>
+      <p>Look for <strong lang="ko">구름마을 2</strong> and tap <strong>Install</strong> or <strong>Update</strong>. If <a href="#scan-help">Play Protect offers a scan</a>, run it first.</p>
+     </li>
+     <li id="install-6">
+      <a class="stepArt" href="../assets/setup/en-6.png" target="_blank" rel="noopener" aria-label="Open in the App installed window · View larger image"><img loading="lazy" width="1440" height="762" src="../assets/setup/en-6.png" alt="Open in the App installed window"></a>
+      <h4>6. Open Cloud Village</h4>
+      <p>Tap <strong>Open</strong> to meet the animals. After installing or cancelling, <a href="#allow-install">turn off any temporary permission</a> you granted.</p>
+     </li>
+    </ol>
+    <span class="sr" role="status"></span>
+   </section>
    <section class="installHelp" aria-labelledby="prompt-title">
     <h3 id="prompt-title">What do you see on your tablet?</h3>
     <details id="download-help">
@@ -332,7 +367,7 @@
     </details>
     <details id="allow-install">
      <summary>I see “Install unknown apps”<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary>
-     <p>Because the app comes from outside Google Play, your tablet may ask whether <strong>My Files</strong> can install apps.</p><p>If the file <a href="#check-apk">matches this release</a> and you trust the source, tap <strong>Settings</strong> and allow only <strong>My Files</strong>. Go back to the installer. If it doesn’t reappear, tap the APK again.</p><p>After installing or cancelling, search Settings for <strong>Install unknown apps</strong> and switch off permission for My Files.</p>
+     <p>Because the app comes from outside Google Play, your tablet may ask whether <strong>My Files</strong> can install apps.</p><p>If the file <a href="#check-apk">matches this release</a> and you trust the source, tap <strong>Settings</strong> and allow only <strong>My Files</strong>. If the installer doesn’t reappear, go back and tap the APK again.</p><p>After installing or cancelling, search Settings for <strong>Install unknown apps</strong> and turn off the temporary permission you granted.</p>
     </details>
     <details id="scan-help">
      <summary>Play Protect offers to scan the app<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary>
@@ -340,7 +375,7 @@
     </details>
     <details id="blocked-help">
      <summary>Installation is blocked or the switch is greyed out<svg class="ico" aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5v14"/></svg></summary>
-     <p>Samsung Auto Blocker or a device policy can restrict installation outside an app store. Keep these protections on. You can still <a href="#paper">print all 32 pictures from the PDF</a>.</p>
+     <p><a href="https://www.samsung.com/us/support/answer/ANS10003636/" target="_blank" rel="noopener noreferrer">Samsung Auto Blocker</a> or a device policy can restrict installation outside an app store. Keep these protections on. You can still <a href="#paper">print all 32 pictures from the PDF</a>.</p>
     </details>
    </section>
   </div>

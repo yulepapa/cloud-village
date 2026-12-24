@@ -340,3 +340,75 @@ if (navigator.clipboard?.writeText) {
 } else {
   guide.hidden = false;
 }
+
+// Manual, linkable steps. No timer while the parent checks the tablet.
+function installWalkthrough() {
+  const guide = $('#install-steps');
+  const panels = all('.steps li');
+  const controls = $('.stepControls');
+  const strip = $('.stepNumbers');
+  const [previous, next] = all('.stepControls > button');
+  const status = guide.querySelector('[role="status"]');
+  const slides = $('.steps');
+  let index = 0;
+  const numbers = panels.map((panel, i) => {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = i + 1;
+    button.setAttribute('aria-label', panel.querySelector('h4').textContent);
+    button.setAttribute('aria-controls', panel.id);
+    button.onclick = () => select(i);
+    strip.append(button);
+    return button;
+  });
+  function select(i, updateURL = true) {
+    if (i < 0 || i >= panels.length) return;
+    index = i;
+    panels.forEach((panel, j) => {
+      panel.setAttribute('aria-hidden', String(j !== i));
+      if (i === j) numbers[j].setAttribute('aria-current','step');
+      else numbers[j].removeAttribute('aria-current');
+    });
+    previous.disabled = !i;
+    next.disabled = i === panels.length - 1;
+    if (!updateURL) return;
+    history.replaceState(history.state,'','#'+panels[i].id);
+    syncLink();
+    status.textContent = panels[i].innerText;
+  }
+  function followLink() {
+    const target = panels.findIndex(panel => '#' + panel.id === location.hash);
+    if (target === -1) return;
+    select(target,false);
+    guide.scrollIntoView({block:'start',behavior:'instant'});
+    status.textContent = panels[target].innerText;
+  }
+  controls.hidden = false;
+  previous.onclick = () => select(index - 1);
+  next.onclick = () => select(index + 1);
+  controls.addEventListener('keydown', event => {
+    if (event.altKey || event.metaKey || event.ctrlKey) return;
+    const dest = {ArrowRight:index+1, ArrowLeft:index-1, Home:0, End:panels.length-1}[event.key];
+    if (!Number.isInteger(dest)) return;
+    event.preventDefault();
+    select(dest);
+    numbers[index].focus({preventScroll:true});
+  });
+  let start;
+  slides.addEventListener('touchstart', e => {
+    start = e.touches.length === 1 ? e.touches[0] : null;
+  }, {passive:true});
+  slides.addEventListener('touchcancel', () => {start = null;});
+  slides.addEventListener('touchend', e => {
+    if (!start || e.touches.length) return;
+    const dx = e.changedTouches[0].clientX - start.clientX;
+    const dy = e.changedTouches[0].clientY - start.clientY;
+    start = null;
+    if (Math.abs(dx) > Math.max(48, Math.abs(dy)*1.5)) select(index+(dx<0 ? 1 : -1));
+  }, {passive:true});
+  select(0,false);
+  window.addEventListener('hashchange',followLink);
+  window.addEventListener('load', () => document.fonts.ready.then(followLink),{once:true});
+  followLink();
+}
+installWalkthrough();
