@@ -16,8 +16,8 @@ A free Korean-language app for Galaxy Tab in landscape. Once installed it works 
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 06a0f6c75ff09784632d965c5fa4a2f58827a30d4bf299ce46b808f666c01bec -->
-## Preview · v2.0.12
+<!-- cv-updates a674bcbbb283ec5b1479b0b53c47b16b91232be1463639cc23e30c3ae6271a2d -->
+## Preview · v2.0.13
 
 **64 pictures and 32 Korean words**
 
@@ -27,9 +27,9 @@ The current download is v2.0.11. The changes below are not yet available in that
 |:---:|:---:|:---:|:---:|
 | Apple | Banana | Bosong&#x27;s Coral Garden | Jjonga and the Sea Turtle |
 
-- **A star in each new picture**　Look for a little star on pictures you haven’t started. Tap a picture to trace its Korean word in the first book or go straight to coloring in the second.
-- **Find the hidden colors**　Hold a picture with a star for a moment, then rub to reveal its colors. Lift your finger and the colors fade. In All, swipe sideways without holding to turn the page.
-- **Pick up where you left off**　Even the first part of a letter or a little coloring keeps the picture clear of starlight. Tap the brush-marked picture to continue, or open My Art to see your finished pictures.
+- **Guess the picture by its shape**　Each picture you haven’t started appears as a muted blue-gray silhouette with a fine, softly glowing edge. Read the name underneath and guess what’s inside.
+- **Tap to start**　Tap to trace a Korean word in the first book or start coloring in the second. A brief hold brightens just the outline. In All, swipe sideways without holding to turn the page.
+- **Pick up where you left off**　After the first part of a letter or the first bit of color, the picture stays visible. Tap a picture with a brush mark to continue, or open My Art to see finished pictures.
 
 [Explore the pictures and features](https://yulepapa.github.io/cloud-village/en/#updates)
 <!-- /cv-updates -->
