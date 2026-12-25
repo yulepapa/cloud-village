@@ -10,11 +10,29 @@
 
 갤럭시 탭 가로 화면에 맞춘 무료 앱이에요. 한 번 설치하면 인터넷 없이 그릴 수 있어요. 회원 가입이나 광고도 없고 앱 안에서 따로 살 것도 없어요.
 
-**[44초 소개 영상](https://yulepapa.github.io/cloud-village/watch/)**　·　[그림 32장 둘러보기](https://yulepapa.github.io/cloud-village/#pictures)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)
+**[44초 소개 영상](https://yulepapa.github.io/cloud-village/watch/)**　·　[첫 번째 모음 32장 보기](https://yulepapa.github.io/cloud-village/#pictures)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)
 
 **[무료 APK 받기 · v2.0.7 · 29.4 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.7/CloudVillage-2.0.7.apk)**　·　[그림으로 보는 설치 순서](https://yulepapa.github.io/cloud-village/#install-steps)
 
 제작자가 GitHub에서 직접 배포하는 APK입니다. Google Play에 등록되지 않았습니다.
+
+<!-- cv-updates bb3f075d2b20a1d9fa62279412ca289b61f7a1074085288cd51061e7cb00e098 -->
+## 다음 버전 미리 보기 · v2.0.11
+
+**그림 64장과 한글 낱말 32개**
+
+현재 공개 버전은 v2.0.7입니다. 아래 기능은 다음 업데이트에서 만나요.
+
+| [![바나나](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/#updates) | [![보송이의 산호 정원](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/#updates) | [![달에서 만난 꼬빛](docs/assets/edition/60.webp)](https://yulepapa.github.io/cloud-village/#updates) | [![콩실이의 생일 케이크](docs/assets/edition/64.webp)](https://yulepapa.github.io/cloud-village/#updates) |
+|:---:|:---:|:---:|:---:|
+| 바나나 | 보송이의 산호 정원 | 달에서 만난 꼬빛 | 콩실이의 생일 케이크 |
+
+- **작품을 한 장씩 지워요**　내 작품에서 그림을 열고 삭제를 눌러요. 그리거나 따라 쓰는 중에는 뒤로 가기 옆 휴지통을 눌러요. 진행 중인 그림을 지우면 그 그림의 쓰기와 색칠이 함께 초기화돼요. 완성한 다른 작품은 남아요.
+- **작은 무늬도 또렷하게**　딸기 씨와 물고기의 흰 줄무늬를 살렸어요. 무늬 위를 톡 누르면 바탕만 칠해져요. 작은 칸은 두 손가락으로 확대해 보세요.
+- **저장에 실패해도 다시 시도해요**　새로 그리거나 낱말을 다시 쓸 때 저장이 안 되면 그 자리에서 다시 시도할 수 있어요. 저장되면 안내가 사라져요.
+
+[그림과 사용법 보기](https://yulepapa.github.io/cloud-village/#updates)
+<!-- /cv-updates -->
 
 ## 한글 쓰기와 색칠을 한 그림에서 이어 가요
 
@@ -61,7 +79,7 @@ A4 세로 용지에 실제 크기(100%)로 인쇄하세요. 컬러 예시가 있
 
 Android 8.0 이상인 갤럭시 탭에서 보호자가 함께 진행해 주세요.
 
-**설명용 예시** · 소개 페이지와 Android 15 에뮬레이터의 화면을 사용했어요. 갤럭시 탭에서는 버튼이나 앱 이름이 조금 다를 수 있어요. 그림을 누르면 해당 단계가 열려요.
+**설명용 예시** · 소개 페이지와 Android 15 에뮬레이터의 화면을 사용했어요. 갤럭시 탭에서는 버튼 위치나 예시의 파일 버전이 다를 수 있어요. 그림을 누르면 해당 단계가 열려요.
 
 **설치** 버튼이 바로 보이면 3번과 4번을 건너뛰세요.
 

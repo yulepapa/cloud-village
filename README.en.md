@@ -10,11 +10,29 @@ In First Colors a child hears 장화 and traces two syllables to open a picture 
 
 A free Korean-language app for Galaxy Tab in landscape. Once installed it works offline without sign-up, ads or in-app purchases.
 
-**[44-second film](https://yulepapa.github.io/cloud-village/en/watch/)**　·　[All 32 pictures](https://yulepapa.github.io/cloud-village/en/#pictures)　·　[Printable PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)
+**[44-second film](https://yulepapa.github.io/cloud-village/en/watch/)**　·　[First collection of 32 pictures](https://yulepapa.github.io/cloud-village/en/#pictures)　·　[Printable PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)
 
 **[Get the free APK · v2.0.7 · 29.4 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.7/CloudVillage-2.0.7.apk)**　·　[Visual installation guide](https://yulepapa.github.io/cloud-village/en/#install-steps)
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
+
+<!-- cv-updates d721e8d2086b0415b7e7bbd172942d0bbca1c39850e229029e855483109b6ef6 -->
+## Preview · v2.0.11
+
+**64 pictures and 32 Korean words**
+
+The current download is v2.0.7. The changes below are not yet available in that version.
+
+| [![Banana](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Bosong&#x27;s Coral Garden](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Meeting Kkobit on the Moon](docs/assets/edition/60.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Kongsil&#x27;s Birthday Cake](docs/assets/edition/64.webp)](https://yulepapa.github.io/cloud-village/en/#updates) |
+|:---:|:---:|:---:|:---:|
+| Banana | Bosong&#x27;s Coral Garden | Meeting Kkobit on the Moon | Kongsil&#x27;s Birthday Cake |
+
+- **Delete one picture at a time**　Open a picture in My Art and choose Delete. While coloring or tracing, tap the bin next to Back. Removing a work in progress resets both tracing and coloring for that picture. Other saved pictures stay in the book.
+- **Keep the little details**　Strawberry seeds and white stripes on fish stay visible. Tap a pattern to fill the area underneath it. Spread two fingers to zoom in on a small shape.
+- **Retry a save without losing your place**　If a save fails when starting over or practicing a word again, retry on the same screen. The warning clears when the save succeeds.
+
+[Explore the pictures and features](https://yulepapa.github.io/cloud-village/en/#updates)
+<!-- /cv-updates -->
 
 ## From the first stroke to the finished picture
 
@@ -61,7 +79,7 @@ Print on A4 paper in portrait at actual size (100%). Select **pages 3–34** for
 
 An adult should install the app on a Galaxy Tab running Android 8.0 or later.
 
-**Illustrative examples** from the download page and an Android 15 emulator. Your Galaxy Tab may look different. Select a picture to open that step.
+**Illustrative examples** from the download page and an Android 15 emulator. Button positions and file versions may differ. Select a picture to open that step.
 
 If you already see **Install**, skip steps 3 and 4.
 
