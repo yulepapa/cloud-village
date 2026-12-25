@@ -16,7 +16,7 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates e93e4ad358ee8b03c1eab2064de3c48edabdd9b51e4e3330f3bb528c156491a9 -->
+<!-- cv-updates f9c09def31b2ce3715d19796830ca4a43afa0a0289d13e5d12b7b9b085f07717 -->
 ## Preview · v2.0.19
 
 **64 pictures and 32 Korean words**
@@ -27,7 +27,7 @@ The current download is v2.0.13. The changes below are not yet available in that
 |:---:|:---:|:---:|:---:|
 | Apple | Banana | Bosong&#x27;s Coral Garden | Jjonga and the Sea Turtle |
 
-- **Make an art card**　After coloring a spot, tap the star to frame the whole picture with its title and today’s date. For finished pictures, choose Save in My Art, then preview the card. A parent can save it as a PNG. The child’s name stays off the card.
+- **Make an art card**　After coloring a spot, tap the star to add the title and today’s date. The full picture stays the same size even after you zoom or rotate the tablet. For finished pictures, choose Save in My Art, then preview the card. A parent can save it as a PNG. The child’s name stays off the card.
 - **Tap anywhere to start**　Tap a friend or the background on the opening screen to begin. The music note and speaker at the top right only change the sound.
 - **Silhouettes for empty pages**　If a picture has no color yet or you erase the last bit, its silhouette returns in the book. You can continue writing where you left off. Colored drafts and finished artwork stay visible.
 - **See both pictures side by side**　In landscape, tap the example or the side-by-side button to see both pictures at the same size. Tap the example again to enlarge your drawing. In either orientation, hold a colorable area on the example to pick its color for your pen.
