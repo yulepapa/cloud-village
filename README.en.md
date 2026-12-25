@@ -8,7 +8,7 @@ Ages 5–9  ·  32 Korean words  ·  64 pictures  ·  Finger or S Pen
 
 In First Colors a child hears 장화 and traces two syllables to open a picture of Hojji in rain boots. Little Details goes straight to coloring.
 
-A free Korean-language app for Galaxy Tab in landscape. Once installed it works offline without sign-up, ads or in-app purchases.
+A free Korean-language app for Galaxy Tab. Once installed it works offline without sign-up, ads or in-app purchases.
 
 **[44-second film](https://yulepapa.github.io/cloud-village/en/watch/)**　·　[First collection of 32 pictures](https://yulepapa.github.io/cloud-village/en/#pictures)　·　[Printable PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)
 
@@ -16,8 +16,8 @@ A free Korean-language app for Galaxy Tab in landscape. Once installed it works 
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 2c3a00c8c76d858d6b677dc262c20e1e0a48a4cd8fee93cce5060db0ae5d88e1 -->
-## Preview · v2.0.14
+<!-- cv-updates c570255211487414ac25d7c0db3838020ccc92b4a7941129a430cd2191f32701 -->
+## Preview · v2.0.15
 
 **64 pictures and 32 Korean words**
 
@@ -27,8 +27,9 @@ The current download is v2.0.13. The changes below are not yet available in that
 |:---:|:---:|:---:|:---:|
 | Apple | Banana | Bosong&#x27;s Coral Garden | Jjonga and the Sea Turtle |
 
+- **Turn the book upright**　Turn on auto-rotate and hold your device upright. See four friends in two rows, pick a book from the stack and follow the large Korean word next to the picture.
+- **Colors below, example above**　In portrait, choose colors below the drawing and pinch to zoom in on the example above it. Your colors and partial letter strokes stay in place when you turn the screen. Lift your finger and continue.
 - **Compare before restoring**　In the parent settings, open Backup and Restore and select a file or the previous book. Compare profiles, drawings in progress, saved pictures and profiles in the trash before you confirm.
-- **Retry a save**　If the book cannot be saved, the previous recovery record stays available. Check storage space and try again. Restoring changes every profile, so check the comparison first.
 - **Find a new picture**　Only untouched pictures appear as silhouettes. Tap a picture with a brush mark to continue tracing or coloring. You can still see your finished pictures in My Art.
 
 [Explore the pictures and features](https://yulepapa.github.io/cloud-village/en/#updates)
