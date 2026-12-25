@@ -16,20 +16,20 @@ A free Korean-language app for Galaxy Tab in landscape. Once installed it works 
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 35ec16d7c75a1c8dadb470568a8b7f5ad1f1357c604d55b82c5186806b48a196 -->
-## What’s new · v2.0.13
+<!-- cv-updates 2c3a00c8c76d858d6b677dc262c20e1e0a48a4cd8fee93cce5060db0ae5d88e1 -->
+## Preview · v2.0.14
 
 **64 pictures and 32 Korean words**
 
-Available in the v2.0.13 download.
+The current download is v2.0.13. The changes below are not yet available in that version.
 
 | [![Apple](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Banana](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Bosong&#x27;s Coral Garden](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Jjonga and the Sea Turtle](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/en/#updates) |
 |:---:|:---:|:---:|:---:|
 | Apple | Banana | Bosong&#x27;s Coral Garden | Jjonga and the Sea Turtle |
 
-- **Guess the picture by its shape**　Each picture you haven’t started appears as a muted blue-gray silhouette with a fine, softly glowing edge. Read the name underneath and guess what’s inside.
-- **Tap to start**　Tap to trace a Korean word in the first book or start coloring in the second. A brief hold brightens just the outline. In All, swipe sideways without holding to turn the page.
-- **Pick up where you left off**　After the first part of a letter or the first bit of color, the picture stays visible. Tap a picture with a brush mark to continue, or open My Art to see finished pictures.
+- **Compare before restoring**　In the parent settings, open Backup and Restore and select a file or the previous book. Compare profiles, drawings in progress, saved pictures and profiles in the trash before you confirm.
+- **Retry a save**　If the book cannot be saved, the previous recovery record stays available. Check storage space and try again. Restoring changes every profile, so check the comparison first.
+- **Find a new picture**　Only untouched pictures appear as silhouettes. Tap a picture with a brush mark to continue tracing or coloring. You can still see your finished pictures in My Art.
 
 [Explore the pictures and features](https://yulepapa.github.io/cloud-village/en/#updates)
 <!-- /cv-updates -->
