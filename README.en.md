@@ -4,7 +4,7 @@
 
 # Cloud Village
 
-Ages 5–9  ·  16 Korean words  ·  32 pictures  ·  Finger or S Pen
+Ages 5–9  ·  32 Korean words  ·  64 pictures  ·  Finger or S Pen
 
 In First Colors a child hears 장화 and traces two syllables to open a picture of Hojji in rain boots. Little Details goes straight to coloring.
 
@@ -12,16 +12,16 @@ A free Korean-language app for Galaxy Tab in landscape. Once installed it works 
 
 **[44-second film](https://yulepapa.github.io/cloud-village/en/watch/)**　·　[First collection of 32 pictures](https://yulepapa.github.io/cloud-village/en/#pictures)　·　[Printable PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)
 
-**[Get the free APK · v2.0.7 · 29.4 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.7/CloudVillage-2.0.7.apk)**　·　[Visual installation guide](https://yulepapa.github.io/cloud-village/en/#install-steps)
+**[Get the free APK · v2.0.11 · 43.8 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.11/CloudVillage-2.0.11.apk)**　·　[Visual installation guide](https://yulepapa.github.io/cloud-village/en/#install-steps)
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates d721e8d2086b0415b7e7bbd172942d0bbca1c39850e229029e855483109b6ef6 -->
-## Preview · v2.0.11
+<!-- cv-updates 2045034e603609b496115db6056fce881a1aee7815d87105e63151818c2769f9 -->
+## What’s new · v2.0.11
 
 **64 pictures and 32 Korean words**
 
-The current download is v2.0.7. The changes below are not yet available in that version.
+Available in the v2.0.11 download.
 
 | [![Banana](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Bosong&#x27;s Coral Garden](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Meeting Kkobit on the Moon](docs/assets/edition/60.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Kongsil&#x27;s Birthday Cake](docs/assets/edition/64.webp)](https://yulepapa.github.io/cloud-village/en/#updates) |
 |:---:|:---:|:---:|:---:|
@@ -75,7 +75,7 @@ Print on A4 paper in portrait at actual size (100%). Select **pages 3–34** for
 
 ## Install on Galaxy Tab
 
-**[Get the APK · 29.4 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.7/CloudVillage-2.0.7.apk)**　·　[Visual installation guide](https://yulepapa.github.io/cloud-village/en/#install-steps)　·　[Printable book](https://yulepapa.github.io/cloud-village/en/#paper)
+**[Get the APK · 43.8 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.11/CloudVillage-2.0.11.apk)**　·　[Visual installation guide](https://yulepapa.github.io/cloud-village/en/#install-steps)　·　[Printable book](https://yulepapa.github.io/cloud-village/en/#paper)
 
 An adult should install the app on a Galaxy Tab running Android 8.0 or later.
 
@@ -85,8 +85,8 @@ If you already see **Install**, skip steps 3 and 4.
 
 | 1. Download the installer | 2. Open the download |
 |:---|:---|
-| [![The purple Download APK button](docs/assets/setup/en-1.png)](https://yulepapa.github.io/cloud-village/en/#install-1) | [![CloudVillage-2.0.7.apk in the Downloads folder](docs/assets/setup/en-2.png)](https://yulepapa.github.io/cloud-village/en/#install-2) |
-| Tap [Download APK](https://yulepapa.github.io/cloud-village/en/#get-app) on the download page. You can [check the file](https://yulepapa.github.io/cloud-village/en/#check-apk) against the original on your tablet. | Go to **My Files → Downloads** and tap **CloudVillage-2.0.7.apk**. If you see the Install button, [skip to step 5](https://yulepapa.github.io/cloud-village/en/#install-5). |
+| [![The purple Download APK button](docs/assets/setup/en-1.png)](https://yulepapa.github.io/cloud-village/en/#install-1) | [![CloudVillage-2.0.11.apk in the Downloads folder](docs/assets/setup/en-2.png)](https://yulepapa.github.io/cloud-village/en/#install-2) |
+| Tap [Download APK](https://yulepapa.github.io/cloud-village/en/#get-app) on the download page. You can [check the file](https://yulepapa.github.io/cloud-village/en/#check-apk) against the original on your tablet. | Go to **My Files → Downloads** and tap **CloudVillage-2.0.11.apk**. If you see the Install button, [skip to step 5](https://yulepapa.github.io/cloud-village/en/#install-5). |
 
 | 3. Only if asked for permission | 4. Allow just the app you used |
 |:---|:---|
@@ -106,6 +106,6 @@ This version requests no internet, camera or microphone permissions. [Storage an
 
 ## What’s public
 
-The signed **v2.0.7 APK** is available on GitHub Releases. The v2.0.7 development source is private. The automatic ZIP and TAR archives for this tag contain only a release guide. Earlier code in this repository belongs to a previous version.
+The signed **v2.0.11 APK** is available on GitHub Releases. The v2.0.11 development source is private. The automatic ZIP and TAR archives for this tag contain only a release guide. Earlier code in this repository belongs to a previous version.
 
 You can download and print the book at home. Feel free to share the [Cloud Village page](https://yulepapa.github.io/cloud-village/en/) with a friend. See the [media terms](MEDIA.en.md).

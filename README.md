@@ -4,7 +4,7 @@
 
 # 구름마을
 
-5~9세  ·  한글 낱말 16개  ·  색칠 도안 32장  ·  손가락과 S펜
+5~9세  ·  한글 낱말 32개  ·  색칠 도안 64장  ·  손가락과 S펜
 
 쓱쓱 그림책에서 ‘장화’를 듣고 한 획씩 쓰면 호찌가 나와요. 오늘은 그림부터 칠하고 싶다면 꼼꼼 그림책을 펼쳐 보세요.
 
@@ -12,16 +12,16 @@
 
 **[44초 소개 영상](https://yulepapa.github.io/cloud-village/watch/)**　·　[첫 번째 모음 32장 보기](https://yulepapa.github.io/cloud-village/#pictures)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)
 
-**[무료 APK 받기 · v2.0.7 · 29.4 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.7/CloudVillage-2.0.7.apk)**　·　[그림으로 보는 설치 순서](https://yulepapa.github.io/cloud-village/#install-steps)
+**[무료 APK 받기 · v2.0.11 · 43.8 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.11/CloudVillage-2.0.11.apk)**　·　[그림으로 보는 설치 순서](https://yulepapa.github.io/cloud-village/#install-steps)
 
 제작자가 GitHub에서 직접 배포하는 APK입니다. Google Play에 등록되지 않았습니다.
 
-<!-- cv-updates bb3f075d2b20a1d9fa62279412ca289b61f7a1074085288cd51061e7cb00e098 -->
-## 다음 버전 미리 보기 · v2.0.11
+<!-- cv-updates 0da3019b3ed4efbc9c71c8f97ab746b21ba3a4ba0e0f8e0d91a38f7b417ed810 -->
+## 새로워진 구름마을 · v2.0.11
 
 **그림 64장과 한글 낱말 32개**
 
-현재 공개 버전은 v2.0.7입니다. 아래 기능은 다음 업데이트에서 만나요.
+지금 받는 v2.0.11에서 사용할 수 있어요.
 
 | [![바나나](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/#updates) | [![보송이의 산호 정원](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/#updates) | [![달에서 만난 꼬빛](docs/assets/edition/60.webp)](https://yulepapa.github.io/cloud-village/#updates) | [![콩실이의 생일 케이크](docs/assets/edition/64.webp)](https://yulepapa.github.io/cloud-village/#updates) |
 |:---:|:---:|:---:|:---:|
@@ -75,7 +75,7 @@ A4 세로 용지에 실제 크기(100%)로 인쇄하세요. 컬러 예시가 있
 
 ## 갤럭시 탭에 설치하기
 
-**[APK 받기 · 29.4 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.7/CloudVillage-2.0.7.apk)**　·　[그림으로 보는 설치 순서](https://yulepapa.github.io/cloud-village/#install-steps)　·　[출력용 그림책](https://yulepapa.github.io/cloud-village/#paper)
+**[APK 받기 · 43.8 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.11/CloudVillage-2.0.11.apk)**　·　[그림으로 보는 설치 순서](https://yulepapa.github.io/cloud-village/#install-steps)　·　[출력용 그림책](https://yulepapa.github.io/cloud-village/#paper)
 
 Android 8.0 이상인 갤럭시 탭에서 보호자가 함께 진행해 주세요.
 
@@ -85,8 +85,8 @@ Android 8.0 이상인 갤럭시 탭에서 보호자가 함께 진행해 주세�
 
 | 1. 설치 파일을 받아요 | 2. 다운로드한 파일을 열어요 |
 |:---|:---|
-| [![보라색 무료 APK 받기 버튼](docs/assets/setup/ko-1.png)](https://yulepapa.github.io/cloud-village/#install-1) | [![다운로드 목록에서 CloudVillage-2.0.7.apk를 누르는 위치](docs/assets/setup/ko-2.png)](https://yulepapa.github.io/cloud-village/#install-2) |
-| 소개 페이지에서 [무료 APK 받기](https://yulepapa.github.io/cloud-village/#get-app)를 눌러요. 다 받으면 [설치 파일 확인하기](https://yulepapa.github.io/cloud-village/#check-apk)에서 원본과 비교할 수 있어요. | **내 파일 → 다운로드**에서 **CloudVillage-2.0.7.apk**를 눌러요. 설치 창이 바로 뜨면 [5번으로 건너뛰세요](https://yulepapa.github.io/cloud-village/#install-5). |
+| [![보라색 무료 APK 받기 버튼](docs/assets/setup/ko-1.png)](https://yulepapa.github.io/cloud-village/#install-1) | [![다운로드 목록에서 CloudVillage-2.0.11.apk를 누르는 위치](docs/assets/setup/ko-2.png)](https://yulepapa.github.io/cloud-village/#install-2) |
+| 소개 페이지에서 [무료 APK 받기](https://yulepapa.github.io/cloud-village/#get-app)를 눌러요. 다 받으면 [설치 파일 확인하기](https://yulepapa.github.io/cloud-village/#check-apk)에서 원본과 비교할 수 있어요. | **내 파일 → 다운로드**에서 **CloudVillage-2.0.11.apk**를 눌러요. 설치 창이 바로 뜨면 [5번으로 건너뛰세요](https://yulepapa.github.io/cloud-village/#install-5). |
 
 | 3. 설치 권한을 묻는다면 | 4. 파일을 연 앱만 잠시 허용해요 |
 |:---|:---|
@@ -106,6 +106,6 @@ Android 8.0 이상인 갤럭시 탭에서 보호자가 함께 진행해 주세�
 
 ## 공개 범위
 
-서명된 **v2.0.7 APK**는 GitHub 릴리즈에서 받을 수 있습니다. v2.0.7 앱 개발 소스는 비공개입니다. 해당 태그의 자동 생성 ZIP과 TAR에는 릴리즈 안내 문서만 담았습니다. 이 저장소에서 공개한 앱 코드는 이전 버전입니다.
+서명된 **v2.0.11 APK**는 GitHub 릴리즈에서 받을 수 있습니다. v2.0.11 앱 개발 소스는 비공개입니다. 해당 태그의 자동 생성 ZIP과 TAR에는 릴리즈 안내 문서만 담았습니다. 이 저장소에서 공개한 앱 코드는 이전 버전입니다.
 
 그림책은 집에서 내려받아 인쇄할 수 있어요. 친구에게도 [구름마을 소개 페이지](https://yulepapa.github.io/cloud-village/)를 편하게 보내 주세요. [그림과 영상 이용 안내](MEDIA.md)

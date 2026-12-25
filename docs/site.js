@@ -303,7 +303,7 @@ if (window.crypto?.subtle && window.File?.prototype.arrayBuffer) {
     const id = ++pickID;
     const file = picker.files[0];
     if (!file) return fileState('none','');
-    if (file.size !== 29443763) return fileState('different',fail);
+    if (file.size !== 43793818) return fileState('different',fail);
     fileState('pending', t('파일을 확인하고 있어요.', 'Checking the file…'));
     try {
       const bytes = await file.arrayBuffer();
@@ -311,7 +311,7 @@ if (window.crypto?.subtle && window.File?.prototype.arrayBuffer) {
       if (id !== pickID) return;
       const hex = Array.from(hash, x => x.toString(16).padStart(2,'0')).join('');
       if (hex !== digest) return fileState('different',fail);
-      fileState('match', t('구름마을 v2.0.7 원본과 일치해요. 내 파일 → 다운로드에서 이 파일을 열어 주세요.', 'This matches the original Cloud Village v2.0.7 APK. Open it in My Files → Downloads.'));
+      fileState('match', t('구름마을 v2.0.11 원본과 일치해요. 내 파일 → 다운로드에서 이 파일을 열어 주세요.', 'This matches the original Cloud Village v2.0.11 APK. Open it in My Files → Downloads.'));
     } catch {
       if (id === pickID) fileState('error',manual);
     }
