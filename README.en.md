@@ -16,7 +16,7 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 26d32112f23b9701056462a1bb892d7bd53a31267a91b6f9a8fc164ae9a4c96a -->
+<!-- cv-updates f8976a2badb271fedaf554175eb3315b8e1a8c22da72be18fa620aef8094c2e8 -->
 ## Preview · v2.0.16
 
 **64 pictures and 32 Korean words**
@@ -28,7 +28,7 @@ The current download is v2.0.13. The changes below are not yet available in that
 | Apple | Banana | Bosong&#x27;s Coral Garden | Jjonga and the Sea Turtle |
 
 - **Three big pictures across**　Turn the tablet sideways to see three large pictures in a row. Swipe for more. The last page keeps nearby pictures in view if fewer than three remain. Find your picture again when you go back or turn the tablet upright.
-- **Swipe to find a color**　In landscape, brush sizes and the eraser sit below the example. In portrait, all tools are below your drawing. Swipe the colors or tap a dot to switch palettes. Hold a spot on the example to highlight a matching color.
+- **Keep your tools together**　In landscape, colors, brushes and the eraser are together on your drawing side. Tap the double arrow at the top to swap sides. In portrait, all tools are below your drawing. Swipe the colors or tap a dot to switch palettes. Hold a spot on the example to highlight a matching color.
 - **Erase a little or start over**　Rub with the eraser to remove just a little. To clear all the color, select the eraser, tap Erase All and confirm. Letter practice and finished pictures stay safe. To bring the color back, tap Undo right away before leaving the picture.
 - **Music and effects have separate switches**　On the start screen, tap the music note for background music and the speaker for sound effects. Parents can control all sound and spoken words in Settings. On Android 16, use the system Back action to return to the previous screen.
 
