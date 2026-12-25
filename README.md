@@ -16,20 +16,20 @@
 
 제작자가 GitHub에서 직접 배포하는 APK입니다. Google Play에 등록되지 않았습니다.
 
-<!-- cv-updates 0da3019b3ed4efbc9c71c8f97ab746b21ba3a4ba0e0f8e0d91a38f7b417ed810 -->
-## 새로워진 구름마을 · v2.0.11
+<!-- cv-updates 8e32ffc00af408c0589c29e00bf6b314dce4c4fb6e389052c3568fb92420043c -->
+## 다음 버전 미리 보기 · v2.0.12
 
 **그림 64장과 한글 낱말 32개**
 
-지금 받는 v2.0.11에서 사용할 수 있어요.
+현재 공개 버전은 v2.0.11입니다. 아래 기능은 다음 업데이트에서 만나요.
 
-| [![바나나](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/#updates) | [![보송이의 산호 정원](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/#updates) | [![달에서 만난 꼬빛](docs/assets/edition/60.webp)](https://yulepapa.github.io/cloud-village/#updates) | [![콩실이의 생일 케이크](docs/assets/edition/64.webp)](https://yulepapa.github.io/cloud-village/#updates) |
+| [![사과](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/#updates) | [![바나나](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/#updates) | [![보송이의 산호 정원](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/#updates) | [![쫑아와 바다거북](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/#updates) |
 |:---:|:---:|:---:|:---:|
-| 바나나 | 보송이의 산호 정원 | 달에서 만난 꼬빛 | 콩실이의 생일 케이크 |
+| 사과 | 바나나 | 보송이의 산호 정원 | 쫑아와 바다거북 |
 
-- **작품을 한 장씩 지워요**　내 작품에서 그림을 열고 삭제를 눌러요. 그리거나 따라 쓰는 중에는 뒤로 가기 옆 휴지통을 눌러요. 진행 중인 그림을 지우면 그 그림의 쓰기와 색칠이 함께 초기화돼요. 완성한 다른 작품은 남아요.
-- **작은 무늬도 또렷하게**　딸기 씨와 물고기의 흰 줄무늬를 살렸어요. 무늬 위를 톡 누르면 바탕만 칠해져요. 작은 칸은 두 손가락으로 확대해 보세요.
-- **저장에 실패해도 다시 시도해요**　새로 그리거나 낱말을 다시 쓸 때 저장이 안 되면 그 자리에서 다시 시도할 수 있어요. 저장되면 안내가 사라져요.
+- **별이 숨은 그림책**　그림을 고를 때 아직 시작하지 않은 그림에만 작은 별이 보여요. 그림을 톡 누르면 쓱쓱 그림책에서는 한글을 쓰고, 꼼꼼 그림책에서는 바로 색칠할 수 있어요.
+- **손끝으로 색을 찾아요**　별이 있는 그림을 잠깐 꾹 누른 뒤 문질러 보세요. 손끝을 따라 원래 색이 보이다가 손을 떼면 사라져요. 전체에서는 바로 옆으로 쓸어 다음 쪽을 볼 수 있어요.
+- **그리던 그림은 그대로**　한글을 조금이라도 쓰거나 색칠한 그림에는 별빛이 덮이지 않아요. 붓 표시가 있는 그림을 눌러 이어 가거나 내 작품에서 완성한 그림을 다시 보세요.
 
 [그림과 사용법 보기](https://yulepapa.github.io/cloud-village/#updates)
 <!-- /cv-updates -->

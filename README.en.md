@@ -16,20 +16,20 @@ A free Korean-language app for Galaxy Tab in landscape. Once installed it works 
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 2045034e603609b496115db6056fce881a1aee7815d87105e63151818c2769f9 -->
-## What’s new · v2.0.11
+<!-- cv-updates 06a0f6c75ff09784632d965c5fa4a2f58827a30d4bf299ce46b808f666c01bec -->
+## Preview · v2.0.12
 
 **64 pictures and 32 Korean words**
 
-Available in the v2.0.11 download.
+The current download is v2.0.11. The changes below are not yet available in that version.
 
-| [![Banana](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Bosong&#x27;s Coral Garden](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Meeting Kkobit on the Moon](docs/assets/edition/60.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Kongsil&#x27;s Birthday Cake](docs/assets/edition/64.webp)](https://yulepapa.github.io/cloud-village/en/#updates) |
+| [![Apple](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Banana](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Bosong&#x27;s Coral Garden](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Jjonga and the Sea Turtle](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/en/#updates) |
 |:---:|:---:|:---:|:---:|
-| Banana | Bosong&#x27;s Coral Garden | Meeting Kkobit on the Moon | Kongsil&#x27;s Birthday Cake |
+| Apple | Banana | Bosong&#x27;s Coral Garden | Jjonga and the Sea Turtle |
 
-- **Delete one picture at a time**　Open a picture in My Art and choose Delete. While coloring or tracing, tap the bin next to Back. Removing a work in progress resets both tracing and coloring for that picture. Other saved pictures stay in the book.
-- **Keep the little details**　Strawberry seeds and white stripes on fish stay visible. Tap a pattern to fill the area underneath it. Spread two fingers to zoom in on a small shape.
-- **Retry a save without losing your place**　If a save fails when starting over or practicing a word again, retry on the same screen. The warning clears when the save succeeds.
+- **A star in each new picture**　Look for a little star on pictures you haven’t started. Tap a picture to trace its Korean word in the first book or go straight to coloring in the second.
+- **Find the hidden colors**　Hold a picture with a star for a moment, then rub to reveal its colors. Lift your finger and the colors fade. In All, swipe sideways without holding to turn the page.
+- **Pick up where you left off**　Even the first part of a letter or a little coloring keeps the picture clear of starlight. Tap the brush-marked picture to continue, or open My Art to see your finished pictures.
 
 [Explore the pictures and features](https://yulepapa.github.io/cloud-village/en/#updates)
 <!-- /cv-updates -->
