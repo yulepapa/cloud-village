@@ -16,7 +16,7 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates c570255211487414ac25d7c0db3838020ccc92b4a7941129a430cd2191f32701 -->
+<!-- cv-updates 0655220caedecd914f4964fa76cc9057885359d94e1c90f22b368451c8ffc107 -->
 ## Preview · v2.0.15
 
 **64 pictures and 32 Korean words**
@@ -27,7 +27,7 @@ The current download is v2.0.13. The changes below are not yet available in that
 |:---:|:---:|:---:|:---:|
 | Apple | Banana | Bosong&#x27;s Coral Garden | Jjonga and the Sea Turtle |
 
-- **Turn the book upright**　Turn on auto-rotate and hold your device upright. See four friends in two rows, pick a book from the stack and follow the large Korean word next to the picture.
+- **Turn the book upright**　Turn on auto-rotate and hold your device upright. See four friends in two rows, pick a book from the stack and follow the large Korean word next to the picture. When editing a nickname, tap Done once to save it.
 - **Colors below, example above**　In portrait, choose colors below the drawing and pinch to zoom in on the example above it. Your colors and partial letter strokes stay in place when you turn the screen. Lift your finger and continue.
 - **Compare before restoring**　In the parent settings, open Backup and Restore and select a file or the previous book. Compare profiles, drawings in progress, saved pictures and profiles in the trash before you confirm.
 - **Find a new picture**　Only untouched pictures appear as silhouettes. Tap a picture with a brush mark to continue tracing or coloring. You can still see your finished pictures in My Art.
