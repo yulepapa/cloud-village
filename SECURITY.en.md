@@ -2,7 +2,7 @@
 
 [한국어](SECURITY.md) · [Project home](README.en.md)
 
-## Android app v2.0.13
+## Android app v2.0.19
 
 The Korean-language app saves profiles and paintings on the device. Choose a nickname. Exported files are subject to the storage provider you select. The signed APK requests no internet, camera or microphone permissions. The Pages site and GitHub downloads require a network connection. The optional APK comparison runs in the browser without uploading the file.
 
