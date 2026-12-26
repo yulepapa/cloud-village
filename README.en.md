@@ -16,12 +16,14 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 6c66a76b91431e54b5ffd9326b6cee4453e8e6cebcd07c2552fb224573577f1b -->
-## What’s new · v2.0.32
+<!-- cv-updates 6c08e8a49adbec42080ba8c6072b42ea8a335b27ef191bdc3f8d1b9ded14d384 -->
+## Preview · v2.0.33
 
 **64 pictures and 32 Korean words**
 
-- **Pan with one finger**　Hold a zoomed picture to move it. Start a stroke right away to paint.
+The current download is v2.0.32.
+
+- **Pan with one finger**　A tiny wobble as you hold a zoomed picture to move it won&#x27;t leave a mark.
 - **Follow the sparkle**　Each tray holds ten paints. A sparkle marks colors in the example.
 - **Pick up where you left off**　Tap Continue in My Art to return to a word or picture in progress.
 
