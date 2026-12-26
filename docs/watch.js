@@ -145,7 +145,7 @@ document.addEventListener('fullscreenchange', () => {
 
 function leaveFilm() {
   movie.pause();
-  location.replace('../');
+  location.replace(location.protocol === 'file:' ? '../index.html' : '../');
 }
 exitFilm.onclick = leaveFilm;
 document.addEventListener('keydown', e => {

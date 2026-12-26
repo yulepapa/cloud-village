@@ -6,6 +6,11 @@ const t = (ko, english) => en ? english : ko;
 const press = (button, state) => button.setAttribute('aria-pressed', String(state));
 const locale = $('#language');
 const mast = $('.mast');
+const filmLink = $('.heroActions a[href="watch/"]');
+if (location.protocol === 'file:') {
+  filmLink.href = 'watch/index.html';
+  locale.href = en ? '../index.html' : 'en/index.html';
+}
 function nav(open) {
   mast.classList.toggle('open', open);
   $('.menu').setAttribute('aria-expanded', String(open));
@@ -92,7 +97,7 @@ for (const color of bootColors) {
 
 // Preserve the film link in older shares and releases.
 function openLegacyFilm() {
-  if (location.hash === '#film') location.replace(new URL('watch/', location.href));
+  if (location.hash === '#film') location.replace(filmLink.href);
 }
 window.addEventListener('hashchange', openLegacyFilm);
 openLegacyFilm();

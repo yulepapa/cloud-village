@@ -1,6 +1,6 @@
 [한국어](README.md) · **English**　　[Visit Cloud Village](https://yulepapa.github.io/cloud-village/en/)
 
-[![Cloud Village · Hangul tracing and coloring · Watch the 44-second film](docs/assets/parents/book-en.jpg)](https://yulepapa.github.io/cloud-village/en/watch/)
+[![Cloud Village · Hangul tracing and coloring · Watch the one-minute film](docs/assets/parents/book-en.jpg)](https://yulepapa.github.io/cloud-village/en/watch/)
 
 # Cloud Village
 
@@ -10,7 +10,7 @@ In First Colors a child hears 장화 and traces two syllables to open a picture 
 
 A free Korean-language app for Galaxy Tab. Once installed it works offline without sign-up, ads or in-app purchases.
 
-**[44-second film](https://yulepapa.github.io/cloud-village/en/watch/)**　·　[Browse both picture books](https://yulepapa.github.io/cloud-village/en/#pictures)　·　[Printable PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)
+**[One-minute film](https://yulepapa.github.io/cloud-village/en/watch/)**　·　[Browse both picture books](https://yulepapa.github.io/cloud-village/en/#pictures)　·　[Printable PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)
 
 **[Get the free APK · v2.0.32 · 43.8 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.32/CloudVillage-2.0.32.apk)**　·　[Visual installation guide](https://yulepapa.github.io/cloud-village/en/#install-steps)
 
@@ -52,9 +52,9 @@ Press and hold the example to find a matching paint. Zoom in for a finer brush b
 
 A short pause near the end fills tiny gaps in the boots. The finished picture is saved in **My Art**.
 
-[Watch the 44-second film](https://yulepapa.github.io/cloud-village/en/watch/) · If it starts muted, tap the film and turn on the speaker.
+[Watch the one-minute film](https://yulepapa.github.io/cloud-village/en/watch/) · If it starts muted, tap the film and turn on the speaker.
 
-The film uses a test profile with simulated pen and touch input. Close-ups and changes in playback speed help show small gestures.
+Try the five boot colors from the opening scene on the Cloud Village website. The film shows the Korean app with simulated pen and touch input in a test profile.
 
 ## A day for crayons
 

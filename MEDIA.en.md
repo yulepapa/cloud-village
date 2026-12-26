@@ -29,6 +29,10 @@ The characters and illustrations were created with OpenAI image generation tools
 
 ### A Walk Above the Clouds
 
-We used ChatGPT to create the 100-second theme and the two completion sounds for the first Cloud Village app. The first book ends with a xylophone. The second ends with a harp and bells. The v2.0.7 app and both language editions of the film use these three recordings.
+We used ChatGPT to create the 100-second theme and the two completion sounds for the first Cloud Village app. The first book ends with a xylophone. The second ends with a harp and bells. The v2.0.7 app and the original 44-second films used these three recordings.
 
 The other three pieces are still available in the app’s sound settings.
+
+### Hojji’s Rain Boots · one-minute film
+
+The Korean and English editions show v2.0.32 and the interactive cover from this site. The original instrumental score made with OpenAI Sound is mixed with pen and paper effects and the app’s completion sound. The tablet frame, pen and touch markers are motion graphics.

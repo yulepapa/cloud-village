@@ -433,8 +433,10 @@ h1:lang(en) svg{bottom:-.19em}
 /* Keep the headline in two lines even between phone and tablet layouts. */
 .hero h1{font-size:clamp(40px,6.05vw,84px);line-height:1.17}
 .hero h1:lang(en){font-size:clamp(33px,4.44vw,61px);line-height:1.13;letter-spacing:-.051em}
-.heroActions .textlink{gap:7px}
-.heroActions .textlink .ico{color:var(--purple)}
+.heroActions .textlink{gap:7px;color:#4e2cab;border-color:#c9bdef}
+.heroActions .textlink:hover{background:#f7f3ff;border-color:var(--purple)}
+.heroActions .textlink .ico{box-sizing:border-box;padding:.26em;border-radius:50%;background:var(--purple);width:1.5em;height:1.5em;color:white}
+
 @media(min-width:741px) and (max-width:1080px){
  .heroActions{font-size:15px;gap:9px}
  .heroActions .solid,.heroActions .textlink{padding-inline:13px;gap:6px;font-size:clamp(13px,1.57vw,16px)}
