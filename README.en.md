@@ -16,30 +16,31 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 064e2c789796549261107d896c257f21c890118203ca854bdac8484e09f167d1 -->
-## What’s new · v2.0.23
+<!-- cv-updates eebcc19938cd49a19cbdf2fe01e39b41e1c323d5b79dc4e21dba3ccaf1946925 -->
+## Preview · v2.0.24
 
 **64 pictures and 32 Korean words**
 
-Available in the v2.0.23 download.
+The current download is v2.0.23. The changes below are not yet available in that version.
 
 | [![Apple](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Banana](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Bosong&#x27;s Coral Garden](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Jjonga and the Sea Turtle](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/en/#updates) |
 |:---:|:---:|:---:|:---:|
 | Apple | Banana | Bosong&#x27;s Coral Garden | Jjonga and the Sea Turtle |
 
-- **Pick up where you left off**　Each stroke is saved as soon as you lift your finger or pen. Reopen the same profile and picture to keep coloring. If the screen rotates or the app pauses while you are erasing with a finger, only the unfinished gesture is canceled.
+- **Pick up where you left off**　Each stroke is saved when you lift your finger or pen. Small marks on a blank page now take less time to save. Choose the same profile and picture to continue. Rotating or pausing mid-erase cancels only the unfinished finger gesture.
+- **Choose your drawing hand**　Tap the three dots. The hand holding a brush shows which hand you can switch to. Tap the icon or the words to switch hands, change the background or open the delete preview. Deleting a drawing still requires confirmation.
 - **Save a nickname with one tap**　On small screens, the Done button now stays in place while you tap it. After entering a nickname in portrait or landscape, tap Done once without closing the keyboard first.
 - **Choose a pen width next to the colors**　In landscape, find three pen widths in one column and the eraser, Undo and Redo in the next, below the colors. In portrait, the tools sit beside the colors. Outlined stroke samples make even pale colors easier to see.
 - **Bring a stroke back**　After you tap the curved left arrow to undo a change, tap the right arrow to redo it. Painting or erasing something new clears the redo history. Both arrows work only while the picture stays open.
 - **Return to the same page in My Art**　When you open a picture on the last page and come back, you return to that page. A brush marks unfinished drawings saved when you start over. A star marks finished ones. The delete preview shows the entire drawing even if you zoomed in.
 - **Make an art card**　After coloring a spot, tap the star to add the title and today’s date. The full picture stays the same size even after you zoom or rotate the tablet. For finished pictures, choose Save in My Art, then preview the card. A parent can save it as a PNG. The child’s name stays off the card.
-- **Tap anywhere to start**　Tap a friend or the background on the opening screen to begin. The music note and speaker at the top right only change the sound.
+- **Tap anywhere to start**　Tap anywhere on the opening screen to begin. Even a tap in the top right leaves your sound settings unchanged.
 - **Silhouettes for empty pages**　If a picture has no color yet or you erase the last bit, its silhouette returns in the book. You can continue writing where you left off. Colored drafts and finished artwork stay visible.
-- **See both pictures side by side**　In landscape, tap the example or the side-by-side button to see both pictures at the same size. Tap the example again to enlarge your drawing. In either orientation, hold a colorable area on the example to pick its color for your pen.
+- **See both pictures side by side**　In landscape, tap Side by Side to reset zoom and see both pictures in full at the same size. Tap Back to enlarge the drawing area again. Hold a spot on the example to pick its color.
 - **Three big pictures across**　Turn the tablet sideways to see three large pictures in a row. Swipe for more. The last page keeps nearby pictures in view if fewer than three remain. Find your picture again when you go back or turn the tablet upright.
 - **Swipe through the colors**　The last page of colors connects to the first. Swipe in either direction to keep exploring. Tap the three dots to switch hands, change the background or delete a drawing.
 - **Erase a little or start over**　Rub with the eraser to remove just a little. To clear all the color, select the eraser, tap Erase All and confirm. Letter practice and finished pictures stay safe. To bring the color back, tap Undo right away before leaving the picture.
-- **Music and effects have separate switches**　Use the music note and speaker on the opening screen to switch music and effects on or off. Tap Listen on the tracing screen to hear the word again. The coloring screen keeps the title on its own. Parents can control sound and spoken words in Settings.
+- **Music and effects have separate switches**　Open Sound in Parent Settings to choose background music, sound effects and spoken words separately. Tap Listen on the tracing screen to hear the word again.
 
 [Explore the pictures and features](https://yulepapa.github.io/cloud-village/en/#updates)
 <!-- /cv-updates -->
