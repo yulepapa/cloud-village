@@ -16,8 +16,8 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates eebcc19938cd49a19cbdf2fe01e39b41e1c323d5b79dc4e21dba3ccaf1946925 -->
-## Preview · v2.0.24
+<!-- cv-updates 0390d33be103e616a6ccf63e5020c5357bbe02c9c17f1414d7d7e9cb8078d2d5 -->
+## Preview · v2.0.25
 
 **64 pictures and 32 Korean words**
 
@@ -27,6 +27,9 @@ The current download is v2.0.23. The changes below are not yet available in that
 |:---:|:---:|:---:|:---:|
 | Apple | Banana | Bosong&#x27;s Coral Garden | Jjonga and the Sea Turtle |
 
+- **Flick through your picture book**　Tap All to fan out the cards in this book. Flick left or right to move past several pictures. Touch to stop. Tap a side card to bring it to the center, then tap the center picture to start.
+- **Zoom both pictures together**　Pinch or pan on either picture to see the same area in both. Double-tap the zoomed example to reset both views. In landscape, tap Side by Side to see both pictures in full. Hold the example to pick a color.
+- **Sharper pictures in your book**　Drafts, finished pictures and silhouettes now use the screen’s pixel density. Turn the tablet sideways to see three large pictures in a category. Come back to the picture you were viewing.
 - **Pick up where you left off**　Each stroke is saved when you lift your finger or pen. Small marks on a blank page now take less time to save. Choose the same profile and picture to continue. Rotating or pausing mid-erase cancels only the unfinished finger gesture.
 - **Choose your drawing hand**　Tap the three dots. The hand holding a brush shows which hand you can switch to. Tap the icon or the words to switch hands, change the background or open the delete preview. Deleting a drawing still requires confirmation.
 - **Save a nickname with one tap**　On small screens, the Done button now stays in place while you tap it. After entering a nickname in portrait or landscape, tap Done once without closing the keyboard first.
@@ -36,8 +39,6 @@ The current download is v2.0.23. The changes below are not yet available in that
 - **Make an art card**　After coloring a spot, tap the star to add the title and today’s date. The full picture stays the same size even after you zoom or rotate the tablet. For finished pictures, choose Save in My Art, then preview the card. A parent can save it as a PNG. The child’s name stays off the card.
 - **Tap anywhere to start**　Tap anywhere on the opening screen to begin. Even a tap in the top right leaves your sound settings unchanged.
 - **Silhouettes for empty pages**　If a picture has no color yet or you erase the last bit, its silhouette returns in the book. You can continue writing where you left off. Colored drafts and finished artwork stay visible.
-- **See both pictures side by side**　In landscape, tap Side by Side to reset zoom and see both pictures in full at the same size. Tap Back to enlarge the drawing area again. Hold a spot on the example to pick its color.
-- **Three big pictures across**　Turn the tablet sideways to see three large pictures in a row. Swipe for more. The last page keeps nearby pictures in view if fewer than three remain. Find your picture again when you go back or turn the tablet upright.
 - **Swipe through the colors**　The last page of colors connects to the first. Swipe in either direction to keep exploring. Tap the three dots to switch hands, change the background or delete a drawing.
 - **Erase a little or start over**　Rub with the eraser to remove just a little. To clear all the color, select the eraser, tap Erase All and confirm. Letter practice and finished pictures stay safe. To bring the color back, tap Undo right away before leaving the picture.
 - **Music and effects have separate switches**　Open Sound in Parent Settings to choose background music, sound effects and spoken words separately. Tap Listen on the tracing screen to hear the word again.
