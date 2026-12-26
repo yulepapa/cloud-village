@@ -765,3 +765,5 @@ nav a.installLink:hover{background:var(--purple);color:white}
 @media(min-width:741px) and (max-width:830px){.splash{aspect-ratio:.945}}
 @media(max-width:740px){.gallery .guideLine{margin-top:14px}.gallery .pagination{margin-top:18px}}
 .letterSpread,.moments{scroll-margin-top:6rem}
+/* A linked tip receives keyboard focus. Keep its ring clear of the answer. */
+.topic details summary{outline-offset:-3px;border-radius:10px}
