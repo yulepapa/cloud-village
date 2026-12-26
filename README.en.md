@@ -16,8 +16,8 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates f41c238aaf2fd6183a95b1023defcd4cc7ff11b6f7c360f2f0594500d0b8ee2d -->
-## Preview · v2.0.27
+<!-- cv-updates b43a57719c0a1f7925de55fccf7f952a1c7406f0613427153384b3757bb4fc58 -->
+## Preview · v2.0.28
 
 **64 pictures and 32 Korean words**
 
@@ -27,6 +27,7 @@ The current download is v2.0.23. The changes below are not yet available in that
 |:---:|:---:|:---:|:---:|
 | Apple | Banana | Bosong&#x27;s Coral Garden | Jjonga and the Sea Turtle |
 
+- **Bring a friend’s book back**　Open the trash in your parental settings to restore a friend. If the name is taken, a number is added while keeping as much of the original name as fits in eight characters. If copying earlier artwork fails to save, the selected friend and preview stay in place for another try.
 - **Choose a friend or a color with one finger**　Touching the friend list or palette with two fingers keeps your selection in place. If a new profile cannot be saved, try again or go back to the same page of friends.
 - **Flick through your picture book**　Tap All to fan out the cards in this book. Flick left or right to move past several pictures. Touch to stop. Tap a side card to bring it to the center, then tap the center picture with one finger to start. Touching the cards with two fingers keeps the book open on the selection screen.
 - **Zoom both pictures together**　Pinch or pan on either picture to see the same area in both. Double-tap the zoomed example to reset both views. In landscape, tap Side by Side to see both pictures in full. Hold the example to pick a color.
