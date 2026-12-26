@@ -16,8 +16,8 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 0ea2e131514fe6c6f0bb52e86c8cfcf5ce3b55d91aa640b7d0467b4701222d50 -->
-## Preview · v2.0.29
+<!-- cv-updates 3641fee157c22abf9a13269c3e525ab76e1af5a7818758383e8daf181ce0c930 -->
+## Preview · v2.0.30
 
 **64 pictures and 32 Korean words**
 
@@ -27,6 +27,9 @@ The current download is v2.0.23. The changes below are not yet available in that
 |:---:|:---:|:---:|:---:|
 | Apple | Banana | Bosong&#x27;s Coral Garden | Jjonga and the Sea Turtle |
 
+- **Start with the colors in the picture**　The first tray shows only colors used in the parts you can paint. Tap a color to see a matching spot in the example. With a small palette, tap More Colors or swipe to explore. Pictures with many colors use two reference trays.
+- **Pick up where you left off in My Art**　Unfinished drawings and Korean handwriting appear first. Tap anywhere on a card marked Continue to resume. Finished pictures and saved copies are still there to view.
+- **Take your time choosing**　Press and release a new picture to open it, even after a long pause. Swiping through the pictures keeps the book open.
 - **Find the picture you just opened**　Go back to the page you were on, then tap All to see the picture you just opened in the centre. This also works when a picture appears on both the last page and the one before it.
 - **Try a cover change again**　If the default cover cannot be saved in the parental settings, you’ll still see the original cover and a message. Check the available storage and tap the same button again. Your child’s artwork stays in the book.
 - **Bring a friend’s book back**　Open the trash in your parental settings to restore a friend. If the name is taken, a number is added while keeping as much of the original name as fits in eight characters. If copying earlier artwork fails to save, the selected friend and preview stay in place for another try.
