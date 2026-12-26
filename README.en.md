@@ -16,8 +16,8 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 6ff3a505ea6823c86185e58f4ac329260da241d020a3bcf8c382eba4a50890c1 -->
-## Preview · v2.0.31
+<!-- cv-updates 4b2ae903629aeeb7e5e65e281714c866d07baac2653f2a78be1cf381ec1d845f -->
+## Preview · v2.0.32
 
 **64 pictures and 32 Korean words**
 
@@ -27,6 +27,7 @@ The current download is v2.0.23. The changes below are not yet available in that
 |:---:|:---:|:---:|:---:|
 | Apple | Banana | Bosong&#x27;s Coral Garden | Jjonga and the Sea Turtle |
 
+- **Move a zoomed drawing with one finger**　Zoom in with two fingers, lift one and keep dragging. To move again, hold the paper until arrows appear, then drag. Lift to finish. Tap to fill or start moving right away to paint. Hold the example to pick a color. Double-tap it to reset both views. In landscape, tap Side by Side to see both pictures in full.
 - **Look for a sparkle among ten paints**　Every tray holds ten paints. Tap a sparkling paint on a picture tray to see where it goes in the example. When all ten match, one sparkle appears below the tray. A check shows your current color. The last three trays keep the same colors in the same places across pictures.
 - **Pick up where you left off in My Art**　Unfinished drawings and Korean handwriting appear first. Tap anywhere on a card marked Continue to resume. Finished pictures and saved copies are still there to view.
 - **Take your time choosing**　Press and release a new picture to open it, even after a long pause. Swiping through the pictures keeps the book open.
@@ -35,7 +36,6 @@ The current download is v2.0.23. The changes below are not yet available in that
 - **Bring a friend’s book back**　Open the trash in your parental settings to restore a friend. If the name is taken, a number is added while keeping as much of the original name as fits in eight characters. If copying earlier artwork fails to save, the selected friend and preview stay in place for another try.
 - **Choose a friend or a color with one finger**　Touching the friend list or palette with two fingers keeps your selection in place. If a new profile cannot be saved, try again or go back to the same page of friends.
 - **Flick through your picture book**　Tap All to fan out the cards in this book. Flick left or right to move past several pictures. Touch to stop. Tap a side card to bring it to the center, then tap the center picture with one finger to start. Touching the cards with two fingers keeps the book open on the selection screen.
-- **Zoom both pictures together**　Pinch or pan on either picture to see the same area in both. Double-tap the zoomed example to reset both views. In landscape, tap Side by Side to see both pictures in full. Hold the example to pick a color.
 - **Sharper pictures in your book**　Drafts, finished pictures and silhouettes stay sharp when you enlarge the window. Turn the tablet sideways to see three large pictures in a category. Come back to the picture you were viewing.
 - **Pick up where you left off**　Each stroke is saved when you lift your finger or pen. Small marks on a blank page now take less time to save. Choose the same profile and picture to continue. Rotating or pausing mid-erase cancels only the unfinished finger gesture.
 - **Choose your drawing hand**　Tap the three dots. The hand holding a brush shows which hand you can switch to. Tap the icon or the words to switch hands, change the background or open the delete preview. Deleting a drawing still requires confirmation.
