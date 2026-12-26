@@ -16,8 +16,8 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 15830635e344be8a04a56138c9be4b3b8c48d5fe866439f386177f4dae83be7e -->
-## Preview · v2.0.21
+<!-- cv-updates e86edcb13306d09890db8838abab209c16395f0f2f51d1fa895f23a58d0ef559 -->
+## Preview · v2.0.22
 
 **64 pictures and 32 Korean words**
 
@@ -27,6 +27,7 @@ The current download is v2.0.19. The changes below are not yet available in that
 |:---:|:---:|:---:|:---:|
 | Apple | Banana | Bosong&#x27;s Coral Garden | Jjonga and the Sea Turtle |
 
+- **Save a nickname with one tap**　On small screens, the Done button now stays in place while you tap it. After entering a nickname in portrait or landscape, tap Done once without closing the keyboard first.
 - **Choose a pen width next to the colors**　In landscape, find three pen widths in one column and the eraser, Undo and Redo in the next, below the colors. In portrait, the tools sit beside the colors. Outlined stroke samples make even pale colors easier to see.
 - **Bring a stroke back**　After you tap the curved left arrow to undo a change, tap the right arrow to redo it. Painting or erasing something new clears the redo history. Both arrows work only while the picture stays open.
 - **Return to the same page in My Art**　When you open a picture on the last page and come back, you return to that page. A brush marks unfinished drawings saved when you start over. A star marks finished ones. The delete preview shows the entire drawing even if you zoomed in.
