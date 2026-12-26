@@ -10,60 +10,41 @@ In First Colors a child hears 장화 and traces two syllables to open a picture 
 
 A free Korean-language app for Galaxy Tab. Once installed it works offline without sign-up, ads or in-app purchases.
 
-**[44-second film](https://yulepapa.github.io/cloud-village/en/watch/)**　·　[First collection of 32 pictures](https://yulepapa.github.io/cloud-village/en/#pictures)　·　[Printable PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)
+**[44-second film](https://yulepapa.github.io/cloud-village/en/watch/)**　·　[Browse both picture books](https://yulepapa.github.io/cloud-village/en/#pictures)　·　[Printable PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)
 
 **[Get the free APK · v2.0.23 · 43.8 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.23/CloudVillage-2.0.23.apk)**　·　[Visual installation guide](https://yulepapa.github.io/cloud-village/en/#install-steps)
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 4b2ae903629aeeb7e5e65e281714c866d07baac2653f2a78be1cf381ec1d845f -->
+<!-- cv-updates 1f463bfe85dc147b414929e956185131bc629bc1cb4a1a298314e053e2ec5f06 -->
 ## Preview · v2.0.32
 
 **64 pictures and 32 Korean words**
 
-The current download is v2.0.23. The changes below are not yet available in that version.
+The current download is v2.0.23.
 
-| [![Apple](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Banana](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Bosong&#x27;s Coral Garden](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/en/#updates) | [![Jjonga and the Sea Turtle](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/en/#updates) |
+- **Pan with one finger**　Hold a zoomed picture to move it. Start a stroke right away to paint.
+- **Follow the sparkle**　Each tray holds ten paints. A sparkle marks colors in the example.
+- **Pick up where you left off**　Tap Continue in My Art to return to a word or picture in progress.
+
+| [![Apple](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Banana](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Bosong&#x27;s Coral Garden](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Jjonga and the Sea Turtle](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) |
 |:---:|:---:|:---:|:---:|
 | Apple | Banana | Bosong&#x27;s Coral Garden | Jjonga and the Sea Turtle |
 
-- **Move a zoomed drawing with one finger**　Zoom in with two fingers, lift one and keep dragging. To move again, hold the paper until arrows appear, then drag. Lift to finish. Tap to fill or start moving right away to paint. Hold the example to pick a color. Double-tap it to reset both views. In landscape, tap Side by Side to see both pictures in full.
-- **Look for a sparkle among ten paints**　Every tray holds ten paints. Tap a sparkling paint on a picture tray to see where it goes in the example. When all ten match, one sparkle appears below the tray. A check shows your current color. The last three trays keep the same colors in the same places across pictures.
-- **Pick up where you left off in My Art**　Unfinished drawings and Korean handwriting appear first. Tap anywhere on a card marked Continue to resume. Finished pictures and saved copies are still there to view.
-- **Take your time choosing**　Press and release a new picture to open it, even after a long pause. Swiping through the pictures keeps the book open.
-- **Find the picture you just opened**　Go back to the page you were on, then tap All to see the picture you just opened in the centre. This also works when a picture appears on both the last page and the one before it.
-- **Try a cover change again**　If the default cover cannot be saved in the parental settings, you’ll still see the original cover and a message. Check the available storage and tap the same button again. Your child’s artwork stays in the book.
-- **Bring a friend’s book back**　Open the trash in your parental settings to restore a friend. If the name is taken, a number is added while keeping as much of the original name as fits in eight characters. If copying earlier artwork fails to save, the selected friend and preview stay in place for another try.
-- **Choose a friend or a color with one finger**　Touching the friend list or palette with two fingers keeps your selection in place. If a new profile cannot be saved, try again or go back to the same page of friends.
-- **Flick through your picture book**　Tap All to fan out the cards in this book. Flick left or right to move past several pictures. Touch to stop. Tap a side card to bring it to the center, then tap the center picture with one finger to start. Touching the cards with two fingers keeps the book open on the selection screen.
-- **Sharper pictures in your book**　Drafts, finished pictures and silhouettes stay sharp when you enlarge the window. Turn the tablet sideways to see three large pictures in a category. Come back to the picture you were viewing.
-- **Pick up where you left off**　Each stroke is saved when you lift your finger or pen. Small marks on a blank page now take less time to save. Choose the same profile and picture to continue. Rotating or pausing mid-erase cancels only the unfinished finger gesture.
-- **Choose your drawing hand**　Tap the three dots. The hand holding a brush shows which hand you can switch to. Tap the icon or the words to switch hands, change the background or open the delete preview. Deleting a drawing still requires confirmation.
-- **Save a nickname with one tap**　On small screens, the Done button now stays in place while you tap it. After entering a nickname in portrait or landscape, tap Done once without closing the keyboard first.
-- **Choose a pen width next to the colors**　In landscape, find three pen widths in one column and the eraser, Undo and Redo in the next, below the colors. In portrait, the tools sit beside the colors. Outlined stroke samples make even pale colors easier to see.
-- **Bring a stroke back**　After you tap the curved left arrow to undo a change, tap the right arrow to redo it. Painting or erasing something new clears the redo history. Both arrows work only while the picture stays open.
-- **Return to the same page in My Art**　When you open a picture on the last page and come back, you return to that page. A brush marks unfinished drawings saved when you start over. A star marks finished ones. The delete preview shows the entire drawing even if you zoomed in.
-- **Make an art card**　After coloring a spot, tap the star to add the title and today’s date. The full picture stays the same size even after you zoom or rotate the tablet. For finished pictures, choose Save in My Art, then preview the card. A parent can save it as a PNG. The child’s name stays off the card.
-- **Tap anywhere to start**　Tap anywhere on the opening screen to begin. Even a tap in the top right leaves your sound settings unchanged.
-- **Silhouettes for empty pages**　If a picture has no color yet or you erase the last bit, its silhouette returns in the book. You can continue writing where you left off. Colored drafts and finished artwork stay visible.
-- **Swipe through the colors**　The last page of colors connects to the first. Swipe in either direction to keep exploring. Tap the three dots to switch hands, change the background or delete a drawing.
-- **Erase a little or start over**　Rub with the eraser to remove just a little. To clear all the color, select the eraser, tap Erase All and confirm. Letter practice and finished pictures stay safe. To bring the color back, tap Undo right away before leaving the picture.
-- **Music and effects have separate switches**　Open Sound in Parent Settings to choose background music, sound effects and spoken words separately. Tap Listen on the tracing screen to hear the word again.
-
-[Explore the pictures and features](https://yulepapa.github.io/cloud-village/en/#updates)
+[Find a tip](https://yulepapa.github.io/cloud-village/en/#manual) · [Browse the books](https://yulepapa.github.io/cloud-village/en/#pictures)
 <!-- /cv-updates -->
 
 ## From the first stroke to the finished picture
 
 | Trace the word | Paint the boots | Find them in My Art |
 |:---:|:---:|:---:|
-| [![Trace 장화](docs/assets/parents/write-boots.webp)](https://yulepapa.github.io/cloud-village/en/#words) | [![Flat colors](docs/assets/parents/flat-7762db.webp)](https://yulepapa.github.io/cloud-village/en/#try) | [![My Art](docs/assets/studio/boots-7762db.webp)](https://yulepapa.github.io/cloud-village/en/#try) |
+| [![Trace 장화](docs/assets/parents/write-boots.webp)](https://yulepapa.github.io/cloud-village/en/#words) | [![Coloring in the app](docs/assets/edition/board-232.png)](https://yulepapa.github.io/cloud-village/en/#moments) | [![My Art](docs/assets/studio/boots-7762db.webp)](https://yulepapa.github.io/cloud-village/en/#try) |
 
 [Watch the three tracing previews](https://yulepapa.github.io/cloud-village/en/#words)　·　[Compare flat and finished colors](https://yulepapa.github.io/cloud-village/en/#try)
 
 **Paints on the drawing side**
 
-A tap puts the paints on the left and moves the example to the right so a left hand won’t cover it.
+Open the three dots and choose the left hand. This puts the paints on the left and moves the example to the right so a left hand won’t cover it.
 
 **Color stays inside the lines**
 

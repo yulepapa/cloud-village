@@ -59,7 +59,9 @@ function finishColor() {
 }
 split();
 let selected = 0;
-for (const color of all('.paint')) {
+const bootColors = all('.paint, .bootInk');
+$('.paintAlong').hidden = false;
+for (const color of bootColors) {
   color.onclick = async () => {
     const id = ++selected;
     const img = new Image();
@@ -74,15 +76,17 @@ for (const color of all('.paint')) {
       }
     }
     if (id !== selected) return;
+    $('#rainBoots').src = img.src;
     flat.src = plain.src;
     lit.src = img.src;
-    finishColor();
+    if (color.classList.contains('paint')) finishColor();
     const label = color.getAttribute('aria-label');
     lit.alt = t('호찌의 장화 색은 ' + label, 'Hojji’s boots in ' + label.toLowerCase());
-    const hue = ['노란', '보라색', '청록색', '분홍색', '빨간'][all('.paint').indexOf(color)];
+    $('#rainBoots').alt = lit.alt;
+    const hue = ['노란', '보라색', '청록색', '분홍색', '빨간'][all('.paint').findIndex(b=>b.dataset.hue===color.dataset.hue)];
     $('#announce').textContent = t('“' + hue + ' 장화를 신고 어디로 놀러 갈까?”',
       '“Where would you go in ' + label.toLowerCase() + ' boots?”');
-    all('.paint').forEach(b => press(b, b === color));
+    bootColors.forEach(b => press(b, b.dataset.hue === color.dataset.hue));
   };
 }
 
@@ -158,23 +162,113 @@ document.addEventListener('visibilitychange', () => {
   if (document.hidden) stopWriting();
 });
 
-const tiles = all('.picture');
+// One playground, three shareable stops. The original anchors still work.
+const stops = all('.modes a');
+function showActivity(hash) {
+  const active = stops.find(a => a.hash === hash);
+  if (!active) return;
+  for (const link of stops) {
+    $(link.hash).hidden = link !== active;
+    if (link === active) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  }
+  if (hash !== '#words') stopWriting();
+  $('#play').dataset.scene = hash.slice(1);
+}
+$('.modes').hidden = false;
+showActivity(stops.some(a=>a.hash === location.hash) ? location.hash : '#words');
+for (const link of stops) link.onclick = event => {
+  if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  showActivity(link.hash);
+  history.replaceState(history.state, '', link.hash);
+  syncLink();
+};
+window.addEventListener('hashchange', () => showActivity(location.hash));
+
+// A growing help index is separate from the three release highlights.
+const tipIndex = $('#manual');
+const query = $('#tipQuery');
+const topics = all('.topic');
+const tipStatus = $('#tipStatus');
+query.parentElement.hidden = false;
+function filterTips() {
+  const term = query.value.trim().toLowerCase().normalize().replace(/\s+/g,'');
+  let hits = 0;
+  for (const section of topics) {
+    let count = 0;
+    for (const tip of section.querySelectorAll('[data-tip]')) {
+      tip.hidden = !tip.textContent.toLowerCase().normalize().replace(/\s+/g,'').includes(term);
+      tip.open = false;
+      if (!tip.hidden) count++;
+    }
+    section.hidden = !count;
+    section.open = !!term && !!count;
+    hits += count;
+  }
+  tipStatus.hidden = !term;
+  tipStatus.textContent = hits ? t(hits+'건을 찾았어요', 'Results · '+hits)
+    : t('다른 낱말로 찾아보세요.', 'No matches. Try a different word.');
+}
+query.addEventListener('input',filterTips);
+function revealTip() {
+  if (location.hash === '#manual') {
+    tipIndex.open = true;
+    return;
+  }
+  if (!/^#tip-[a-z][a-z0-9-]*$/.test(location.hash)) return;
+  const tip = $(location.hash);
+  if (!tip) return;
+  query.value = '';
+  filterTips();
+  tipIndex.open = tip.closest('.topic').open = tip.open = true;
+  tip.querySelector('summary').focus({preventScroll:true});
+  tip.scrollIntoView({block:'center',behavior:'instant'});
+}
+window.addEventListener('hashchange',revealTip);
+window.addEventListener('pageshow',revealTip);
+for (const link of all('.highlight')) link.onclick = () => {
+  if (location.hash === link.hash) revealTip();
+};
+
+// Printed pages have a PDF and two views. In-app additions have a preview.
+const extra = $('.editionMore');
+const grid = $('#pictures .tiles');
 const books = all('[data-book-filter]');
-const count = 8;
+const tiles = [];
+const pages = [];
+const compact = matchMedia('(max-width: 740px)');
+for (const book of books) {
+  const group = all('.picture').filter(card => card.dataset.book === book.dataset.bookFilter);
+  tiles.push(...group);
+}
+function paginate() {
+  const count = compact.matches ? 4 : 8;
+  const first = pages[page]?.cards[0] || tiles[0];
+  pages.length = 0;
+  for (const book of books) {
+    const group = tiles.filter(card => card.dataset.book === book.dataset.bookFilter);
+    for (let i=0; i<group.length; i+=count)
+      pages.push({book, start:tiles.indexOf(group[i]), cards:group.slice(i,i+count)});
+  }
+  showPage(pages.findIndex(p=>p.cards.includes(first)));
+}
+grid.replaceChildren(...tiles);
+extra.remove();
+$('#pictures .kicker').textContent += t(' · 그림 '+tiles.length+'장',' · '+tiles.length+' PICTURES');
 let page = 0;
 function showPage(index) {
-  const total = Math.ceil(tiles.length/count);
-  page = (index+total)%total;
-  const detailed = page>=2;
-  books.forEach((b,i)=>press(b,i===Number(detailed)));
-  tiles.forEach((card,i) => {card.hidden = Math.floor(i/count)!==page;});
-  $('#bookLabel').textContent = detailed ? t('작은 부분까지 · 11~17칸','More detail · 11–17 shapes') :
-    t('큰 칸부터 · 2~7칸','Start big · 2–7 shapes');
-  $('#pager').textContent = (page*count+1)+'–'+((page+1)*count)+' / '+tiles.length;
-  $('#count').textContent = (page+1)+' / '+total;
+  page = (index+pages.length)%pages.length;
+  const {book,start,cards} = pages[page];
+  books.forEach(b=>press(b,b===book));
+  tiles.forEach(card => {card.hidden = !cards.includes(card);});
+  $('#bookLabel').textContent = book === books[0] ? t('큰 칸부터 차근차근','Start with big shapes') :
+    t('작은 부분까지 꼼꼼히','Explore the little details');
+  $('#pager').textContent = (start+1)+'–'+(start+cards.length)+' / '+tiles.length;
+  $('#count').textContent = (page+1)+' / '+pages.length;
 }
-books.forEach((button,i) => {
-  button.onclick = () => showPage(i*2);
+books.forEach(book => {
+  book.onclick = () => showPage(pages.findIndex(p=>p.book===book));
 });
 all('[data-step]').forEach(button => {
   button.onclick = () => {
@@ -194,13 +288,16 @@ function paintPicture() {
   const isSimple = item.dataset.book === 'a';
   $('#code').textContent = books[isSimple ? 0 : 1].textContent + ' · ' + item.querySelector('small').textContent;
   $('#detailTitle').textContent = title;
-  $('#question').textContent = item.dataset.question;
-  $('#which').textContent = Number(n)+' / '+tiles.length;
+  const printed = !item.classList.contains('extra');
+  $('.switch').hidden = $('#sheetSave').hidden = $('#sheetSave+small').hidden = !printed;
+  $('#question').textContent = item.dataset.question || t('이 그림을 칠한다면 어떤 색부터 써 볼까?', 'Which color would you try first?');
+  $('#which').textContent = (lid+1)+' / '+tiles.length;
   const sheet = $('#sheetSave');
-  sheet.href = new URL('../sheets/'+n+'.pdf', galleryPath);
+  if(printed) sheet.href = new URL('../sheets/'+n+'.pdf', galleryPath);
+  else sheet.removeAttribute('href');
   sheet.download = 'Cloud-Village-'+n+'.pdf';
-  art.alt = title+' · '+stages.find(b=>b.dataset.art===mode).textContent;
-  art.src = new URL(n+'-'+mode+'.webp', galleryPath);
+  art.alt = !printed ? title : title+' · '+stages.find(b=>b.dataset.art===mode).textContent;
+  art.src = !printed ? item.href : new URL(n+'-'+mode+'.webp', galleryPath);
   stages.forEach(b=>press(b,mode===b.dataset.art));
 }
 tiles.forEach((button,i) => {
@@ -236,8 +333,8 @@ detail.addEventListener('click',e=>{
   if (e.clientX < r.left || e.clientY < r.top || e.clientX > r.right || e.clientY > r.bottom) detail.close();
 });
 detail.addEventListener('close',()=>{
-  if (Math.floor(lid/count) !== page) {
-    showPage(Math.floor(lid/count));
+  if (!pages[page].cards.includes(tiles[lid])) {
+    showPage(pages.findIndex(p=>p.cards.includes(tiles[lid])));
     tiles[lid].focus({preventScroll:true});
   }
 });
@@ -255,8 +352,9 @@ function swipe(el, action) {
   },{passive:true});
 }
 swipe($('.zoomArt'), step);
-swipe($('.tiles'), n=>showPage(page+n));
-showPage(0);
+swipe(grid, n=>showPage(page+n));
+paginate();
+compact.addEventListener('change', paginate);
 document.documentElement.classList.add('enhanced');
 
 // Keep direct links to setup answers usable across languages and on reload.
