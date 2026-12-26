@@ -16,8 +16,8 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates e86edcb13306d09890db8838abab209c16395f0f2f51d1fa895f23a58d0ef559 -->
-## Preview · v2.0.22
+<!-- cv-updates e8c221e506380bb84c065a05238d42effcb340eb44f497b699a3d1da682665d3 -->
+## Preview · v2.0.23
 
 **64 pictures and 32 Korean words**
 
@@ -27,6 +27,7 @@ The current download is v2.0.19. The changes below are not yet available in that
 |:---:|:---:|:---:|:---:|
 | Apple | Banana | Bosong&#x27;s Coral Garden | Jjonga and the Sea Turtle |
 
+- **Pick up where you left off**　Each stroke is saved as soon as you lift your finger or pen. Reopen the same profile and picture to keep coloring. If the screen rotates or the app pauses while you are erasing with a finger, only the unfinished gesture is canceled.
 - **Save a nickname with one tap**　On small screens, the Done button now stays in place while you tap it. After entering a nickname in portrait or landscape, tap Done once without closing the keyboard first.
 - **Choose a pen width next to the colors**　In landscape, find three pen widths in one column and the eraser, Undo and Redo in the next, below the colors. In portrait, the tools sit beside the colors. Outlined stroke samples make even pale colors easier to see.
 - **Bring a stroke back**　After you tap the curved left arrow to undo a change, tap the right arrow to redo it. Painting or erasing something new clears the redo history. Both arrows work only while the picture stays open.
@@ -36,7 +37,7 @@ The current download is v2.0.19. The changes below are not yet available in that
 - **Silhouettes for empty pages**　If a picture has no color yet or you erase the last bit, its silhouette returns in the book. You can continue writing where you left off. Colored drafts and finished artwork stay visible.
 - **See both pictures side by side**　In landscape, tap the example or the side-by-side button to see both pictures at the same size. Tap the example again to enlarge your drawing. In either orientation, hold a colorable area on the example to pick its color for your pen.
 - **Three big pictures across**　Turn the tablet sideways to see three large pictures in a row. Swipe for more. The last page keeps nearby pictures in view if fewer than three remain. Find your picture again when you go back or turn the tablet upright.
-- **Keep your tools together**　The three pen tips show the color and stroke width. Swipe through the colors in a loop. Undo and the eraser sit below the pens. Tap the three dots to switch hands, change the background or delete a drawing.
+- **Swipe through the colors**　The last page of colors connects to the first. Swipe in either direction to keep exploring. Tap the three dots to switch hands, change the background or delete a drawing.
 - **Erase a little or start over**　Rub with the eraser to remove just a little. To clear all the color, select the eraser, tap Erase All and confirm. Letter practice and finished pictures stay safe. To bring the color back, tap Undo right away before leaving the picture.
 - **Music and effects have separate switches**　Use the music note and speaker on the opening screen to switch music and effects on or off. Tap Listen on the tracing screen to hear the word again. The coloring screen keeps the title on its own. Parents can control sound and spoken words in Settings.
 
