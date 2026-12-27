@@ -16,14 +16,14 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 41b6fc6aecafc46e4dca92d6ca713f54b5ffa05689d710c2f0d52cb18fdc50b9 -->
-## Preview · v2.0.45
+<!-- cv-updates ba48868bb8d24ec73fd3d3f3785f6e1ab9d6a1c46041f5cebe4e5377d01beae1 -->
+## Preview · v2.0.46
 
 **64 pictures and 32 Korean words**
 
 The current download is v2.0.32.
 
-- **Choose a cover, then a picture**　Tap the picture at the bottom, then choose one of eight cloud islands.
+- **Choose a cover, then a picture**　Tap the fire engine for vehicles or the whale for an ocean adventure.
 - **Draw with either hand**　Switch hands and keep the brush widths and eraser within easy reach.
 - **Trace from where you stopped**　See just the rest of the stroke while your own blue line stays visible.
 
