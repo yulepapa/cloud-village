@@ -16,16 +16,16 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 573112b239d1b0ff4b691909f182964f8b5bcb7347d2f7097ce7ff0e71ab5f77 -->
-## Preview · v2.0.38
+<!-- cv-updates ded5e956fcbf78a5b3fdfdc97e7de048739151d284083fa08690b701514b6af1 -->
+## Preview · v2.0.39
 
 **64 pictures and 32 Korean words**
 
 The current download is v2.0.32.
 
+- **Tap the center picture to start**　Open a book and tap the picture in the middle to start.
 - **Draw with either hand**　Switch hands and keep the brush widths and eraser within easy reach.
 - **Trace from where you stopped**　See just the rest of the stroke while your own blue line stays visible.
-- **Pan with one finger**　A tiny wobble as you hold a zoomed picture to move it won&#x27;t leave a mark.
 
 | [![Apple](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Banana](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Bosong&#x27;s Coral Garden](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Jjonga and the Sea Turtle](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) |
 |:---:|:---:|:---:|:---:|
