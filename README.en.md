@@ -16,14 +16,14 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates ce67ea80287920bd896ec80aa420b2b32584fa12563f020da6a302df4f3fb99f -->
-## Preview · v2.0.42
+<!-- cv-updates 51180660353c0fbd5d64449bacfffaeae7a39ca37b7f77b172f0c7e95cdc1390 -->
+## Preview · v2.0.43
 
 **64 pictures and 32 Korean words**
 
 The current download is v2.0.32.
 
-- **Tap the center picture to start**　Tap a side picture to center it, then tap again to start.
+- **Find a book by its cover**　Match the bunny or mushroom umbrella to a book. Tap the starred frame for My Art.
 - **Draw with either hand**　Switch hands and keep the brush widths and eraser within easy reach.
 - **Trace from where you stopped**　See just the rest of the stroke while your own blue line stays visible.
 
