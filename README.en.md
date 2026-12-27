@@ -16,8 +16,8 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 9a6d62588ac64bf59bc558d41811eaa881cd5fa160dc6c582856887878827d7a -->
-## Preview · v2.0.35
+<!-- cv-updates 39cb9f4f30d5618df2a5486383505d1a3feb25df93a4ceca3047eb1c25e06c4a -->
+## Preview · v2.0.36
 
 **64 pictures and 32 Korean words**
 
@@ -25,7 +25,7 @@ The current download is v2.0.32.
 
 - **Pan with one finger**　A tiny wobble as you hold a zoomed picture to move it won&#x27;t leave a mark.
 - **Follow the sparkle**　Each tray still holds ten paints, with fewer look-alikes beside the sparkling colors.
-- **Pick up where you left off**　Tap-filled areas keep their edges when you come back to a picture.
+- **Find the little details**　Look for the blue pattern on the kite and the glint on the pearl.
 
 | [![Apple](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Banana](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Bosong&#x27;s Coral Garden](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Jjonga and the Sea Turtle](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) |
 |:---:|:---:|:---:|:---:|
