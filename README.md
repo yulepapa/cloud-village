@@ -16,15 +16,15 @@
 
 제작자가 GitHub에서 직접 배포하는 APK입니다. Google Play에 등록되지 않았습니다.
 
-<!-- cv-updates f64bcb859cd0211c567cf55dfa45eed071bb4c78a76dbc9f86ee11c16676636f -->
-## 다음 버전 미리 보기 · v2.0.33
+<!-- cv-updates 7861e12a0723fd1c9c83021dd690009c1bc9e8fb281929894b3c52be866107ba -->
+## 다음 버전 미리 보기 · v2.0.34
 
 **그림 64장과 한글 낱말 32개**
 
 현재 공개 버전은 v2.0.32입니다.
 
 - **한 손가락으로 옮겨요**　확대한 그림을 꾹 누를 때 손끝이 살짝 흔들려도 선이 남지 않아요.
-- **반짝이는 색을 찾아요**　예시에 쓰인 색을 물감 열 개 중에서 바로 찾을 수 있어요.
+- **반짝이는 색을 찾아요**　그림 색과 비슷한 자유 색을 바꿔 열 칸에서 더 쉽게 찾을 수 있어요.
 - **그리던 곳에서 이어 가요**　내 작품의 ‘이어 하기’를 누르면 쓰던 글자나 그림이 열려요.
 
 | [![사과](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![바나나](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![보송이의 산호 정원](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![쫑아와 바다거북](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/#pictures) |
