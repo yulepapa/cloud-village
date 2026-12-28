@@ -6,24 +6,24 @@
 
 Ages 5–9  ·  32 Korean words  ·  64 pictures  ·  Finger or S Pen
 
-In First Colors a child hears 장화 and traces two syllables to open a picture of Hojji in rain boots. Little Details goes straight to coloring.
+Listen to 장화, the Korean word for rain boots, and trace the letters. What color should Hojji’s boots be today?
 
 A free Korean-language app for Galaxy Tab. Once installed it works offline without sign-up, ads or in-app purchases.
 
-**[One-minute film](https://yulepapa.github.io/cloud-village/en/watch/)**　·　[Browse both picture books](https://yulepapa.github.io/cloud-village/en/#pictures)　·　[Printable PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)
+**[One-minute film](https://yulepapa.github.io/cloud-village/en/watch/)**　·　[Browse the pictures](https://yulepapa.github.io/cloud-village/en/#pictures)　·　[Printable PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-en.pdf)
 
 **[Get the free APK · v2.0.32 · 43.8 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.32/CloudVillage-2.0.32.apk)**　·　[Visual installation guide](https://yulepapa.github.io/cloud-village/en/#install-steps)
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 0635da36ee58626f871cdff1472e883c6a213cc4a5649c333ca777a05d407e60 -->
-## Preview · v2.0.50
+<!-- cv-updates b893dbb87379311f18ad756210e4b0c98bd48bd1e238f7a5de68c7e0e580182a -->
+## Preview · v2.0.51
 
 **64 pictures and 32 Korean words**
 
 The current download is v2.0.32.
 
-- **Pick a book by its pencil or brush**　The pencil starts with tracing. The brush takes you straight to coloring.
+- **Tap a picture to color or a word to trace**　All 64 pictures open in one book. Tap a word with a pencil to practice writing.
 - **Your work stays in the picture book**　Keep coloring on the same page or swipe through your finished pictures.
 - **Your art in the village sky**　Tap your finished art in the book to see it up close in the village sky.
 

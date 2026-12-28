@@ -6,24 +6,24 @@
 
 5~9세  ·  한글 낱말 32개  ·  색칠 도안 64장  ·  손가락과 S펜
 
-쓱쓱 그림책에서 ‘장화’를 듣고 한 획씩 쓰면 호찌가 나와요. 오늘은 그림부터 칠하고 싶다면 꼼꼼 그림책을 펼쳐 보세요.
+‘장화’를 듣고 한 획씩 따라 쓰거나 호찌의 장화에 오늘 좋아하는 색을 칠해 보세요.
 
 갤럭시 탭에서 즐기는 무료 앱이에요. 한 번 설치하면 인터넷 없이 그릴 수 있어요. 회원 가입이나 광고도 없고 앱 안에서 따로 살 것도 없어요.
 
-**[1분 소개 영상](https://yulepapa.github.io/cloud-village/watch/)**　·　[그림책 두 권 둘러보기](https://yulepapa.github.io/cloud-village/#pictures)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)
+**[1분 소개 영상](https://yulepapa.github.io/cloud-village/watch/)**　·　[색칠 도안 둘러보기](https://yulepapa.github.io/cloud-village/#pictures)　·　[그림책 PDF](https://yulepapa.github.io/cloud-village/assets/cloud-village-ko.pdf)
 
 **[무료 APK 받기 · v2.0.32 · 43.8 MB](https://github.com/yulepapa/cloud-village/releases/download/v2.0.32/CloudVillage-2.0.32.apk)**　·　[그림으로 보는 설치 순서](https://yulepapa.github.io/cloud-village/#install-steps)
 
 제작자가 GitHub에서 직접 배포하는 APK입니다. Google Play에 등록되지 않았습니다.
 
-<!-- cv-updates 148adda26fa3c728605bb6d83a413c7b07c18ba9ca7e3565fef5ba2a0aa56ae6 -->
-## 다음 버전 미리 보기 · v2.0.50
+<!-- cv-updates ae25b4303664c6d19993703fdc673bbe95f43a64be2d527fb8aa708f742f6f61 -->
+## 다음 버전 미리 보기 · v2.0.51
 
 **그림 64장과 한글 낱말 32개**
 
 현재 공개 버전은 v2.0.32입니다.
 
-- **연필과 붓으로 그림책을 골라요**　연필은 글씨부터, 붓은 바로 색칠해요. 책갈피와 버튼에 같은 표시가 있어요.
+- **그림은 색칠하고 낱말은 따라 써요**　한 권에서 그림을 누르면 바로 색칠하고, 연필이 있는 낱말을 누르면 따라 써요.
 - **내가 칠한 그림이 그림책에 남아요**　그림책에서 바로 이어 그리고, 완성한 그림도 넘겨 봐요.
 - **내 그림이 구름마을 하늘에 떠요**　그림책에서 내가 칠한 그림을 누르면 마을 하늘에 크게 떠요.
 
