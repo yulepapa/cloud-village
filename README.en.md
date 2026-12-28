@@ -16,15 +16,15 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 314cbfde88c53304246953c968bdbcac58662dada22bd45f91bdf5a8fa06b485 -->
-## Preview · v2.0.54
+<!-- cv-updates b7bcf7ea9c3744ba185d2767fc7ed270293c99e86aa151c6f5ae1450a071707a -->
+## Preview · v2.0.58
 
-**64 pictures and 32 Korean words**
+**64 pictures and 63 Korean words**
 
 The current download is v2.0.32.
 
 - **Choose a friend to draw with**　Little pictures help friends recognize their own animal, even when it’s a twin.
-- **Tap a picture to color or a word to trace**　Swipe through pictures or tap the cloud islands to see all 16 topics.
+- **Tap a picture to color or a word to trace**　Tap any of the 64 pictures to paint, or the word below it to trace.
 - **Find a spot to color**　The little hand can help again after you undo your first color.
 
 | [![Apple](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Banana](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Bosong&#x27;s Coral Garden](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Jjonga and the Sea Turtle](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) |
@@ -44,7 +44,7 @@ The current download is v2.0.32.
 
 **Paints on the drawing side**
 
-Open the three dots and choose the left hand. This puts the paints on the left and moves the example to the right so a left hand won’t cover it.
+Tap the left hand holding a brush to move the paints to the left and the example to the right. If you don’t see a hand, open the three dots first.
 
 **Color stays inside the lines**
 

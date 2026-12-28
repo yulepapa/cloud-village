@@ -16,15 +16,15 @@
 
 제작자가 GitHub에서 직접 배포하는 APK입니다. Google Play에 등록되지 않았습니다.
 
-<!-- cv-updates d03504ccdf46b9e3a7faad5742f732a004f9201f43b62eeaf918140cf095ca77 -->
-## 다음 버전 미리 보기 · v2.0.54
+<!-- cv-updates dc1fbaa519bc15026c5cb823893e5e8f4531a3f8d897af6039305c874394f56c -->
+## 다음 버전 미리 보기 · v2.0.58
 
-**그림 64장과 한글 낱말 32개**
+**그림 64장과 한글 낱말 63개**
 
 현재 공개 버전은 v2.0.32입니다.
 
 - **함께 그릴 친구를 골라요**　같은 동물을 골라도 작은 그림으로 내 친구를 알아봐요.
-- **그림은 색칠하고 낱말은 따라 써요**　그림을 밀어 고르고, 아래 구름섬을 한 번 눌러 주제 16개를 펼쳐요.
+- **그림은 색칠하고 낱말은 따라 써요**　그림 64장 어디에서든 그림은 색칠하고, 낱말은 따라 써요.
 - **처음 칠할 곳을 찾아요**　첫 색을 취소해도 손 모양이 다시 칠할 곳을 알려 줄 수 있어요.
 
 | [![사과](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![바나나](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![보송이의 산호 정원](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![쫑아와 바다거북](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/#pictures) |
@@ -44,7 +44,7 @@
 
 **왼손으로 그릴 땐 물감도 왼쪽에**
 
-점 세 개를 열고 왼손으로 붓을 든 그림을 누르면 예시가 오른쪽으로 옮겨 가요. 왼손으로 칠하는 동안에도 그림을 볼 수 있어요.
+왼손으로 붓을 든 그림을 누르면 물감이 왼쪽으로, 예시가 오른쪽으로 옮겨 가요. 손 모양이 안 보이면 먼저 점 세 개를 열어 보세요.
 
 **선을 넘어도 색은 칸 안에**
 
