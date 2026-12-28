@@ -16,16 +16,16 @@
 
 제작자가 GitHub에서 직접 배포하는 APK입니다. Google Play에 등록되지 않았습니다.
 
-<!-- cv-updates be33a61ace99e6abaf0dc7188e8285b1d49eefe570d5519722c0d0f01dc92b48 -->
-## 다음 버전 미리 보기 · v2.0.47
+<!-- cv-updates 54ee6795b8337edb0a422aca5a118bcd1d6c5b82e43f495eaf0ba94ec7eef47d -->
+## 다음 버전 미리 보기 · v2.0.48
 
 **그림 64장과 한글 낱말 32개**
 
 현재 공개 버전은 v2.0.32입니다.
 
-- **구름섬으로 내 친구를 찾아요**　똑같이 생긴 두 친구도 해바라기와 열기구로 구분해요.
-- **멈춘 곳부터 따라 써요**　어디서 쓸지 헷갈리면 주황색 동그라미를 찾아요.
-- **예시에서 색을 가져와요**　손 모양을 따라 예시 그림의 색을 꾹 눌러 보세요.
+- **도화지를 더 넓게 써요**　태블릿을 어느 쪽으로 돌려도 도화지가 넓게 펼쳐져요.
+- **멈춘 곳부터 따라 써요**　오른쪽 위에서 낱말을 듣고 아래에서 쓰는 순서를 확인해요.
+- **완성한 그림이 하늘에 떠요**　마지막 칸을 채우면 붓과 물감이 잠시 사라져요.
 
 | [![사과](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![바나나](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![보송이의 산호 정원](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![쫑아와 바다거북](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/#pictures) |
 |:---:|:---:|:---:|:---:|

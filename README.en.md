@@ -16,16 +16,16 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 6b058b63e29f44325c71033f60f53e8235bdf9605b0c662d970e44f29689e263 -->
-## Preview · v2.0.47
+<!-- cv-updates 4ecd17b6fdc44cee3fc05862c842440a1149532b140eb2405104822cd3e939a9 -->
+## Preview · v2.0.48
 
 **64 pictures and 32 Korean words**
 
 The current download is v2.0.32.
 
-- **Spot your friend by their island**　Look for a sunflower or a balloon to tell matching friends apart.
-- **Trace from where you stopped**　If you miss the start, look for the orange ring.
-- **Pick a color from the picture**　Follow the hand and hold a color in the example picture.
+- **More room to color**　Turn the tablet either way for a bigger drawing area.
+- **Trace from where you stopped**　Hear the word at the top right. Watch the next stroke with Show me below.
+- **See your picture in the sky**　Fill the last space and the brushes and paints slip out of sight.
 
 | [![Apple](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Banana](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Bosong&#x27;s Coral Garden](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Jjonga and the Sea Turtle](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) |
 |:---:|:---:|:---:|:---:|
