@@ -16,16 +16,16 @@
 
 제작자가 GitHub에서 직접 배포하는 APK입니다. Google Play에 등록되지 않았습니다.
 
-<!-- cv-updates d5efcacc689267aace4fc3aca6d5f9e73ad28c0b1197982ce5cdc9bc5b1104d1 -->
-## 다음 버전 미리 보기 · v2.0.52
+<!-- cv-updates a4ae30cccb97e898060c0819246dea667d4d2438bed91b416587ef717f19c692 -->
+## 다음 버전 미리 보기 · v2.0.53
 
 **그림 64장과 한글 낱말 32개**
 
 현재 공개 버전은 v2.0.32입니다.
 
+- **함께 그릴 친구를 골라요**　함께 그릴 친구를 고르면 바로 그림책이 열려요.
 - **그림은 색칠하고 낱말은 따라 써요**　그림을 밀어 고르고, 아래 구름섬을 한 번 눌러 주제 16개를 펼쳐요.
-- **내가 칠한 그림이 그림책에 남아요**　그림책에서 바로 이어 그리고, 완성한 그림도 넘겨 봐요.
-- **내 그림이 구름마을 하늘에 떠요**　그림책에서 내가 칠한 그림을 누르면 마을 하늘에 크게 떠요.
+- **처음 칠할 곳을 찾아요**　첫 색칠이 막히면 손 모양이 칠할 곳을 알려 줘요.
 
 | [![사과](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![바나나](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![보송이의 산호 정원](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![쫑아와 바다거북](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/#pictures) |
 |:---:|:---:|:---:|:---:|
