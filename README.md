@@ -16,16 +16,16 @@
 
 제작자가 GitHub에서 직접 배포하는 APK입니다. Google Play에 등록되지 않았습니다.
 
-<!-- cv-updates 54ee6795b8337edb0a422aca5a118bcd1d6c5b82e43f495eaf0ba94ec7eef47d -->
-## 다음 버전 미리 보기 · v2.0.48
+<!-- cv-updates 39aae8e99f29279f4afb37ba78ceb811668e31c456572d3aca336100dfeea00f -->
+## 다음 버전 미리 보기 · v2.0.49
 
 **그림 64장과 한글 낱말 32개**
 
 현재 공개 버전은 v2.0.32입니다.
 
+- **내가 칠한 그림이 그림책에 남아요**　그림책에서 바로 이어 그리고, 완성한 그림도 넘겨 봐요.
+- **완성한 그림이 하늘에 떠요**　완성한 그림이 하늘에 뜰 때 톡 누르면 오래 볼 수 있어요.
 - **도화지를 더 넓게 써요**　태블릿을 어느 쪽으로 돌려도 도화지가 넓게 펼쳐져요.
-- **멈춘 곳부터 따라 써요**　오른쪽 위에서 낱말을 듣고 아래에서 쓰는 순서를 확인해요.
-- **완성한 그림이 하늘에 떠요**　마지막 칸을 채우면 붓과 물감이 잠시 사라져요.
 
 | [![사과](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![바나나](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![보송이의 산호 정원](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![쫑아와 바다거북](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/#pictures) |
 |:---:|:---:|:---:|:---:|
@@ -36,7 +36,7 @@
 
 ## 한글 쓰기와 색칠을 한 그림에서 이어 가요
 
-| 한 획씩 따라 쓰고 | 장화를 칠하면 | 내 작품에 남아요 |
+| 한 획씩 따라 쓰고 | 장화를 칠하면 | 그림책에 남아요 |
 |:---:|:---:|:---:|
 | [![한글 따라 쓰기](docs/assets/parents/write-boots.webp)](https://yulepapa.github.io/cloud-village/#words) | [![아이가 칠한 색](docs/assets/edition/board-232.png)](https://yulepapa.github.io/cloud-village/#moments) | [![내 작품](docs/assets/studio/boots-7762db.webp)](https://yulepapa.github.io/cloud-village/#try) |
 
@@ -52,7 +52,7 @@
 
 **마지막에 남은 작은 틈은 자동으로**
 
-거의 다 칠하고 잠시 손을 떼면 장화 밑창에 남은 작은 틈이 채워져요. 완성한 그림은 **내 작품**에 모여요.
+거의 다 칠하고 잠시 손을 떼면 장화 밑창에 남은 작은 틈이 채워져요. 그림책에서 별이 붙은 그림을 누르면 완성한 장화를 크게 볼 수 있어요.
 
 [호찌의 장화 · 1분 영상 보기](https://yulepapa.github.io/cloud-village/watch/) · 소리가 나지 않으면 화면을 누르고 스피커를 켜 주세요
 
