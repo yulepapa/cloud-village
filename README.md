@@ -16,16 +16,16 @@
 
 제작자가 GitHub에서 직접 배포하는 APK입니다. Google Play에 등록되지 않았습니다.
 
-<!-- cv-updates ef6192bd8b199230e8ad7b003acb19c3445eaa8e2d29bb5174a61b149e98b6e9 -->
-## 다음 버전 미리 보기 · v2.0.46
+<!-- cv-updates be33a61ace99e6abaf0dc7188e8285b1d49eefe570d5519722c0d0f01dc92b48 -->
+## 다음 버전 미리 보기 · v2.0.47
 
 **그림 64장과 한글 낱말 32개**
 
 현재 공개 버전은 v2.0.32입니다.
 
-- **표지로 책을 고르고 그림을 열어요**　소방차를 톡 누르면 탈것으로, 고래를 누르면 바다로 떠나요.
-- **어느 손으로도 편하게 그려요**　왼손과 오른손을 바꿔도 붓과 지우개를 가까이에서 찾을 수 있어요.
-- **멈춘 곳부터 따라 써요**　파란 선은 그대로 두고, 아직 쓰지 않은 부분만 보여 줘요.
+- **구름섬으로 내 친구를 찾아요**　똑같이 생긴 두 친구도 해바라기와 열기구로 구분해요.
+- **멈춘 곳부터 따라 써요**　어디서 쓸지 헷갈리면 주황색 동그라미를 찾아요.
+- **예시에서 색을 가져와요**　손 모양을 따라 예시 그림의 색을 꾹 눌러 보세요.
 
 | [![사과](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![바나나](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![보송이의 산호 정원](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![쫑아와 바다거북](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/#pictures) |
 |:---:|:---:|:---:|:---:|
