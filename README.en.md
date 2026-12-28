@@ -16,16 +16,16 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 0bae28fcdac98da2d1e3bbc7e35a1c73250bf059ceae2c84eabc790d911fe55a -->
-## Preview · v2.0.49
+<!-- cv-updates 0635da36ee58626f871cdff1472e883c6a213cc4a5649c333ca777a05d407e60 -->
+## Preview · v2.0.50
 
 **64 pictures and 32 Korean words**
 
 The current download is v2.0.32.
 
+- **Pick a book by its pencil or brush**　The pencil starts with tracing. The brush takes you straight to coloring.
 - **Your work stays in the picture book**　Keep coloring on the same page or swipe through your finished pictures.
-- **See your picture in the sky**　Tap while your finished picture floats in the sky to keep it on screen.
-- **More room to color**　Turn the tablet either way for a bigger drawing area.
+- **Your art in the village sky**　Tap your finished art in the book to see it up close in the village sky.
 
 | [![Apple](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Banana](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Bosong&#x27;s Coral Garden](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Jjonga and the Sea Turtle](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) |
 |:---:|:---:|:---:|:---:|
