@@ -16,8 +16,8 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates ff3fc4893bd2de9c9560f57bb4e8cec486f8282904acde7dbba2ca2a7ad4744a -->
-## Preview · v2.0.61
+<!-- cv-updates 1eaf7450e3eea7339806699a9e35058e53f60ef43ddd6fef496ba8afc01953d3 -->
+## Preview · v2.0.62
 
 **64 pictures and 63 Korean words**
 

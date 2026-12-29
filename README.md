@@ -16,8 +16,8 @@
 
 제작자가 GitHub에서 직접 배포하는 APK입니다. Google Play에 등록되지 않았습니다.
 
-<!-- cv-updates 2e2e7f9de588b7cfeb6ac21c743e87040a40a31190832fd6a53d63e9e6633e64 -->
-## 다음 버전 미리 보기 · v2.0.61
+<!-- cv-updates 44f8bc9c7956f1e6727b225c94b9d7ed06105686fb5c57a2e0fca7407a3069ee -->
+## 다음 버전 미리 보기 · v2.0.62
 
 **그림 64장과 한글 낱말 63개**
 
