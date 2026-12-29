@@ -16,10 +16,12 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 12dbd2442f2515912c5b7e4b9136d1f9f6e9aab11f5282c7386d6f4dd00740a4 -->
-## What’s new · v2.0.59
+<!-- cv-updates ff3fc4893bd2de9c9560f57bb4e8cec486f8282904acde7dbba2ca2a7ad4744a -->
+## Preview · v2.0.61
 
 **64 pictures and 63 Korean words**
+
+The current download is v2.0.59.
 
 - **Choose a friend to draw with**　Little pictures help friends recognize their own animal, even when it’s a twin.
 - **Tap a picture to color or a word to trace**　Finish tracing a word and its picture opens automatically.
