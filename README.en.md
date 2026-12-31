@@ -16,8 +16,8 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 1eaf7450e3eea7339806699a9e35058e53f60ef43ddd6fef496ba8afc01953d3 -->
-## Preview · v2.0.62
+<!-- cv-updates 81e47ae47b02d532c7e6fd5990cded5f6ff5986f1abc4e03b865b05ac213aa33 -->
+## Preview · v2.0.63
 
 **64 pictures and 63 Korean words**
 
@@ -25,7 +25,7 @@ The current download is v2.0.59.
 
 - **Choose a friend to draw with**　Little pictures help friends recognize their own animal, even when it’s a twin.
 - **Tap a picture to color or a word to trace**　Finish tracing a word and its picture opens automatically.
-- **Find a spot to color**　The little hand can help again after you undo your first color.
+- **Follow the sparkle**　The pencil you pick slides down. A little star marks each color in the picture.
 
 | [![Apple](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Banana](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Bosong&#x27;s Coral Garden](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Jjonga and the Sea Turtle](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) |
 |:---:|:---:|:---:|:---:|
