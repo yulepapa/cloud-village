@@ -16,8 +16,8 @@
 
 제작자가 GitHub에서 직접 배포하는 APK입니다. Google Play에 등록되지 않았습니다.
 
-<!-- cv-updates ff55287eb097eea2c125e153bdd6c8f640e748891ec958b27f2a70738dc91dfc -->
-## 다음 버전 미리 보기 · v2.0.64
+<!-- cv-updates 4e384e2ed5673491f8a40a154f215f29d2538fb49a1b5bb69b2542a29eeb6e52 -->
+## 다음 버전 미리 보기 · v2.0.65
 
 **그림 64장과 한글 낱말 63개**
 
@@ -25,7 +25,7 @@
 
 - **함께 그릴 친구를 골라요**　같은 동물을 골라도 작은 그림으로 내 친구를 알아봐요.
 - **그림은 색칠하고 낱말은 따라 써요**　낱말을 다 쓰면 같은 그림이 저절로 열려요.
-- **반짝이는 색을 찾아요**　색연필을 고르면 앞으로 쏙 나와요. 작은 별은 그림에 쓰인 색이에요.
+- **색연필을 뒤집어 지워요**　고른 연필의 분홍색 끝을 누르면 지우개가 돼요. 다시 누르면 색칠해요.
 
 | [![사과](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![바나나](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![보송이의 산호 정원](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![쫑아와 바다거북](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/#pictures) |
 |:---:|:---:|:---:|:---:|
