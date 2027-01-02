@@ -16,13 +16,15 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 222a34a89f4f2c7fc8d21355f6a7c7d1801f072b5ac001fe854ce8858c038223 -->
-## What’s new · v2.0.67
+<!-- cv-updates 8d42ca618e35c0dea00b99d8ea65a2c53b769f7b8c5512554f390601330f3e57 -->
+## Preview · v2.0.76
 
 **64 pictures and 63 Korean words**
 
-- **Ten pencils in a row**　In portrait, each of the three trays fits in a single row on your phone.
-- **More room to trace**　Short words fill more of the page. Start at the orange ring.
+The current download is v2.0.67.
+
+- **Nine colors and an eraser**　Swipe to change pencils. The eraser stays in the last slot.
+- **See the word before writing**　Tap a word to hear it or a picture to start tracing.
 - **Compare your picture with the example**　Tap the example to see both pictures at the same size. Tap it again to go back.
 
 | [![Apple](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Banana](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Bosong&#x27;s Coral Garden](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Jjonga and the Sea Turtle](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) |
@@ -42,7 +44,7 @@ The creator distributes this APK directly on GitHub. It is not listed on Google 
 
 **Paints on the drawing side**
 
-Tap the body of the selected pencil again to open the tools. Tap the hand holding a brush to swap the pencils and the example picture.
+At normal zoom, swipe the example picture left or right to swap sides with the pencils.
 
 **Color stays inside the lines**
 
