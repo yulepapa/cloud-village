@@ -16,14 +16,16 @@
 
 제작자가 GitHub에서 직접 배포하는 APK입니다. Google Play에 등록되지 않았습니다.
 
-<!-- cv-updates d1d982980a847481229f597c59f2c057f4668544bc7519565122af17b8b51fa7 -->
-## 새로워진 구름마을 · v2.0.66
+<!-- cv-updates a5b6b774e5e33a8921c3e8fdcd0ef65063a99b02d3f2a834de83d81ecfd93c88 -->
+## 다음 버전 미리 보기 · v2.0.67
 
 **그림 64장과 한글 낱말 63개**
 
-- **색연필을 뒤집어 지워요**　선택한 연필의 분홍색 끝을 누르면 지워요. 몸통을 다시 누르면 도구가 열려요.
-- **손으로 휘리릭 넘겨요**　세로에서는 위의 작은 그림을, 가로에서는 옆 그림을 눌러 골라요.
-- **소리를 바로 켜고 꺼요**　친구 화면의 설정에서 음악, 효과음, 낱말 읽기를 따로 켜고 꺼요.
+현재 공개 버전은 v2.0.66입니다.
+
+- **색연필 열 자루를 한 줄에**　휴대폰을 세로로 들면 세 쪽 모두 색연필이 한 줄로 보여요.
+- **한 글자도 크게 따라 써요**　짧은 낱말은 글씨가 커져요. 주황색 고리에서 시작해 보세요.
+- **예시와 내 그림을 한눈에**　예시를 톡 누르면 두 그림이 같은 크기로 보여요. 다시 누르면 돌아와요.
 
 | [![사과](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![바나나](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![보송이의 산호 정원](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![쫑아와 바다거북](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/#pictures) |
 |:---:|:---:|:---:|:---:|
