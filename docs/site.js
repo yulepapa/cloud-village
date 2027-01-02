@@ -414,7 +414,7 @@ if (window.crypto?.subtle && window.File?.prototype.arrayBuffer) {
       if (id !== pickID) return;
       const hex = Array.from(hash, x => x.toString(16).padStart(2,'0')).join('');
       if (hex !== digest) return fileState('different',fail);
-      fileState('match', t('구름마을 v2.0.66 원본과 일치해요. 내 파일 → 다운로드에서 이 파일을 열어 주세요.', 'This matches the original Cloud Village v2.0.66 APK. Open it in My Files → Downloads.'));
+      fileState('match', t('구름마을 v2.0.67 원본과 일치해요. 내 파일 → 다운로드에서 이 파일을 열어 주세요.', 'This matches the original Cloud Village v2.0.67 APK. Open it in My Files → Downloads.'));
     } catch {
       if (id === pickID) fileState('error',manual);
     }
