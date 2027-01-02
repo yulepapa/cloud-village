@@ -16,16 +16,16 @@
 
 제작자가 GitHub에서 직접 배포하는 APK입니다. Google Play에 등록되지 않았습니다.
 
-<!-- cv-updates 4e384e2ed5673491f8a40a154f215f29d2538fb49a1b5bb69b2542a29eeb6e52 -->
-## 다음 버전 미리 보기 · v2.0.65
+<!-- cv-updates 83aecd02ef8364e847373c837d77be5a11966ad2b5fe04cefc94329de185b556 -->
+## 다음 버전 미리 보기 · v2.0.66
 
 **그림 64장과 한글 낱말 63개**
 
 현재 공개 버전은 v2.0.59입니다.
 
-- **함께 그릴 친구를 골라요**　같은 동물을 골라도 작은 그림으로 내 친구를 알아봐요.
-- **그림은 색칠하고 낱말은 따라 써요**　낱말을 다 쓰면 같은 그림이 저절로 열려요.
-- **색연필을 뒤집어 지워요**　고른 연필의 분홍색 끝을 누르면 지우개가 돼요. 다시 누르면 색칠해요.
+- **색연필을 뒤집어 지워요**　선택한 연필의 분홍색 끝을 누르면 지워요. 몸통을 다시 누르면 도구가 열려요.
+- **손으로 휘리릭 넘겨요**　세로에서는 위의 작은 그림을, 가로에서는 옆 그림을 눌러 골라요.
+- **소리를 바로 켜고 꺼요**　친구 화면의 설정에서 음악, 효과음, 낱말 읽기를 따로 켜고 꺼요.
 
 | [![사과](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![바나나](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![보송이의 산호 정원](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/#pictures) | [![쫑아와 바다거북](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/#pictures) |
 |:---:|:---:|:---:|:---:|
@@ -44,7 +44,7 @@
 
 **왼손으로 그릴 땐 물감도 왼쪽에**
 
-왼손으로 붓을 든 그림을 누르면 물감이 왼쪽으로, 예시가 오른쪽으로 옮겨 가요. 손 모양이 안 보이면 먼저 점 세 개를 열어 보세요.
+선택한 색연필의 몸통을 다시 눌러 도구를 펼쳐요. 붓을 든 손을 누르면 색연필과 예시 그림이 자리를 바꿔요.
 
 **선을 넘어도 색은 칸 안에**
 

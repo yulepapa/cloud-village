@@ -16,16 +16,16 @@ A free Korean-language app for Galaxy Tab. Once installed it works offline witho
 
 The creator distributes this APK directly on GitHub. It is not listed on Google Play.
 
-<!-- cv-updates 7380035e0846b654dffd39a3f41f73717bb560a6f2c180f8dbb9ed9e638d3bf7 -->
-## Preview · v2.0.65
+<!-- cv-updates 7bd4ca908a9fdc37ca56bcf1eb14e3d210399323da95678f2fee5de04f5e9201 -->
+## Preview · v2.0.66
 
 **64 pictures and 63 Korean words**
 
 The current download is v2.0.59.
 
-- **Choose a friend to draw with**　Little pictures help friends recognize their own animal, even when it’s a twin.
-- **Tap a picture to color or a word to trace**　Finish tracing a word and its picture opens automatically.
-- **Flip a pencil to erase**　Tap the pink end of your pencil to erase. Tap the flipped pencil to color again.
+- **Flip a pencil to erase**　Tap the pink end to erase. Tap the selected pencil’s body again to open the tools.
+- **Flick through your picture book**　Tap a picture above in portrait or one on either side in landscape.
+- **Adjust sounds in Settings**　Switch music, sound effects and spoken words on or off separately.
 
 | [![Apple](docs/assets/edition/35.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Banana](docs/assets/edition/36.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Bosong&#x27;s Coral Garden](docs/assets/edition/53.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) | [![Jjonga and the Sea Turtle](docs/assets/edition/54.webp)](https://yulepapa.github.io/cloud-village/en/#pictures) |
 |:---:|:---:|:---:|:---:|
@@ -44,7 +44,7 @@ The current download is v2.0.59.
 
 **Paints on the drawing side**
 
-Tap the left hand holding a brush to move the paints to the left and the example to the right. If you don’t see a hand, open the three dots first.
+Tap the body of the selected pencil again to open the tools. Tap the hand holding a brush to swap the pencils and the example picture.
 
 **Color stays inside the lines**
 
